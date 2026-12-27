@@ -38,8 +38,10 @@
     {% set style, status = statuses[e.status] %}
     <li class="{{ style }}">
       <p><strong>{{ r.text_en }}</strong> <span class="hint">({{ "must have" if r.kind == "must" else "nice to have" }})</span></p>
-      <p class="status">{{ status }}</p>
-      {% if e.quote %}<p><q>{{ e.quote }}</q></p><p class="hint">From: {{ title }}</p>{% endif %}
+      <div>
+        <p class="status">{{ status }}</p>
+        {% if e.quote %}<p><q>{{ e.quote }}</q></p><p class="hint">From: {{ title }}</p>{% endif %}
+      </div>
     </li>
     {% endfor %}
   </ul>

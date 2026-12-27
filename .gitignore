@@ -7,3 +7,4 @@ cache.sqlite3
 .pytest_cache/
 index.sqlite3
 models/
+CLAUDE.md

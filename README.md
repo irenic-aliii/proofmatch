@@ -1,63 +1,83 @@
 # ProofMatch
 
-ProofMatch shortlists freelancers for a client's brief using what their portfolios say, with no ratings needed.
+[![tests](https://github.com/irenic-aliii/proofmatch/actions/workflows/tests.yml/badge.svg)](https://github.com/irenic-aliii/proofmatch/actions/workflows/tests.yml)
 
-**Live demo:** https://proofmatch-2pwe.onrender.com (free hosting, so the first visit can take about a minute)
+**Find freelancers by the work they describe, not the keywords they list.**
 
-A project by Ali ([irenic-aliii](https://github.com/irenic-aliii)).
+Paste a project brief in English or Hinglish. ProofMatch shortlists up to five freelancers, quotes the portfolio line
+closest to each requirement, and says so when it finds nothing.
+
+**[Try the live demo](https://proofmatch-2pwe.onrender.com)** (free hosting, so the first visit can take about a minute)
+
+![A shortlist with a quoted portfolio line beside each requirement](docs/screenshots/shortlist.png)
 
 ## The problem
 
-New marketplaces and new freelancers have no ratings to rank on. Matching on skill tags rewards whoever lists the most
-keywords. ProofMatch looks for a line in the portfolio for each thing the client asked for. When nothing
-comes close, it says so.
+A new marketplace has no ratings, and neither does a beginner. The usual fallback is matching on skill tags, which rewards
+whoever lists the most of them.
 
-## Results
-
-**Not evaluated yet.** The test compares four methods on 20 held-out briefs, graded blind by an LLM judge that is not shown
-which method picked whom: skill tags, BM25, embeddings and ProofMatch. The results go here whether or not ProofMatch wins.
+The test data includes 16 decoy profiles that list 15 or more skills over unrelated work. On the 10 development briefs,
+skill-tag matching put an average of 2.3 decoys in its top five.
 
 ## How it works
 
-Brief text → LLM reader → editable fields → filters → search → ranking → up to five people with quotes.
+```mermaid
+flowchart LR
+    A[Client brief] --> B[LLM reader]
+    B --> C[Editable fields]
+    C --> D[Filters: category, budget, language]
+    D --> E[BM25 keyword search]
+    D --> F[Embedding search]
+    E --> G[Reciprocal Rank Fusion]
+    F --> G
+    G --> H[Up to five people, with quotes and gaps]
+```
 
-1. **Read.** An LLM turns an English or Hinglish brief into fixed fields, which the client can edit. Without an API key,
-   or if the provider fails, the client fills in the same form by hand.
-2. **Filter.** Category, total budget and stated communication languages. The page says how many people each one removed.
-3. **Rank.** For each requirement, BM25 and embedding search each rank the work items, and the two ranks are combined
-   with Reciprocal Rank Fusion.
-4. **Quote.** The closest sentence is copied word for word from the person's best work item.
+- **The LLM reads and never ranks.** It fills in fixed fields that the client can correct. Ranking is plain Python: the same
+  input gives the same order, and every step can be tested.
+- **Quotes are copied, never generated.** Each one is an exact sentence from the person's portfolio.
+- **It works without AI.** If the provider is down or over its limit, the client fills in the same form by hand.
 
-**The LLM never ranks, scores or picks anyone.** Ranking is ordinary Python that gives the same answer every time and can
-be tested. There are no college or rating fields, and city is only displayed.
+## Results so far
 
-## What is synthetic
+Development set: 10 briefs, 80 synthetic profiles, grades from a blind LLM judge.
 
-**All 80 freelancers are invented** and labelled "Synthetic profile" on the page. 16 of them are decoys with long skill
-lists and little matching work, to test whether keyword stuffing pays off. See the [data card](docs/data-card.md).
+| Method | nDCG@5 | Precision@3 | Decoys in top 5 |
+| --- | --- | --- | --- |
+| Skill tags | 0.553 | 0.167 | 2.30 |
+| Embeddings | 0.804 | 0.500 | 0.80 |
+| BM25 | 0.842 | 0.467 | 0.40 |
+| **ProofMatch** | **0.913** | **0.533** | 0.60 |
 
-## Known limits
+**These numbers flatter ProofMatch,** because its one setting was chosen on the same 10 briefs. Against BM25 it won 3, lost
+3 and tied 4, so there is no clear winner yet. A locked test on 20 held-out briefs comes next, and its result will be
+published whether or not ProofMatch wins.
 
-- **Quotes can be weak.** Similarity finds text on the same topic better than text that supports a requirement: on 150
-  labelled development pairs, the cut-off in use finds 13 of the 14 good quotes, but only 22% of what it lets through is
-  good, against a goal of 80%. So quotes are only ever shown as "possible evidence", and anything below the cut-off as "no
-  evidence found".
-- **Portfolio text is self-reported.** ProofMatch has not checked anybody's skills.
-- **The test is small:** 20 synthetic briefs, one synthetic set of people and LLM-judged grades. It compares methods with
-  each other and does not show what real clients would choose. See the [data card](docs/data-card.md).
-- **Not measured yet:** reader accuracy, and memory and speed on the hosting service. The reader has only been tried live
-  on a handful of briefs, which it was partly tuned on.
-- **Free AI limits:** at about 2,500 tokens per brief, Groq's free limits allow roughly three new briefs a minute. Past
-  that, visitors get the manual form.
+### What did not work
 
-## Decisions
+- **Similarity is weak evidence.** On 150 labelled pairs, only 22% of the quotes above the cut-off really supported their
+  requirement, against a goal of 80%. So the app says "possible evidence" and keeps this check out of the ranking. The next
+  thing to try is a model trained to judge whether one sentence supports another.
+- **Decoys still get through.** ProofMatch averages 0.6 per shortlist, against a goal of 0.25.
 
-- **No vector database:** there are 240 work items, so comparing against all of them takes milliseconds. Worth adding
-  when a full scan becomes slow.
-- **No LangChain or LangGraph:** there is one LLM step, with at most one retry, and no branching. Worth adding if there were several dependent steps.
-- **No trained ranking model:** there is no hiring data to learn from.
+## Design decisions
 
-More in [decisions](docs/decisions.md) and the [plan](docs/plan.md).
+| Decision | Why | When to change it |
+| --- | --- | --- |
+| No vector database | 240 work items; comparing with all of them takes milliseconds | When a full scan gets slow |
+| No LangChain or LangGraph | One LLM step and no branching | With several dependent LLM steps |
+| No trained ranking model | There is no hiring data to learn from | Once real hires exist |
+| Combine ranks, not scores | BM25 and cosine scores are on different scales | If a tuned blend wins on held-out data |
+
+The first test command locks the briefs, profiles, settings and prompt, so nothing can be retuned after seeing a test
+result. The steps are in [evaluation](docs/evaluation.md). More in the [decision log](docs/decisions.md) and [plan](docs/plan.md).
+
+## Limits
+
+- All 80 freelancers are synthetic, and so are the briefs. The [data card](docs/data-card.md) says how they were made.
+- The results compare methods with each other. They do not show what real clients would choose.
+- Portfolio text is self-reported, and nobody's skills have been checked.
+- Groq's free limits allow about three new briefs a minute.
 
 ## Run it
 
@@ -70,36 +90,21 @@ python3.12 -m venv .venv
 .venv/bin/python -m uvicorn app.main:app
 ```
 
-Open http://localhost:8000. To turn on automatic reading, copy `.env.example` to `.env`, add a Groq key and restart.
-Brief text is then sent to Groq.
+Open http://localhost:8000. For automatic reading, copy `.env.example` to `.env`, add a Groq key and restart. Brief text is
+then sent to Groq.
 
-Tests: `.venv/bin/python -m pytest`. They fake the AI models, so they need no key or network.
+Run the tests with `.venv/bin/python -m pytest`. They fake the AI models, so they need no key or network.
 
-## Evaluation steps
+**Stack:** Python, FastAPI, Pydantic, HTMX, SQLite, FastEmbed (`bge-small-en-v1.5`), Groq (`gpt-oss-20b`), Docker, Render.
 
-The order matters. The first test command locks the briefs, profiles, settings and reader prompt. The files to write by
-hand are described in [file formats](docs/file-formats.md). After any edit to `data/profiles.json`, run
-`python scripts/build_index.py` again.
-
-```bash
-python scripts/check_hinglish.py              # does the reader keep the meaning?
-python scripts/label.py grades --split dev
-python scripts/evaluate.py --split dev
-python scripts/evaluate.py --split dev --reader   # reader accuracy
-python scripts/label.py pairs                 # 150 pairs, then:
-python scripts/choose_threshold.py            # repeat the two dev steps after this
-# copy the k and gate_affects_ranking it recommends into data/settings.json, set "frozen": true and commit
-python scripts/label.py grades --split test
-python scripts/label.py claims
-python scripts/label.py second
-python scripts/evaluate.py --split test
-python scripts/evaluate.py --split test --reader
+```text
+app/       pages, API, brief reader, search and ranking
+data/      profiles, briefs, labels and settings
+scripts/   index building, labelling, evaluation and benchmark
+tests/     unit and page tests
+docs/      plan, decisions, data card, judge instructions and evaluation steps
 ```
-
-`python scripts/save_samples.py d01 d02 d03` reads three dev briefs with the real reader and saves them as the home page samples.
-
-Run these with the virtual environment active (`source .venv/bin/activate`).
 
 ---
 
-An independent prototype, not affiliated with GigsForMe or any other marketplace.
+A project by Ali ([irenic-aliii](https://github.com/irenic-aliii)). Not affiliated with GigsForMe or any other marketplace.

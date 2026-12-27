@@ -591,7 +591,7 @@ def test_saved_samples_open_without_the_reader(data, monkeypatch):
     sent = Fields(page).data
     assert (sent["original_text"], sent["budget_total_inr"]) == (["FAKE text number 2"], ["2"])
     assert DONE in resubmit(page, budget_total_inr="6000")
-    assert "What do you need done?" in client.get("/?sample=9").text
+    assert "Find freelancers by the work they describe" in client.get("/?sample=9").text
     # Section 7: nonsense still gets a sample to try.
     assert "FAKE sample 1" in client.post("/brief", data={"text": ""}).text
 

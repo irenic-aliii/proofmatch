@@ -7,6 +7,8 @@
   --accent: #1b5e52;
   --error: #a3221a;
   --warn: #7a4b00;
+  --hair: #d9dddb;
+  --serif: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, serif;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -24,7 +26,7 @@ header a { display: inline-block; min-height: 2.75rem; padding: .625rem 0; color
 header .brand { font-weight: 700; }
 header [aria-current] { text-decoration: underline; text-underline-offset: .3rem; }
 footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid #d9dddb; color: var(--soft); }
-h1 { margin: .5rem 0 1rem; font-size: 1.6rem; line-height: 1.25; }
+h1 { margin: .5rem 0 1rem; font: 600 1.75rem/1.2 var(--serif); text-wrap: balance; }
 h2 { margin: 2rem 0 .75rem; font-size: 1.15rem; }
 label, legend, dt { font-weight: 600; }
 form > label, fieldset > label { display: block; margin: 1.25rem 0 .35rem; }
@@ -85,12 +87,16 @@ ul.hint { margin-bottom: 1.5rem; }
 mark { padding: .1rem 0; background: #fbe9a9; color: inherit; }
 
 .evidence, .samples { padding: 0; list-style: none; }
-.evidence li { margin-top: .6rem; padding: .6rem .8rem; border-left: .3rem solid; }
+.evidence li { padding: .75rem 0; border-top: 1px solid var(--hair); }
 .evidence strong, .evidence q { color: var(--ink); }
-.evidence .status { font-weight: 600; }
-.evidence .found { background: #eaf4f0; color: var(--accent); }
-.evidence .possible { background: #eef1f3; color: #46555c; }
-.evidence .none { border-left-style: dashed; background: #fdf5e6; color: var(--warn); }
+.evidence .status { font-size: .875rem; }
+.evidence .found .status { color: var(--accent); font-weight: 600; }
+.evidence .possible .status { color: var(--soft); }
+.evidence .none .status { color: var(--warn); font-weight: 600; }
+/* The highlighter stroke is the site's signature: it only ever marks portfolio text. Found is stronger than possible. */
+q { font-family: var(--serif); font-size: 1.0625rem; line-height: 1.6; }
+.found q { background: #fbe08a; }
+.possible q { background: linear-gradient(transparent 62%, #fbe9a9 62%); }
 
 .methods { display: grid; gap: .5rem; margin: .5rem 0 1rem; }
 .methods button { margin: 0; text-align: left; }
@@ -122,4 +128,24 @@ h1[tabindex="-1"]:focus, h2[tabindex="-1"]:focus { outline: none; }
 
 @media (min-width: 40rem) {
   .methods { grid-template-columns: 1fr 1fr; }
+  .evidence li { display: grid; grid-template-columns: 2fr 3fr; gap: 1.5rem; }
+  .evidence li > p { margin: 0; }
+  .example .evidence li { grid-template-columns: 1fr; gap: .25rem; }
+}
+
+.brand span { padding: 0 .1rem; background: #fbe08a; }
+.lead { max-width: 38rem; margin: 0 0 1.5rem; color: var(--soft); font-size: 1.125rem; }
+.example ol { margin: 0 0 .75rem; padding-left: 1.2rem; }
+.example li + li { margin-top: .25rem; }
+.example h2 { margin: 1.25rem 0 .25rem; font-size: 1.1rem; }
+.example h2:first-child { margin-top: 0; }
+footer a { color: inherit; }
+
+@media (min-width: 60rem) {
+  .wide { max-width: 72rem; }
+  .split { display: grid; grid-template-columns: 7fr 5fr; gap: 3rem; align-items: start; margin-top: 2rem; }
+  .split h1 { font-size: 2.25rem; }
+  .results { display: grid; grid-template-columns: 19rem 1fr; gap: 2rem; align-items: start; }
+  .results h2:first-child { margin-top: 0; }
+  .jump { display: none; }
 }

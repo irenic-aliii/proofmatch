@@ -1,6 +1,10 @@
 {% extends "base.html" %}
+{% block width %}wide{% endblock %}
 {% block main %}
-<h1>What do you need done?</h1>
+<div class="split">
+<div>
+<h1>Find freelancers by the work they describe, not the keywords they list</h1>
+<p class="lead">Paste a brief in English or Hinglish. ProofMatch looks for a line in each portfolio that matches what you asked for, and tells you when there isn't one.</p>
 <form action="/brief" method="post">
   <label for="text">Describe your project in English or Hinglish</label>
   {% if message %}<p id="text-error" class="error" role="alert">{{ message }}</p>{% endif %}
@@ -19,4 +23,27 @@
   {% for s in samples %}<li><a class="button" href="/?sample={{ loop.index }}">{{ s.label }}</a></li>{% endfor %}
 </ul>
 {% endif %}
+</div>
+<aside class="card example" aria-labelledby="example">
+  <h2 id="example">What a match looks like</h2>
+  <p class="hint">One line from a synthetic profile, and one gap</p>
+  <ul class="evidence">
+    <li class="possible">
+      <p><strong>Each reel is 30 seconds long</strong></p>
+      <div><p><q>I filmed and edited a 30 second reel for a locho stall near my house.</q></p><p class="hint">From: Locho stall food reel</p></div>
+    </li>
+    <li class="none">
+      <p><strong>Clean style</strong></p>
+      <div><p class="status">No evidence found</p></div>
+    </li>
+  </ul>
+  <h2>How it ranks</h2>
+  <ol>
+    <li>AI turns your brief into fields you can edit</li>
+    <li>Category, budget and language narrow the list</li>
+    <li>Keyword and meaning search rank what is left</li>
+  </ol>
+  <p class="hint">The AI never picks or scores anyone.</p>
+</aside>
+</div>
 {% endblock %}

@@ -36,6 +36,13 @@ def test_items_and_labels():
     assert all(i.description.strip() and i.title.strip() for p in PEOPLE for i in p.items)
 
 
+def test_home_page_example_is_a_real_line_from_the_data():
+    home = (ROOT / "app/templates/home.html").read_text()
+    quote = home.split("<q>")[1].split("</q>")[0]
+    title = home.split("From: ")[1].split("<")[0]
+    assert any(quote in i.description and i.title == title for p in PEOPLE for i in p.items)
+
+
 def test_app_cannot_tell_who_is_a_decoy():
     # The results page may name the measure; no app file may read the list or mention a decoy's id.
     for path in (ROOT / "app").rglob("*"):

@@ -1,12 +1,15 @@
 {% extends "base.html" %}
 {% block title %}{{ "Your brief" if brief else "Check your brief" }} - ProofMatch{% endblock %}
+{% block width %}{{ "wide" if brief }}{% endblock %}
 {% block main %}
 <h1 tabindex="-1" {% if focus == "title" %}autofocus{% endif %}>{{ "Your brief" if brief else "Check your brief" }}</h1>
 {% if notice %}<p class="note" role="status">{{ notice }} Your text is kept below. Please fill in the form yourself.</p>{% endif %}
 {% if sample %}<p class="note" role="status">Sample: {{ sample }}. The AI read this brief earlier and we saved its answer. You can edit anything.</p>{% endif %}
 
 {% if brief %}
-<p><a class="button" href="#shortlist">Go to the shortlist</a></p>
+<p class="jump"><a class="button" href="#shortlist">Go to the shortlist</a></p>
+<div class="results">
+<div class="brief">
 <dl>
   <dt>Category</dt><dd>{{ categories[brief.category] }}</dd>
   {% for kind, label in [("must", "Must have"), ("nice", "Nice to have")] %}
@@ -27,7 +30,11 @@
   <summary>Edit</summary>
   {% include "_form.html" %}
 </details>
+</div>
+<div>
 {% include "_shortlist.html" %}
+</div>
+</div>
 {% else %}
 {% include "_form.html" %}
 {% endif %}
