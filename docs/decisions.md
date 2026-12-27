@@ -43,6 +43,19 @@ The review showed that settings could be changed after a test run and the test r
 
 The lock does not cover the ranking code, so commit everything before the first test command.
 
+## 27 December 2026: reader prompt and settings, after the first live calls
+
+The prompt was tuned on the café brief, which must therefore be one of Ali's dev briefs, and on a few made-up ones. These
+were spot checks, not an accuracy measurement.
+
+- **Prompt:** the first version dropped "Food ka kaam kiya ho toh best". It now asks the model to cover every phrase.
+- **Temperature 0:** with the provider's default, the same brief gave different output languages on two runs.
+- **Medium reasoning:** with low, budgets and deadlines were repeated as requirements. Medium uses about 2,500 tokens per
+  brief instead of 1,400. The account's limits were 100 requests a day and 8,000 tokens a minute.
+
+A Render-like container on Ali's Mac (0.1 CPU, 512 MB) started in 24 seconds, peaked at 213 MB and matched in 0.8 seconds
+at the 95th percentile over 24 requests. The image also builds for Render's processor type. These are not Render figures.
+
 ## Open
 
 - **Render benchmark, how to run it:** Render's free plan has no shell and no one-off jobs, so `scripts/benchmark.py` cannot

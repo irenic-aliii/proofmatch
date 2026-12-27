@@ -40,7 +40,10 @@ lists and little matching work, to test whether keyword stuffing pays off. See t
   shown as "possible evidence". Some are clearly wrong: a line about Urdu text can appear for a Hindi requirement.
 - **Portfolio text is self-reported.** ProofMatch has not checked anybody's skills.
 - **The test will be small:** 20 briefs, one synthetic set of people and mostly one grader.
-- **Not measured yet:** the reader on real Hinglish, and memory and speed on the hosting service.
+- **Not measured yet:** reader accuracy, and memory and speed on the hosting service. The reader has only been tried live
+  on a handful of briefs, which it was partly tuned on.
+- **Free AI limits:** at about 2,500 tokens per brief, Groq's free limits allow roughly three new briefs a minute. Past
+  that, visitors get the manual form.
 
 ## Decisions
 

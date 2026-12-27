@@ -180,7 +180,7 @@ def test_strict_payload(groq, settings):
     assert shape["json_schema"]["strict"] is True
     assert shape["json_schema"]["schema"] == brief_reader.ParsedBrief.model_json_schema()
     assert payload["max_completion_tokens"] == 3000
-    assert (payload["reasoning_effort"], payload["include_reasoning"]) == ("low", False)
+    assert (payload["reasoning_effort"], payload["include_reasoning"], payload["temperature"]) == ("medium", False, 0)
     assert payload["messages"][1] == {"role": "user", "content": TEXT}
     assert TEXT not in payload["messages"][0]["content"]
 
