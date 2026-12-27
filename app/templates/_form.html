@@ -1,0 +1,94 @@
+{% macro error(key) %}{% if errors[key] %}<p id="{{ key }}-error" class="error">{{ errors[key] }}</p>{% endif %}{% endmacro %}
+{% macro described(key, hint=true) %}aria-describedby="{% if errors[key] %}{{ key }}-error {% endif %}{% if hint %}{{ key }}-hint{% endif %}"{% if errors[key] %} aria-invalid="true"{% endif %}{% endmacro %}
+
+{% if focus == "problems" %}
+<div class="error" role="alert" tabindex="-1" autofocus>
+  <strong>Please fix this before continuing:</strong>
+  <ul>{% for key, message in errors.items() %}<li><a href="#{{ key }}">{{ message }}</a></li>{% endfor %}</ul>
+</div>
+{% endif %}
+
+<section class="original">
+  <h2>What you wrote</h2>
+  <p>{{ fields.original_text }}</p>
+  {% if fields.missing %}
+  <h2>Details you may have left out</h2>
+  <ul>{% for item in fields.missing[:3] %}<li>{{ item }}</li>{% endfor %}</ul>
+  {% endif %}
+</section>
+
+{# Moving between pages uses plain posts, so Back and reload keep the brief. HTMX only adds and removes rows in place. #}
+{% set in_place = 'hx-post="/brief/check" hx-indicator="closest form"' | safe %}
+<form id="brief-form" action="/brief/check" method="post">
+  {# Pressing Enter uses a form's first button, which would otherwise be "Remove". #}
+  <button class="offscreen" name="action" value="check" tabindex="-1" aria-hidden="true">Check my brief</button>
+  <input type="hidden" name="original_text" value="{{ fields.original_text }}">
+  <input type="hidden" name="current_method" value="{{ fields.method or "proofmatch" }}">
+  <input type="hidden" name="previous_output_languages" value="{{ fields.previous_output_languages }}">
+  {% for item in fields.missing[:3] %}<input type="hidden" name="missing" value="{{ item }}">{% endfor %}
+
+  <label for="category">Category</label>
+  {{ error("category") }}
+  <select id="category" name="category" {{ described("category", false) }}>
+    <option value="">Choose one</option>
+    {% for value, label in categories.items() %}
+    <option value="{{ value }}" {% if fields.category == value %}selected{% endif %}>{{ label }}</option>
+    {% endfor %}
+  </select>
+
+  <h2 id="requirements" tabindex="-1" {% if focus == "requirements" %}autofocus{% endif %}>Requirements</h2>
+  {{ error("requirements") }}
+  {% for r in fields.requirements %}
+  {% set i = loop.index0 %}
+  {% set key = "requirement-%d" % i %}
+  <fieldset>
+    <legend>Requirement {{ loop.index }}</legend>
+    <input type="hidden" name="row" value="{{ i }}">
+    <input type="hidden" name="source_text-{{ i }}" value="{{ r.source_text or "" }}">
+    <label for="{{ key }}">What you need, in English</label>
+    {{ error(key) }}
+    {% if warnings[i] %}<p id="{{ key }}-warning" class="warning">This may not be plain English. Matching works best in English, so please reword it if you can.</p>{% endif %}
+    <textarea id="{{ key }}" name="text_en-{{ i }}" rows="2" {% if focus == key %}autofocus{% endif %}
+      {%- if warnings[i] %} class="unsure"{% endif %} aria-describedby="{% if errors[key] %}{{ key }}-error {% endif %}{% if warnings[i] %}{{ key }}-warning {% endif %}{% if r.source_text %}{{ key }}-source{% endif %}"
+      {%- if errors[key] %} aria-invalid="true"{% endif %}>
+{{ r.text_en }}</textarea>
+    {% if r.source_text %}<p id="{{ key }}-source" class="hint">You wrote: <q>{{ r.source_text }}</q></p>{% endif %}
+    <div class="choices" role="group" aria-label="How important is requirement {{ loop.index }}?">
+      <label><input type="radio" name="kind-{{ i }}" value="must" {% if r.kind == "must" %}checked{% endif %}> Must have</label>
+      <label><input type="radio" name="kind-{{ i }}" value="nice" {% if r.kind == "nice" %}checked{% endif %}> Nice to have</label>
+    </div>
+    <details>
+      <summary>Skill tags ({{ r.skill_tags | length }} chosen)</summary>
+      <div class="choices">
+        {% for tag in skill_tags %}
+        <label><input type="checkbox" name="skill_tags-{{ i }}" value="{{ tag }}" {% if tag in r.skill_tags %}checked{% endif %}> {{ tag | replace("-", " ") }}</label>
+        {% endfor %}
+      </div>
+    </details>
+    <button name="action" value="remove-{{ i }}" {{ in_place }}>Remove requirement {{ loop.index }}</button>
+  </fieldset>
+  {% endfor %}
+  <button name="action" value="add" {{ in_place }}>Add a requirement</button>
+
+  <h2>Budget, languages and deadline</h2>
+  {% for key, label, hint, numeric in [
+    ("budget_total_inr", "Total budget in rupees", "For the whole project. Leave empty if you have not decided.", true),
+    ("communication_languages", "Languages to talk in", "Used to filter freelancers: they must share at least one. Leave empty for any.", false),
+    ("output_languages", "Languages of the finished work", "For example, captions in Hindi and English. This becomes a requirement that needs portfolio evidence.", false),
+    ("deadline_days", "Deadline in days", "Confirm this deadline with the freelancer.", true),
+  ] %}
+  <label for="{{ key }}">{{ label }}</label>
+  {{ error(key) }}
+  <input id="{{ key }}" name="{{ key }}" value="{{ fields[key] if fields[key] is not none else "" }}" autocomplete="off"
+    {%- if numeric %} inputmode="numeric"{% endif %} {{ described(key) }}>
+  <p id="{{ key }}-hint" class="hint">{{ hint }}</p>
+  {% endfor %}
+
+  <label for="deliverables">Deliverables</label>
+  <textarea id="deliverables" name="deliverables" rows="3" aria-describedby="deliverables-hint">
+{{ fields.deliverables }}</textarea>
+  <p id="deliverables-hint" class="hint">What you will receive, one per line.</p>
+
+  <button class="primary" name="action" value="check">Check my brief</button>
+  <p class="loading" role="status">Working on it.</p>
+</form>

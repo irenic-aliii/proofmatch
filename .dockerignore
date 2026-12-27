@@ -1,0 +1,10 @@
+*
+!app
+!scripts
+!data
+data/labels
+data/decoys.json
+data/briefs.json
+data/hinglish_validation.json
+!requirements.txt
+**/__pycache__

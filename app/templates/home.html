@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>What do you need done?</h1>
+<form action="/brief" method="post">
+  <label for="text">Describe your project in English or Hinglish</label>
+  {% if message %}<p id="text-error" class="error" role="alert">{{ message }}</p>{% endif %}
+  <textarea id="text" name="text" rows="9" aria-describedby="{% if message %}text-error {% endif %}privacy"
+    {%- if message %} aria-invalid="true" autofocus{% endif %}>
+{{ text }}</textarea>
+  <p id="privacy" class="hint">Your text is sent to an AI provider. Leave out private details.</p>
+  <button class="primary">Read my brief</button>
+  {% if not samples %}<a class="button" href="/?sample=1">Try a sample</a>{% endif %}
+  <p class="hint">Reading can take a few seconds.</p>
+</form>
+{% if samples %}
+<h2>Try a sample</h2>
+<p class="hint">These briefs were read earlier and saved, so nothing is sent to the AI provider when you open one.</p>
+<ul class="samples">
+  {% for s in samples %}<li><a class="button" href="/?sample={{ loop.index }}">{{ s.label }}</a></li>{% endfor %}
+</ul>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,3176 @@
+[
+  {
+    "id": "f001",
+    "name": "Hetvi Trambadiya",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Ahmedabad",
+    "communication_languages": [
+      "Gujarati",
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "short-form-video",
+      "long-form-video",
+      "video-editing",
+      "motion-graphics",
+      "color-grading",
+      "sound-design",
+      "subtitles",
+      "event-video",
+      "product-video",
+      "youtube",
+      "logo-design",
+      "branding",
+      "social-media-design",
+      "poster-design",
+      "ui-design",
+      "seo",
+      "copywriting",
+      "email-marketing"
+    ],
+    "min_project_inr": 2000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f001-w1",
+        "title": "Content support for a lifestyle page",
+        "description": "I supported a lifestyle page with its regular content for a few months. The work involved coordinating with the owner, understanding the audience and making sure everything went out on time. The owner was happy with the overall direction."
+      },
+      {
+        "id": "f001-w2",
+        "title": "Stock register for a stationery shop",
+        "description": "Akshar Stationers was tracking its stock in three notebooks. I moved around 600 items into a single Google Sheet with columns for supplier, quantity and reorder level. The staff now update it at closing time."
+      },
+      {
+        "id": "f001-w3",
+        "title": "Creative work for a boutique",
+        "description": "A boutique owner wanted a fresh and modern feel for the festive season. I shared ideas, collected references and helped give the brand a more premium presence across its platforms."
+      }
+    ]
+  },
+  {
+    "id": "f002",
+    "name": "Imran Ansari Qureshi",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Prayagraj",
+    "communication_languages": [
+      "Hindi",
+      "Urdu"
+    ],
+    "skills": [
+      "html-css",
+      "javascript",
+      "wordpress",
+      "shopify",
+      "ecommerce",
+      "payment-integration",
+      "landing-page",
+      "responsive-design",
+      "react",
+      "backend-api",
+      "poster-design",
+      "print-design",
+      "menu-design",
+      "logo-design",
+      "translation",
+      "subtitles"
+    ],
+    "min_project_inr": 2500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f002-w1",
+        "title": "Data entry for a book distributor",
+        "description": "Sangam Book House needed its paper catalogue typed into a computer. I entered 3,400 titles with author, publisher, price and shelf number in Google Sheets. Duplicate entries were marked in a separate column for the owner to check."
+      },
+      {
+        "id": "f002-w2",
+        "title": "Laptop repair and software installation",
+        "description": "For a cyber cafe near Civil Lines I cleaned and reinstalled fifteen computers. Each one got a fresh Windows setup, an office suite, a printer driver and a guest account. I returned after a month to replace two faulty hard drives."
+      },
+      {
+        "id": "f002-w3",
+        "title": "Simple page for a mobile shop",
+        "description": "I made a basic web page for a mobile shop that wanted to be online. It has the shop name, address and opening hours, with a photo of the counter at the top."
+      }
+    ]
+  },
+  {
+    "id": "f003",
+    "name": "Abhinav Rastogi",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Noida",
+    "communication_languages": [
+      "English",
+      "Hindi"
+    ],
+    "skills": [
+      "backend-api",
+      "javascript",
+      "ecommerce",
+      "payment-integration",
+      "shopify",
+      "react",
+      "responsive-design"
+    ],
+    "min_project_inr": 35000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f003-w1",
+        "title": "Wholesale ordering portal for a stationery distributor",
+        "description": "Kagaz Depot supplies about 200 shops, and each shop has its own price list. The portal shows a retailer only their prices, remembers past orders and allows payment on 30-day credit. I built it with React and a FastAPI backend, and it sends confirmed orders to their Tally system every hour."
+      },
+      {
+        "id": "f003-w2",
+        "title": "Headless storefront for a sneaker reseller",
+        "description": "Second Lace kept Shopify for stock and checkout but wanted a front end of its own. I built the store in Next.js using the Storefront API, with size alerts and a waiting list for sold-out pairs. A load test with 2,000 simulated visitors was run before their first big release."
+      },
+      {
+        "id": "f003-w3",
+        "title": "Payment reconciliation service",
+        "description": "An events company was matching bank settlements to ticket sales by hand every Monday. The service I wrote reads the Razorpay settlement reports, matches them to orders and flags anything that differs by even one rupee. It runs each night and emails a short summary to the finance team."
+      }
+    ]
+  },
+  {
+    "id": "f004",
+    "name": "Meghana Shivanna",
+    "primary_category": "web_development",
+    "secondary_category": "content_writing",
+    "city": "Mysuru",
+    "communication_languages": [
+      "Kannada",
+      "English"
+    ],
+    "skills": [
+      "wordpress",
+      "seo",
+      "blog-writing",
+      "html-css",
+      "responsive-design"
+    ],
+    "min_project_inr": 8000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f004-w1",
+        "title": "Homestay website for Kaveri Bend",
+        "description": "This is a seven-page WordPress site for a four-room homestay near Srirangapatna. Guests can see each room, check the tariff by season and send a booking enquiry that reaches the owner by email. I built it with a lightweight block theme so the family can change prices without calling me."
+      },
+      {
+        "id": "f004-w2",
+        "title": "Twelve travel articles for the homestay blog",
+        "description": "After the site was live I wrote twelve English articles of 900 to 1,200 words on day trips around Mysuru. Each one targets a single search phrase, such as birdwatching at Ranganathittu, and links to the relevant room page. I visited five of the places myself to check timings and entry fees."
+      },
+      {
+        "id": "f004-w3",
+        "title": "Clinic site rebuild for Dr Nagaveni's Dental Care",
+        "description": "The old site was a single page made of images, so nothing on it could be read by a search engine. I moved it to WordPress, wrote plain-language pages for eight treatments and added an appointment form. The clinic staff got a two-page handover note on updating holiday timings."
+      }
+    ]
+  },
+  {
+    "id": "f005",
+    "name": "Savio Fernandes",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Margao",
+    "communication_languages": [
+      "Konkani",
+      "English",
+      "Portuguese"
+    ],
+    "skills": [
+      "wordpress",
+      "responsive-design",
+      "html-css",
+      "ui-design"
+    ],
+    "min_project_inr": 15000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f005-w1",
+        "title": "Beach shack site with a live menu",
+        "description": "Tia Rosa's is a seafood shack in Benaulim whose menu changes with the catch. I built a WordPress site where the kitchen updates the day's fish and price from a phone, and the change appears on the home page at once. The design uses the blue and yellow tiles already on their walls."
+      },
+      {
+        "id": "f005-w2",
+        "title": "Two-language website for a heritage house museum",
+        "description": "Casa dos Azulejos opens a family home to visitors on weekends. The site is in English and Portuguese, with a language switch on every page and a gallery of 46 captioned photographs. I designed the screens in Figma first and the family approved them before I started on the theme."
+      },
+      {
+        "id": "f005-w3",
+        "title": "Scuba school brochure site",
+        "description": "I made a five-page site for Blue Lantern Divers covering courses, safety, the boat, prices and contact. Large underwater photos are compressed and lazy loaded because many visitors open the site on hotel Wi-Fi. A short form collects the diver's certification level before the school calls back."
+      }
+    ]
+  },
+  {
+    "id": "f006",
+    "name": "Rimpi Barua",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Tezpur",
+    "communication_languages": [
+      "Assamese",
+      "Hindi"
+    ],
+    "skills": [
+      "video-editing",
+      "short-form-video",
+      "youtube",
+      "subtitles",
+      "color-grading",
+      "motion-graphics",
+      "event-video",
+      "poster-design",
+      "illustration",
+      "print-design",
+      "menu-design",
+      "packaging-design",
+      "translation",
+      "proofreading",
+      "social-media-captions"
+    ],
+    "min_project_inr": 6000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f006-w1",
+        "title": "Typing work for a local magazine",
+        "description": "A quarterly Assamese magazine receives most of its stories on paper. I typed 28 handwritten pieces in Unicode and returned them to the editor in separate files."
+      },
+      {
+        "id": "f006-w2",
+        "title": "Video work for a cultural group",
+        "description": "I helped a cultural group with their video requirements during a busy season. Different types of content were needed and I made sure the quality stayed consistent. They have said they will contact me again."
+      },
+      {
+        "id": "f006-w3",
+        "title": "Handmade gift hampers for Magh Bihu",
+        "description": "I took orders for 40 gift hampers during Magh Bihu and packed them at home. Each had pitha, a gamosa and a handwritten card, tied with jute string."
+      }
+    ]
+  },
+  {
+    "id": "f007",
+    "name": "Shreya Kulkarni Desai",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Belagavi",
+    "communication_languages": [
+      "Kannada",
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "react",
+      "javascript",
+      "html-css",
+      "wordpress",
+      "shopify",
+      "ecommerce",
+      "payment-integration",
+      "backend-api",
+      "landing-page",
+      "responsive-design",
+      "ui-design",
+      "social-media-design",
+      "presentation-design",
+      "blog-writing",
+      "seo",
+      "technical-writing",
+      "product-descriptions",
+      "proofreading",
+      "branding",
+      "social-media-captions",
+      "email-marketing"
+    ],
+    "min_project_inr": 18000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f007-w1",
+        "title": "Digital presence for a growing business",
+        "description": "I worked with a local business that wanted to improve its presence online. We discussed the goals, planned the structure and delivered a modern solution that matched the brand. The client continues to use it today."
+      },
+      {
+        "id": "f007-w2",
+        "title": "End-to-end web project for a services firm",
+        "description": "This project involved understanding the client's needs and turning them into a complete web experience. I handled the work from the first meeting to the final handover. Special attention was given to quality, speed and ease of use."
+      },
+      {
+        "id": "f007-w3",
+        "title": "Ongoing work with a retail client",
+        "description": "A retail client comes to me for different kinds of digital work through the year. Tasks vary from month to month, depending on the season and what the team needs. I make sure that everything is delivered on time and looks professional."
+      }
+    ]
+  },
+  {
+    "id": "f008",
+    "name": "Arkaprabha Lahiri",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Asansol",
+    "communication_languages": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "poster-design",
+      "logo-design",
+      "social-media-design",
+      "branding",
+      "print-design",
+      "packaging-design",
+      "presentation-design",
+      "video-editing",
+      "color-grading",
+      "sound-design",
+      "long-form-video",
+      "event-video",
+      "wordpress",
+      "seo",
+      "social-media-captions",
+      "scriptwriting"
+    ],
+    "min_project_inr": 3500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f008-w1",
+        "title": "T-shirt print for a football club",
+        "description": "A local football club ordered shirts for its 25th year. I placed the club's existing crest on the front and the player names on the back, and prepared the files for screen printing. Forty shirts were made in two sizes."
+      },
+      {
+        "id": "f008-w2",
+        "title": "Various designs for local businesses",
+        "description": "Several businesses in the city have come to me for design work. The jobs vary in size and I adjust to what each owner likes."
+      },
+      {
+        "id": "f008-w3",
+        "title": "Exam form layout for a typing institute",
+        "description": "The institute needed a clean two-page application form. I rebuilt their old photocopy in Word with proper boxes, a photo space and a tear-off receipt. It prints correctly on their office printer."
+      }
+    ]
+  },
+  {
+    "id": "f009",
+    "name": "Harshvardhan Baghel",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Agra",
+    "communication_languages": [
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "html-css",
+      "javascript",
+      "react"
+    ],
+    "min_project_inr": 1000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f009-w1",
+        "title": "Quiz game about Indian monuments",
+        "description": "I built this quiz while learning React. It has 40 questions, a timer for each one and a score screen at the end. The questions sit in a JSON file, so new ones can be added without changing the code."
+      },
+      {
+        "id": "f009-w2",
+        "title": "Personal portfolio for a wedding photographer friend",
+        "description": "My friend needed somewhere to send people who asked for samples. The site shows three albums in a simple gallery and opens a photo in full size when you tap it. It is made with HTML, CSS and a little JavaScript."
+      },
+      {
+        "id": "f009-w3",
+        "title": "Expense splitter for flatmates",
+        "description": "Four of us share a flat and kept arguing about who owed what. This small app lets you add an expense, choose who shared it and see the final balances. The data is saved only in the browser, so there is no login."
+      }
+    ]
+  },
+  {
+    "id": "f010",
+    "name": "Mehvish Qadri Lone",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Srinagar",
+    "communication_languages": [
+      "English",
+      "Urdu",
+      "Kashmiri"
+    ],
+    "skills": [
+      "product-descriptions",
+      "copywriting",
+      "email-marketing",
+      "social-media-captions"
+    ],
+    "min_project_inr": 8000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f010-w1",
+        "title": "Pashmina and sozni catalogue text",
+        "description": "Wrote English descriptions for 140 shawls and stoles sold by Zoon Looms. Each entry is 60 to 80 words and covers the weave, the hours of needlework, the size and how to store the piece. The owner sent me voice notes in Kashmiri and I worked from those."
+      },
+      {
+        "id": "f010-w2",
+        "title": "Welcome emails for a saffron seller",
+        "description": "Pampore Thread Saffron wanted new subscribers to understand why its price was higher. I planned a series of five emails about harvest, grading, purity tests, recipes and a first-order offer. They were built in Mailchimp, and I wrote two subject lines for each so the client could test them."
+      },
+      {
+        "id": "f010-w3",
+        "title": "Captions for a walnut wood workshop",
+        "description": "Thirty Instagram captions for a family workshop that carves trays and boxes. About half describe one object, and the rest talk about the carvers and their tools. I kept them under 50 words and left out the usual sales phrases."
+      }
+    ]
+  },
+  {
+    "id": "f011",
+    "name": "Kavinraj Muthusamy",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Coimbatore",
+    "communication_languages": [
+      "Tamil",
+      "English"
+    ],
+    "skills": [
+      "product-video",
+      "motion-graphics",
+      "color-grading",
+      "sound-design",
+      "video-editing"
+    ],
+    "min_project_inr": 25000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f011-w1",
+        "title": "Launch film for a wet grinder",
+        "description": "Aruvi Home Appliances was releasing a tabletop wet grinder and wanted a 60 second launch film. I edited the studio footage in Premiere Pro and built After Effects callouts for the motor, the drum lock and the stone set. Versions of 30 and 15 seconds were cut from the same project in Tamil and English."
+      },
+      {
+        "id": "f011-w2",
+        "title": "Exploded-view animation for a pump manufacturer",
+        "description": "The sales team of a pump maker had trouble explaining the inside of their submersible model. Using their CAD renders, I animated a 75 second exploded view with labels for nine parts. It now plays on a loop at dealer meetings."
+      },
+      {
+        "id": "f011-w3",
+        "title": "Cotton yarn factory profile",
+        "description": "Shot over two days by another crew, this footage came to me as 400 clips without a script. I shaped it into a five minute company profile that follows cotton from bale to cone, graded it for a warm look and layered real machine sounds under the narration."
+      }
+    ]
+  },
+  {
+    "id": "f012",
+    "name": "Thenmozhi Arumugam",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Madurai",
+    "communication_languages": [
+      "Tamil",
+      "English"
+    ],
+    "skills": [
+      "subtitles",
+      "translation",
+      "video-editing",
+      "youtube",
+      "proofreading"
+    ],
+    "min_project_inr": 6000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f012-w1",
+        "title": "English and Tamil subtitles for a short film",
+        "description": "A 24 minute independent short film needed subtitles before festival submission. I timed 310 subtitle lines in Subtitle Edit, translated the Madurai slang into natural English and also prepared a Tamil file for viewers with hearing loss."
+      },
+      {
+        "id": "f012-w2",
+        "title": "Health talk series for Nalam Clinic",
+        "description": "Nalam Clinic records its doctors answering common questions about diabetes and blood pressure. I edited 15 talks of about four minutes, burned in Tamil subtitles and checked every medicine name with the clinic before export."
+      },
+      {
+        "id": "f012-w3",
+        "title": "Subtitle correction for a cooking channel",
+        "description": "The automatic captions on a Chettinad cooking channel were getting most ingredient names wrong. I corrected the files for 42 old videos and gave the owner a spelling list to use for new uploads."
+      }
+    ]
+  },
+  {
+    "id": "f013",
+    "name": "Pranjit Hazarika",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Guwahati",
+    "communication_languages": [
+      "Assamese",
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "youtube",
+      "long-form-video",
+      "subtitles",
+      "video-editing"
+    ],
+    "min_project_inr": 2500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f013-w1",
+        "title": "Weekly episodes for a river fishing channel",
+        "description": "For a YouTube channel about fishing on the Brahmaputra, I edited 11 episodes of 12 to 18 minutes each. My work covered removing dead time, adding simple maps of the spots and writing English subtitles for the Assamese commentary."
+      },
+      {
+        "id": "f013-w2",
+        "title": "Bihu dance practice documentary",
+        "description": "A dance group in my area let me follow their rehearsals for two weeks. I shot on a borrowed camera and edited a 16 minute film in DaVinci Resolve, with interviews of five dancers in Assamese. It was screened at their community hall."
+      },
+      {
+        "id": "f013-w3",
+        "title": "Lecture recordings cleaned up for a tuition centre",
+        "description": "Pragati Tuition Point had 30 class recordings with long pauses and low volume. I trimmed them, raised the voice level and added chapter titles so students could find each topic."
+      }
+    ]
+  },
+  {
+    "id": "f014",
+    "name": "Jignasha Vaghela",
+    "primary_category": "video_editing",
+    "secondary_category": "graphic_design",
+    "city": "Rajkot",
+    "communication_languages": [
+      "Gujarati",
+      "Hindi"
+    ],
+    "skills": [
+      "short-form-video",
+      "video-editing",
+      "subtitles",
+      "social-media-design",
+      "poster-design"
+    ],
+    "min_project_inr": 4000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f014-w1",
+        "title": "Navratri chaniya choli reels for Rangilo Dhaago",
+        "description": "Rangilo Dhaago, a small ethnic wear shop, needed 14 vertical reels before Navratri. I cut each one to a garba beat in Premiere Pro and kept them under 25 seconds. Gujarati text on screen gave the price range and the shop timings."
+      },
+      {
+        "id": "f014-w2",
+        "title": "Festival poster set for a garba ground",
+        "description": "I designed six posters in Photoshop for a neighbourhood garba ground, one for the season pass and five for theme nights. The same artwork was resized for WhatsApp status, Instagram posts and an A2 print at the gate. All text was in Gujarati."
+      },
+      {
+        "id": "f014-w3",
+        "title": "Recipe clips for a farsan maker",
+        "description": "A home business selling gathiya and chakri sent me raw phone footage of their kitchen. From about two hours of clips I made eight short videos with Hindi subtitles and close-up shots of the frying. They posted two every week for a month."
+      }
+    ]
+  },
+  {
+    "id": "f015",
+    "name": "Chandan Kumar Mahto",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Muzaffarpur",
+    "communication_languages": [
+      "Hindi",
+      "Bhojpuri"
+    ],
+    "skills": [
+      "social-media-captions",
+      "blog-writing",
+      "copywriting"
+    ],
+    "min_project_inr": 1000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f015-w1",
+        "title": "Facebook posts for a coaching centre",
+        "description": "I write the weekly Facebook posts for Safal Coaching, which teaches classes 9 to 12. They are in Hindi and cover test dates, results and study tips."
+      },
+      {
+        "id": "f015-w2",
+        "title": "Litchi season posts for an orchard",
+        "description": "For one season I handled captions for an orchard that sells litchi by the box. There were 20 posts in Hindi, and a few in Bhojpuri for fun. The owner took the photos on his phone and I wrote around them."
+      },
+      {
+        "id": "f015-w3",
+        "title": "My own blog on cricket in small towns",
+        "description": "This is a personal Hindi blog with nine posts so far. It is about local tournaments, tennis ball cricket and the people who organise them. I am still learning how to make the posts shorter."
+      }
+    ]
+  },
+  {
+    "id": "f016",
+    "name": "Jaskirat Bhullar",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Amritsar",
+    "communication_languages": [
+      "Punjabi",
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "color-grading",
+      "motion-graphics",
+      "video-editing",
+      "short-form-video"
+    ],
+    "min_project_inr": 18000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f016-w1",
+        "title": "Music video for an independent Punjabi single",
+        "description": "The singer had one day of footage from a haveli and one night of car shots. I built a four minute edit around the dhol breaks, matched the two locations in DaVinci Resolve and added film grain. Lyrics for the chorus were animated in After Effects."
+      },
+      {
+        "id": "f016-w2",
+        "title": "Colour grade for a travel short",
+        "description": "A solo traveller shot a 12 minute piece in Spiti on a mirrorless camera in log. Editing was already complete, so my part was only the grade. I balanced 180 shots and delivered one natural version and one with cooler shadows."
+      },
+      {
+        "id": "f016-w3",
+        "title": "Gym transformation ads for Loha House Fitness",
+        "description": "Loha House Fitness wanted ads that did not look like every other gym reel. I made six vertical ads of 15 to 20 seconds using speed ramps, beat cuts and bold kinetic text in Punjabi and English. Three had alternate openings so the owner could test them."
+      }
+    ]
+  },
+  {
+    "id": "f017",
+    "name": "Kesar Rathore",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Jaipur",
+    "communication_languages": [
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "illustration",
+      "packaging-design",
+      "branding",
+      "social-media-design"
+    ],
+    "min_project_inr": 15000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f017-w1",
+        "title": "Block-print patterns for a soap range",
+        "description": "Gulmohar Soapworks makes eight handmade soaps and wanted wrappers people would keep. I carved simple motifs in lino, printed them on paper, and turned the scans into repeating vector patterns. Each wrapper folds without glue and closes with one round sticker."
+      },
+      {
+        "id": "f017-w2",
+        "title": "Illustrated map of the old city",
+        "description": "A walking tour company hands this map to guests at the start of the tour. It shows 32 stops, drawn as small buildings in a flattened view, with walking times between them. I walked the route twice with a sketchbook before starting the final in Procreate. It folds down to the size of a phone."
+      },
+      {
+        "id": "f017-w3",
+        "title": "Festive gift box for a mithai shop",
+        "description": "The shop wanted a Diwali box that did not use the usual gold and red. I drew a night garden in deep blue with marigold orange, running over the lid and all four sides. Two sizes were printed, and a set of eight Instagram posts used the same drawing."
+      }
+    ]
+  },
+  {
+    "id": "f018",
+    "name": "Prashanth Goud Merugu",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Secunderabad",
+    "communication_languages": [
+      "Telugu",
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "html-css",
+      "javascript",
+      "react",
+      "wordpress",
+      "shopify",
+      "ecommerce",
+      "landing-page",
+      "backend-api",
+      "responsive-design",
+      "payment-integration",
+      "ui-design",
+      "seo",
+      "logo-design",
+      "branding",
+      "copywriting",
+      "video-editing",
+      "motion-graphics",
+      "email-marketing"
+    ],
+    "min_project_inr": 3000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f018-w1",
+        "title": "Office network setup for a chartered accountant",
+        "description": "I set up the network for a twelve-seat accounts office in Secunderabad. The work covered cabling, two Wi-Fi access points, a shared printer and a backup drive for client files. I also wrote down the passwords and settings for the office manager."
+      },
+      {
+        "id": "f018-w2",
+        "title": "Excel attendance sheet for a security agency",
+        "description": "Rakshak Guards had 70 people working in three shifts at different sites. I made an Excel workbook that totals the days worked, overtime and advances for each guard. The supervisor fills in one sheet a day and the salary summary updates by itself."
+      },
+      {
+        "id": "f018-w3",
+        "title": "Website support for a pharmacy",
+        "description": "I helped a neighbourhood pharmacy with its website for a few months. My work was mostly updating the content and making sure everything was running properly. The owner was happy to have someone to call when there was an issue."
+      }
+    ]
+  },
+  {
+    "id": "f019",
+    "name": "Mrunmayee Gokhale-Patki",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Pune",
+    "communication_languages": [
+      "English",
+      "Marathi",
+      "Hindi"
+    ],
+    "skills": [
+      "branding",
+      "logo-design",
+      "print-design",
+      "packaging-design",
+      "presentation-design"
+    ],
+    "min_project_inr": 40000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f019-w1",
+        "title": "Full identity for Tamhan Architects",
+        "description": "Tamhan is a practice of eleven architects who had been using three different logos at once. After interviews with the partners I proposed one direction, a wordmark whose letters follow the proportions of a door frame. The final package had a 46-page guideline document, drawing title blocks, site boards and stationery."
+      },
+      {
+        "id": "f019-w2",
+        "title": "Renaming and rebrand of a dental chain",
+        "description": "Four clinics with separate names came together under one, and I led the visual side of that change. Work included the logo, a calm green and sand palette, appointment cards, uniforms and door signs for each branch. The rollout was planned over ten weeks so that no clinic had to close. I visited each branch to measure the sign boards myself."
+      },
+      {
+        "id": "f019-w3",
+        "title": "Brand system for a small-batch coffee roaster",
+        "description": "Kaapi Ghat sells beans from five estates, and each needed to look related but separate. I built the system around contour lines traced from the actual hills, with one pattern per estate. It runs across bags, stamps, a tasting card and the investor deck."
+      }
+    ]
+  },
+  {
+    "id": "f020",
+    "name": "Raghvendra Singh Bundela",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Gwalior",
+    "communication_languages": [
+      "Hindi"
+    ],
+    "skills": [
+      "scriptwriting",
+      "copywriting",
+      "social-media-captions"
+    ],
+    "min_project_inr": 3000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f020-w1",
+        "title": "Hindi radio spots for a tractor dealer",
+        "description": "I wrote four radio spots of 30 seconds each for Chambal Krishi Tractors before the sowing season. All of them are short conversations between a farmer and his father-in-law, in Hindi with some Bundeli words. The dealer picked three and ran them on a local station."
+      },
+      {
+        "id": "f020-w2",
+        "title": "Street play on water saving",
+        "description": "This 20-minute Hindi play was written for a college theatre group. There are seven characters and two songs, and the whole thing needs only a bucket and a rope as props."
+      },
+      {
+        "id": "f020-w3",
+        "title": "Hoarding and pamphlet lines for a sweet shop",
+        "description": "Badi Haveli Mishthan was opening its second branch and wanted lines people would repeat. I gave them 25 Hindi options, and they used two on hoardings and one on the sweet box. The pamphlet text, about 120 words, was mine as well."
+      }
+    ]
+  },
+  {
+    "id": "f021",
+    "name": "Ilakkiya Durairaj",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Tiruchirappalli",
+    "communication_languages": [
+      "Tamil"
+    ],
+    "skills": [
+      "short-form-video",
+      "scriptwriting",
+      "video-editing",
+      "subtitles"
+    ],
+    "min_project_inr": 3500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f021-w1",
+        "title": "Comedy sketch reels in Tamil",
+        "description": "With two friends I write, act in and edit short comedy sketches about hostel life. We have finished 25 so far, each between 40 and 60 seconds. I write the script first, then cut in VN and add Tamil captions because many people watch without sound."
+      },
+      {
+        "id": "f021-w2",
+        "title": "Reels for a millet snack seller",
+        "description": "Thinai Koodai sells millet laddus and murukku from home. I scripted and edited seven Tamil reels, including a taste test with neighbours and one that shows how the laddus are packed."
+      },
+      {
+        "id": "f021-w3",
+        "title": "Drama club trailer",
+        "description": "The drama club I belong to was staging a one-hour play and needed people to turn up. I made a 50 second trailer from rehearsal footage and voice lines recorded on a phone."
+      }
+    ]
+  },
+  {
+    "id": "f022",
+    "name": "Srujana Kodimyala",
+    "primary_category": "web_development",
+    "secondary_category": "content_writing",
+    "city": "Nizamabad",
+    "communication_languages": [
+      "Telugu",
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "wordpress",
+      "translation",
+      "html-css",
+      "blog-writing",
+      "ecommerce",
+      "product-descriptions"
+    ],
+    "min_project_inr": 5500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f022-w1",
+        "title": "Turmeric farm shop with product stories",
+        "description": "Pasupu Farms sells turmeric powder, dried fingers and pickles straight from the growers. I built the WooCommerce shop and wrote the text for all 16 products, including curcumin level, harvest month and how to store each one. Orders are packed at the farm twice a week, and the site says so clearly."
+      },
+      {
+        "id": "f022-w2",
+        "title": "Telugu version of a women's health website",
+        "description": "Sakhi Arogya, a small non-profit, had 24 pages of health advice only in English. I translated them into everyday Telugu, asked a nurse to check the medical terms and set up the second language in WordPress. Readers can switch between the two versions from any page."
+      },
+      {
+        "id": "f022-w3",
+        "title": "Monthly blog for a millet snack company",
+        "description": "Every month I write two posts for Jonna Junction, one recipe and one explainer about a type of millet. The posts run to about 700 words and are published by me in WordPress with photos and internal links. We plan the topics three months ahead in a shared sheet."
+      }
+    ]
+  },
+  {
+    "id": "f023",
+    "name": "Hukam Singh Bhati",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Jodhpur",
+    "communication_languages": [
+      "Hindi",
+      "Marwari"
+    ],
+    "skills": [
+      "print-design",
+      "poster-design",
+      "menu-design",
+      "logo-design"
+    ],
+    "min_project_inr": 1500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f023-w1",
+        "title": "Menu card for Marudhar Bhojnalaya",
+        "description": "The owner had a handwritten list of 70 dishes and wanted a card that would survive a busy kitchen. I grouped the food into eight sections, set the names in Hindi with English below, and made it a two-fold A3 for lamination. Prices sit in their own column so they can be covered with stickers later."
+      },
+      {
+        "id": "f023-w2",
+        "title": "Shop boards and flex banners",
+        "description": "I have made boards for a tyre shop, a tailor and a mobile repair counter in my area. Most are done in CorelDRAW at full size and sent straight to the flex printer."
+      },
+      {
+        "id": "f023-w3",
+        "title": "Wedding card in Hindi for a cousin's family",
+        "description": "This card had four inserts, one for each function. I typed and arranged the Hindi text, picked a maroon and gold scheme, and stood at the press while the first sheets came out. About 500 sets were printed."
+      }
+    ]
+  },
+  {
+    "id": "f024",
+    "name": "Debabrata Senapaty",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Bhubaneswar",
+    "communication_languages": [
+      "English",
+      "Odia",
+      "Hindi"
+    ],
+    "skills": [
+      "technical-writing",
+      "proofreading",
+      "blog-writing",
+      "seo"
+    ],
+    "min_project_inr": 25000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f024-w1",
+        "title": "User manual for a hospital billing system",
+        "description": "Nirog Ledger sells billing software to small hospitals and had no manual, only support calls. I sat with the support team for a week, then wrote a 90-page English manual with 64 annotated screenshots. It is split by job role, so a cashier reads only 12 pages."
+      },
+      {
+        "id": "f024-w2",
+        "title": "API reference for a parcel tracking service",
+        "description": "This was a full rewrite of developer documentation covering 23 endpoints. Every endpoint got a plain description, a sample request, a sample response and a list of error codes, written in Markdown and kept in the client's Git repository. I tested each sample in Postman before handing it over."
+      },
+      {
+        "id": "f024-w3",
+        "title": "Safety procedures for a rice mill",
+        "description": "Baitarani Rice Mill needed written procedures for machine cleaning, dust control and lockout. I turned the supervisor's notes into nine one-page procedures in English with matching Odia versions. Each page uses numbered steps and a short list of what not to do."
+      }
+    ]
+  },
+  {
+    "id": "f025",
+    "name": "Fidha Rahman Kallingal",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Malappuram",
+    "communication_languages": [
+      "Malayalam",
+      "English"
+    ],
+    "skills": [
+      "social-media-design",
+      "poster-design",
+      "branding"
+    ],
+    "min_project_inr": 2500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f025-w1",
+        "title": "Ramadan offer posts for a home baker",
+        "description": "A home baker wanted a month of posts that did not look like everyone else's lanterns and moons. I made 30 square posts and 12 stories in Canva around close-up crumbs and torn paper textures. The captions on the images were in Malayalam and the prices in English."
+      },
+      {
+        "id": "f025-w2",
+        "title": "College arts fest look",
+        "description": "Our student union needed one look for the arts fest across Instagram, wristbands and stage backdrops. I chose two loud colours and a cut-paper style that volunteers could copy easily. We put out around 45 posts in nine days."
+      },
+      {
+        "id": "f025-w3",
+        "title": "Monthly posts for an abaya boutique",
+        "description": "Every month I prepare 12 posts and matching story frames for a boutique in Tirur. They send phone photos, and I fix the light, cut out the background and place them in a fixed grid."
+      }
+    ]
+  },
+  {
+    "id": "f026",
+    "name": "Sai Kiran Bandaru",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Hyderabad",
+    "communication_languages": [
+      "Telugu",
+      "English",
+      "Hindi"
+    ],
+    "skills": [
+      "shopify",
+      "ecommerce",
+      "payment-integration",
+      "javascript",
+      "responsive-design"
+    ],
+    "min_project_inr": 25000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f026-w1",
+        "title": "Shopify store for Neelambari Handlooms",
+        "description": "Neelambari sells Pochampally and Gadwal sarees and was taking every order on the phone. I set up a Shopify store with 140 products, filters for fabric and price, and a size and care guide on each product page. Razorpay handles cards and UPI, and cash on delivery is limited to pin codes the owner approves."
+      },
+      {
+        "id": "f026-w2",
+        "title": "Subscription checkout for a filter coffee roaster",
+        "description": "Kaapi Kottu wanted customers to receive fresh coffee every two or four weeks without reordering. I connected a subscription app to their existing Shopify theme and rewrote the cart drawer in JavaScript so the delivery interval can be changed there. Failed payments now trigger a retry and an email to the customer."
+      },
+      {
+        "id": "f026-w3",
+        "title": "Faster product pages for Tiny Tamarind Toys",
+        "description": "The toy shop's product pages took about nine seconds to open on a mid-range phone. I removed six unused apps, converted the images to WebP and loaded the review widget only when a visitor scrolls to it. The same page opened in a little over three seconds when we tested it again on that phone."
+      }
+    ]
+  },
+  {
+    "id": "f027",
+    "name": "Ishaan Chattoraj",
+    "primary_category": "graphic_design",
+    "secondary_category": "web_development",
+    "city": "Howrah",
+    "communication_languages": [
+      "English",
+      "Bengali"
+    ],
+    "skills": [
+      "ui-design",
+      "react",
+      "html-css",
+      "presentation-design"
+    ],
+    "min_project_inr": 25000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f027-w1",
+        "title": "Warehouse dashboard for a parts dealer",
+        "description": "Staff at an auto parts dealer were checking stock in four spreadsheets. I designed a dashboard with a low-stock list, a search that accepts part numbers, and a dark mode for the night shift. The warehouse manager tried an early version for a week and asked for bigger rows. I then built the front end in React, while their own developer handled the server."
+      },
+      {
+        "id": "f027-w2",
+        "title": "Library app concept as a final project",
+        "description": "This was a self-chosen project about borrowing books from small community libraries. I interviewed nine readers, sketched the main flow on paper and made a clickable Figma prototype of 22 screens. The part I like most is a shelf view that shows which books are out."
+      },
+      {
+        "id": "f027-w3",
+        "title": "Icon set for a transport tool",
+        "description": "A logistics software team needed 60 icons that stay clear at 16 pixels. I drew them on a fixed grid with one line thickness and exported them as SVG files with sensible names. A small HTML page lists them all so the team can search and copy."
+      }
+    ]
+  },
+  {
+    "id": "f028",
+    "name": "Pragyan Paramita Behera",
+    "primary_category": "content_writing",
+    "secondary_category": "video_editing",
+    "city": "Rourkela",
+    "communication_languages": [
+      "Odia",
+      "Hindi"
+    ],
+    "skills": [
+      "scriptwriting",
+      "youtube",
+      "video-editing",
+      "sound-design",
+      "blog-writing"
+    ],
+    "min_project_inr": 7500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f028-w1",
+        "title": "Odia bedtime story videos",
+        "description": "Jhulana Tales is a small children's channel. I wrote ten original Odia stories, recorded the narration and edited each video in Filmora with still drawings supplied by the client. Soft background sound and slow pacing were chosen because parents play them at night."
+      },
+      {
+        "id": "f028-w2",
+        "title": "Recipe blog in Odia",
+        "description": "There are 45 recipes on the blog, from pakhala to chhena poda. I tested every one in my own kitchen and wrote the measurements in both cups and grams. Older readers asked for larger steps and fewer photos, so later posts follow that."
+      },
+      {
+        "id": "f028-w3",
+        "title": "Training video script for a steel parts workshop",
+        "description": "A workshop in Rourkela needed new helpers to learn gauge reading quickly. My Hindi script breaks it into five short lessons with a question after each. Their supervisor filmed it, and I cut the lessons together and added on-screen labels."
+      }
+    ]
+  },
+  {
+    "id": "f029",
+    "name": "Yazhini Kathiresan",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Salem",
+    "communication_languages": [
+      "Tamil",
+      "English"
+    ],
+    "skills": [
+      "short-form-video",
+      "long-form-video",
+      "video-editing",
+      "motion-graphics",
+      "color-grading",
+      "sound-design",
+      "subtitles",
+      "event-video",
+      "product-video",
+      "youtube",
+      "branding",
+      "ui-design",
+      "presentation-design",
+      "ecommerce",
+      "payment-integration",
+      "backend-api",
+      "copywriting",
+      "product-descriptions",
+      "technical-writing",
+      "email-marketing"
+    ],
+    "min_project_inr": 20000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f029-w1",
+        "title": "End-to-end media project for a retail group",
+        "description": "I took ownership of a media project for a regional retail group from the first discussion to final delivery. The focus was on quality, clear communication and a strong visual story. Several rounds of feedback were handled smoothly."
+      },
+      {
+        "id": "f029-w2",
+        "title": "Customer survey for a silver anklet workshop",
+        "description": "Velli Kolusu Works wanted to know why repeat orders were falling. I called 85 past customers, noted their answers in a spreadsheet and gave the owner a two-page summary of the main complaints."
+      },
+      {
+        "id": "f029-w3",
+        "title": "Creative direction for a wellness brand",
+        "description": "A wellness brand was looking for someone who could bring energy and new thinking to its campaigns. I guided the mood, tone and overall approach. The result was a more confident and connected brand experience."
+      }
+    ]
+  },
+  {
+    "id": "f030",
+    "name": "Ritwika Tomar",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Indore",
+    "communication_languages": [
+      "English",
+      "Hindi"
+    ],
+    "skills": [
+      "copywriting",
+      "landing-page",
+      "email-marketing",
+      "branding",
+      "seo",
+      "product-descriptions"
+    ],
+    "min_project_inr": 40000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f030-w1",
+        "title": "Website copy for a payroll software company",
+        "description": "Tankha Desk had a homepage that listed 31 features and explained none of them. After interviewing six of its customers I rewrote the homepage, the pricing page and four industry pages in English. The new homepage leads with one promise about salary day and has a single button."
+      },
+      {
+        "id": "f030-w2",
+        "title": "Voice and tagline for a millet snack brand",
+        "description": "Mota Anaaj Co was moving from exhibitions to supermarket shelves. I wrote the brand voice guide, a tagline, the story on the back of the pack and short text for eight flavours. The guide is 14 pages and shows what to say and what to avoid with real examples."
+      },
+      {
+        "id": "f030-w3",
+        "title": "Cart reminder emails for a furniture store",
+        "description": "Three emails go out after a shopper leaves without paying, at one hour, one day and four days. I based each on a different worry: size, delivery and assembly. The store's team set them up in Klaviyo from my document."
+      }
+    ]
+  },
+  {
+    "id": "f031",
+    "name": "Abhinav Shankar Pathak",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Bhagalpur",
+    "communication_languages": [
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "blog-writing",
+      "copywriting",
+      "seo",
+      "social-media-captions",
+      "product-descriptions",
+      "scriptwriting",
+      "email-marketing",
+      "technical-writing",
+      "translation",
+      "proofreading",
+      "wordpress",
+      "shopify",
+      "landing-page",
+      "logo-design",
+      "branding",
+      "youtube",
+      "short-form-video",
+      "subtitles"
+    ],
+    "min_project_inr": 5500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f031-w1",
+        "title": "Content support for a silk business",
+        "description": "I worked with a silk business on its content needs over several months. The work covered different formats depending on what was required at the time. The client was happy with the tone and the speed of delivery."
+      },
+      {
+        "id": "f031-w2",
+        "title": "Event coordination for a book fair",
+        "description": "At a four-day book fair I looked after the schedule for 22 stalls and the guest speakers. I kept the volunteer list, handled last-minute room changes and made sure the sound system was ready. The organisers asked me back for the next edition."
+      },
+      {
+        "id": "f031-w3",
+        "title": "Research notes on river trade",
+        "description": "These notes were prepared for a history lecture on trade along the Ganga. I read old gazetteers at the library and listed the main ghats, goods and dates in a table. The speaker used them to prepare the talk."
+      }
+    ]
+  },
+  {
+    "id": "f032",
+    "name": "Rajdeep Solunkhe",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Chhatrapati Sambhajinagar",
+    "communication_languages": [
+      "Hindi",
+      "English",
+      "Marathi"
+    ],
+    "skills": [
+      "logo-design",
+      "branding",
+      "social-media-design",
+      "poster-design",
+      "packaging-design",
+      "illustration",
+      "ui-design",
+      "print-design",
+      "menu-design",
+      "presentation-design",
+      "video-editing",
+      "motion-graphics",
+      "short-form-video",
+      "wordpress",
+      "shopify",
+      "landing-page",
+      "copywriting",
+      "seo"
+    ],
+    "min_project_inr": 5000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f032-w1",
+        "title": "Brand support for a trading firm",
+        "description": "I supported a trading firm with its brand needs over a few months. The work covered different materials as and when they were required. The client was happy with the clean and modern feel."
+      },
+      {
+        "id": "f032-w2",
+        "title": "Photo retouching for a furniture seller",
+        "description": "A furniture seller sent me product photos taken inside the workshop. I removed the backgrounds, corrected the wood colour and straightened the edges in Photoshop."
+      },
+      {
+        "id": "f032-w3",
+        "title": "Creative work for a coaching centre",
+        "description": "The coaching centre wanted to look more professional to parents. I handled the creative side and shared options until they were satisfied. Files were given in all the common formats."
+      }
+    ]
+  },
+  {
+    "id": "f033",
+    "name": "Navjeet Kaur Sekhon",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Patiala",
+    "communication_languages": [
+      "Punjabi",
+      "English"
+    ],
+    "skills": [
+      "long-form-video",
+      "youtube",
+      "sound-design",
+      "video-editing",
+      "short-form-video"
+    ],
+    "min_project_inr": 8000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f033-w1",
+        "title": "Two-camera podcast on Punjabi farming families",
+        "description": "Khet Kahaniyan is an interview podcast where each conversation runs close to an hour. I edited nine episodes, switching between two cameras, cleaning tractor and fan noise in Audition and balancing both voices. Each episode also gave three short clips for Instagram."
+      },
+      {
+        "id": "f033-w2",
+        "title": "Audio repair for a panel discussion",
+        "description": "A women's self-help federation had recorded a 70 minute panel in a hall with heavy echo. I reduced the echo, evened out six speakers and cut the video to 38 minutes. The final file was in Punjabi with no graphics except name strips."
+      },
+      {
+        "id": "f033-w3",
+        "title": "Phulkari maker portrait",
+        "description": "This seven minute film follows one embroiderer from choosing thread to finishing a dupatta. There is no narration, so I relied on her own words and the sound of the needle and cloth. A craft collective used it at the opening of their exhibition."
+      }
+    ]
+  },
+  {
+    "id": "f034",
+    "name": "Meenakshy Vadakkedath",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Thiruvananthapuram",
+    "communication_languages": [
+      "English",
+      "Malayalam"
+    ],
+    "skills": [
+      "logo-design",
+      "branding",
+      "packaging-design",
+      "ui-design",
+      "social-media-design",
+      "print-design",
+      "menu-design",
+      "illustration",
+      "html-css",
+      "javascript",
+      "react",
+      "responsive-design",
+      "ecommerce",
+      "payment-integration",
+      "product-video",
+      "youtube",
+      "subtitles",
+      "blog-writing",
+      "email-marketing",
+      "product-descriptions",
+      "translation"
+    ],
+    "min_project_inr": 10000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f034-w1",
+        "title": "Seating plan and signs for a conference",
+        "description": "A medical association held a one-day conference for 300 people. I prepared the seating plan, name badges and direction signs for the hall. The badge list came from a spreadsheet and changed until the night before."
+      },
+      {
+        "id": "f034-w2",
+        "title": "Scanned archive for a family trust",
+        "description": "A family trust had about 400 old letters and photographs in boxes. I scanned them, cleaned the stains where possible, and named the files by year and sender. Everything was handed over on a hard drive with an index sheet. The work took about five weeks."
+      },
+      {
+        "id": "f034-w3",
+        "title": "Digital refresh for a travel desk",
+        "description": "This project was about giving a travel desk a fresh digital presence. We discussed their goals and then improved the overall look and experience. The result feels simpler and more in line with their values."
+      }
+    ]
+  },
+  {
+    "id": "f035",
+    "name": "Vivek Kushwaha",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Kanpur",
+    "communication_languages": [
+      "Hindi"
+    ],
+    "skills": [
+      "backend-api",
+      "javascript",
+      "html-css",
+      "payment-integration",
+      "react"
+    ],
+    "min_project_inr": 12000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f035-w1",
+        "title": "Stock register for a leather goods workshop",
+        "description": "Workers at Chamak Leathers used to count hides and buckles on paper every Saturday. I built a small web app in Django where each issue and return is entered once and low stock shows in red. It runs on a computer inside the workshop and also opens on phones on the same Wi-Fi."
+      },
+      {
+        "id": "f035-w2",
+        "title": "Online fee payment for a coaching institute",
+        "description": "Parents of Lakshya Point students can now enter a roll number, see the balance and pay through Razorpay. The server checks the payment signature before marking a fee as paid, and a receipt number is created straight away. Refunds are still done by hand from the Razorpay dashboard."
+      },
+      {
+        "id": "f035-w3",
+        "title": "Bus pass request form for a housing society",
+        "description": "Residents fill in one form and the society office approves or rejects it from an admin page. An approved request creates a pass with a QR code that the driver can scan. I wrote the backend in Python and kept the front end as simple HTML."
+      }
+    ]
+  },
+  {
+    "id": "f036",
+    "name": "Karthik Reddy Yanala",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Karimnagar",
+    "communication_languages": [
+      "Telugu"
+    ],
+    "skills": [
+      "html-css",
+      "javascript",
+      "wordpress"
+    ],
+    "min_project_inr": 2000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f036-w1",
+        "title": "Website for a tractor spare parts shop",
+        "description": "I made a small WordPress website for Sri Venkata Tractor Spares. It has a home page, a list of the brands they stock and a contact page with a map. The text on the site is in Telugu."
+      },
+      {
+        "id": "f036-w2",
+        "title": "Wedding invitation page",
+        "description": "A cousin wanted an online invitation instead of printed cards for distant relatives. The page has a countdown written in JavaScript, the two venue maps and a photo slideshow. Around 300 people opened it before the wedding."
+      },
+      {
+        "id": "f036-w3",
+        "title": "Some small website fixes",
+        "description": "I have done different small jobs for local shops. These were things like changing photos, correcting phone numbers and fixing menus that did not open on mobile."
+      }
+    ]
+  },
+  {
+    "id": "f037",
+    "name": "Ekamjot Brar",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Bathinda",
+    "communication_languages": [
+      "Punjabi",
+      "Hindi"
+    ],
+    "skills": [
+      "youtube",
+      "video-editing",
+      "long-form-video"
+    ],
+    "min_project_inr": 3000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f037-w1",
+        "title": "Gaming channel edits",
+        "description": "I edit gameplay videos for a friend who streams mobile games. The streams are long, so I pick the good parts and add zooms, memes and sound effects. Videos usually come out at 8 to 10 minutes."
+      },
+      {
+        "id": "f037-w2",
+        "title": "Tractor review videos",
+        "description": "A dealer near my town reviews used tractors on YouTube. He talks in Punjabi and I cut out the repeated lines, put the model and price on screen and make the thumbnail. We have done 17 videos together."
+      },
+      {
+        "id": "f037-w3",
+        "title": "Various small edits",
+        "description": "I have also done different small editing jobs for people in my area. These include trimming, joining clips and adding music."
+      }
+    ]
+  },
+  {
+    "id": "f038",
+    "name": "Melissa D'Costa",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Mapusa",
+    "communication_languages": [
+      "English",
+      "Konkani",
+      "Hindi"
+    ],
+    "skills": [
+      "wordpress",
+      "shopify",
+      "react",
+      "javascript",
+      "html-css",
+      "ecommerce",
+      "payment-integration",
+      "backend-api",
+      "landing-page",
+      "responsive-design",
+      "ui-design",
+      "logo-design",
+      "branding",
+      "illustration",
+      "packaging-design",
+      "social-media-design",
+      "short-form-video",
+      "youtube",
+      "copywriting",
+      "seo",
+      "blog-writing",
+      "scriptwriting",
+      "email-marketing",
+      "product-video"
+    ],
+    "min_project_inr": 3500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f038-w1",
+        "title": "Guest coordination for a yoga retreat",
+        "description": "During the winter season I managed bookings for a retreat with fourteen rooms in Assagao. I replied to enquiries, kept the room calendar up to date and arranged airport pickups. A shared Google Calendar helped the kitchen know how many guests to expect."
+      },
+      {
+        "id": "f038-w2",
+        "title": "Flea market stall planning",
+        "description": "I organised the stall layout for a Saturday night market with 55 sellers. Each seller got a numbered space, a setup time and a list of rules about lights and power. On the night itself I handled check-in at the gate."
+      },
+      {
+        "id": "f038-w3",
+        "title": "Online work for small businesses",
+        "description": "Several small businesses around Mapusa have asked me for help with their online work. I listen to what they want and find a suitable way to do it. The projects have been of different sizes, and each one taught me something new."
+      }
+    ]
+  },
+  {
+    "id": "f039",
+    "name": "Sayali Kulthe",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Nashik",
+    "communication_languages": [
+      "Marathi",
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "packaging-design",
+      "print-design",
+      "branding",
+      "illustration"
+    ],
+    "min_project_inr": 12000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f039-w1",
+        "title": "Millet snack pouches for Ranmeva Foods",
+        "description": "Ranmeva Foods needed stand-up pouches for six millet snacks in 50 g and 200 g sizes. I drew a small field scene for each grain and gave every flavour its own colour so the row reads clearly on a shop shelf. Two flavours were redrawn because their browns looked the same in the first proof. The dielines came from their pouch supplier, and I delivered print files with separate layers for the matte and gloss areas."
+      },
+      {
+        "id": "f039-w2",
+        "title": "Jaggery box with a tear-open strip",
+        "description": "This was a one kilo carton for a family jaggery unit near Niphad. I redesigned the flat box in Illustrator, set the ingredients and weight panel in Marathi and English, and tested three paper mock-ups with the owner before printing."
+      },
+      {
+        "id": "f039-w3",
+        "title": "Grape farm identity and crate labels",
+        "description": "A grape grower wanted buyers at the market to recognise the crates from a distance. The mark is a single leaf cut from one solid shape, so it still works when stencilled on wood. Crate labels, a letterhead and a weighing slip were part of the same job."
+      }
+    ]
+  },
+  {
+    "id": "f040",
+    "name": "Pallavi Hegde",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Bengaluru",
+    "communication_languages": [
+      "Kannada",
+      "English",
+      "Hindi"
+    ],
+    "skills": [
+      "react",
+      "javascript",
+      "html-css",
+      "landing-page",
+      "responsive-design",
+      "ui-design"
+    ],
+    "min_project_inr": 40000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f040-w1",
+        "title": "Launch page for a home composting kit",
+        "description": "Mannu Box was opening pre-orders and needed one strong page rather than a full site. I designed it in Figma and built it in Next.js, with a scroll sequence that shows how kitchen waste turns into compost in five stages. Two headline versions were tested during the first fortnight, and the clearer one stayed."
+      },
+      {
+        "id": "f040-w2",
+        "title": "Component library for a clinic software company",
+        "description": "Three developers at Swasthya Desk were each styling their own buttons and forms. I built 32 shared React components with TypeScript, documented them in Storybook and checked keyboard use and colour contrast for each. Their patient registration screen was the first one moved to the new library."
+      },
+      {
+        "id": "f040-w3",
+        "title": "Interactive rent versus buy calculator",
+        "description": "A property advisory firm called Nele Homes wanted something useful on its site beyond listings. Visitors move sliders for rent, loan rate and years, and a chart redraws as they do. It is written in React with no server, so the firm embeds it on any page with one line."
+      }
+    ]
+  },
+  {
+    "id": "f041",
+    "name": "Zubair Hassan Mirchal",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Anantnag",
+    "communication_languages": [
+      "Urdu",
+      "English",
+      "Hindi",
+      "Kashmiri"
+    ],
+    "skills": [
+      "blog-writing",
+      "seo",
+      "copywriting",
+      "translation",
+      "proofreading",
+      "technical-writing",
+      "scriptwriting",
+      "email-marketing",
+      "social-media-captions",
+      "product-descriptions",
+      "video-editing",
+      "subtitles",
+      "short-form-video",
+      "youtube",
+      "poster-design",
+      "presentation-design",
+      "wordpress"
+    ],
+    "min_project_inr": 9000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f041-w1",
+        "title": "Guest communication at a houseboat",
+        "description": "For two seasons I answered booking questions for a houseboat owner and kept the guest register. Most messages were about dates, airport pickup and food. I also prepared a daily list for the cook and the boatman."
+      },
+      {
+        "id": "f041-w2",
+        "title": "Data entry for a dry fruit wholesaler",
+        "description": "The wholesaler had paper bills going back three years. I entered around 4,000 of them into a spreadsheet and flagged the ones with missing amounts. The accountant used the file to settle pending payments."
+      },
+      {
+        "id": "f041-w3",
+        "title": "Website content project",
+        "description": "This project involved preparing content for a website in the travel sector. I followed the instructions provided and made revisions after feedback. The pages were clear, engaging and suited to the audience."
+      }
+    ]
+  },
+  {
+    "id": "f042",
+    "name": "Lavanya Chintala",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Warangal",
+    "communication_languages": [
+      "Telugu",
+      "English"
+    ],
+    "skills": [
+      "react",
+      "javascript",
+      "backend-api",
+      "payment-integration"
+    ],
+    "min_project_inr": 30000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f042-w1",
+        "title": "Slot booking app for Smash Point badminton courts",
+        "description": "Players choose one of six courts, pick an hour and pay the advance online. The front end is in React and the API is in Node.js with a PostgreSQL database that locks a slot for five minutes during payment. Before this, the owner kept bookings in a notebook and often promised the same hour twice."
+      },
+      {
+        "id": "f042-w2",
+        "title": "Fee tracking dashboard for a group of preschools",
+        "description": "Chitti Adugulu runs three preschools and wanted one place to see unpaid fees. I built a React dashboard with separate logins for the owner and each branch, monthly totals and a CSV export for the accountant. Receipts are generated as PDF files on the server."
+      },
+      {
+        "id": "f042-w3",
+        "title": "Delivery status API for a courier office",
+        "description": "Orugallu Parcel Service already had an Android app but no way to show customers where a parcel was. I wrote a REST API with eleven endpoints, token login and a public tracking lookup limited to twenty requests a minute. It came with a Postman collection and written notes for their app developer."
+      }
+    ]
+  },
+  {
+    "id": "f043",
+    "name": "Shalini Mithilesh Jha",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Darbhanga",
+    "communication_languages": [
+      "Hindi",
+      "Maithili",
+      "English"
+    ],
+    "skills": [
+      "translation",
+      "proofreading",
+      "blog-writing"
+    ],
+    "min_project_inr": 2500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f043-w1",
+        "title": "Makhana farming handbook in Hindi and Maithili",
+        "description": "A growers' group called Kamala Pokhar Samiti had a 36-page English handbook that its members could not read. I translated it into Hindi first and then into Maithili, keeping the local words farmers use for pond depth and seed grades. Two growers read the draft aloud with me and we changed about forty terms."
+      },
+      {
+        "id": "f043-w2",
+        "title": "Proofreading a Hindi short story collection",
+        "description": "Eleven stories by a retired schoolteacher needed checking before a small print run. I corrected spelling, matras and punctuation in Word with tracked changes, and kept a separate sheet of names so that they stayed the same across stories."
+      },
+      {
+        "id": "f043-w3",
+        "title": "Festival articles for a Mithila culture website",
+        "description": "I wrote six Hindi articles of 700 to 900 words on Sama Chakeva, Chaurchan and other local festivals. Most of the material came from talking to older women in two villages near Darbhanga. The site, Angan Mithila, published one each month."
+      }
+    ]
+  },
+  {
+    "id": "f044",
+    "name": "Yashodhara Malviya",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Ujjain",
+    "communication_languages": [
+      "Hindi",
+      "English",
+      "Marathi"
+    ],
+    "skills": [
+      "copywriting",
+      "social-media-captions",
+      "translation"
+    ],
+    "min_project_inr": 4500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f044-w1",
+        "title": "Instagram captions for a boutique hotel",
+        "description": "Shipra Courtyard is a nine-room hotel and wanted a calm voice online. I wrote three months of captions, 36 in all, in English with a Hindi line under each. Posts were planned around festivals and quiet weekdays when rooms stay empty."
+      },
+      {
+        "id": "f044-w2",
+        "title": "Cafe menu text in two languages",
+        "description": "Short descriptions for 48 dishes at a vegetarian cafe, in Hindi and English. The owner wanted to avoid fancy words, so each line only says what is in the dish and how spicy it is."
+      },
+      {
+        "id": "f044-w3",
+        "title": "Marathi and Hindi wedding invitations",
+        "description": "Families come to me for invitation wording that suits both sides of a wedding. I have written about twenty of these in Marathi, Hindi or both. Some are formal and a few rhyme."
+      }
+    ]
+  },
+  {
+    "id": "f045",
+    "name": "Lovepreet Mangat",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Mohali",
+    "communication_languages": [
+      "Punjabi",
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "video-editing",
+      "short-form-video",
+      "long-form-video",
+      "motion-graphics",
+      "color-grading",
+      "sound-design",
+      "subtitles",
+      "product-video",
+      "event-video",
+      "youtube",
+      "html-css",
+      "javascript",
+      "react",
+      "wordpress",
+      "shopify",
+      "landing-page",
+      "responsive-design",
+      "seo",
+      "blog-writing",
+      "scriptwriting",
+      "logo-design",
+      "social-media-design"
+    ],
+    "min_project_inr": 10000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f045-w1",
+        "title": "Guest coordination for a business meet",
+        "description": "I managed guest coordination for a one-day business meet with about 120 people. My job was to confirm attendance by phone, prepare name badges and guide speakers to the stage on time."
+      },
+      {
+        "id": "f045-w2",
+        "title": "Digital growth project for an immigration consultant",
+        "description": "The client wanted to improve their digital presence and reach more families. I worked closely with the team on planning and execution across channels. The project covered several areas and was completed in stages."
+      },
+      {
+        "id": "f045-w3",
+        "title": "Photo sorting for a portrait studio",
+        "description": "Noor Portrait Studio had a backlog of images from 35 family shoots. I sorted the photos into folders by date and client, removed blurred frames and prepared contact sheets for selection."
+      }
+    ]
+  },
+  {
+    "id": "f046",
+    "name": "Paominlun Haokip",
+    "primary_category": "content_writing",
+    "secondary_category": "video_editing",
+    "city": "Churachandpur",
+    "communication_languages": [
+      "English",
+      "Thadou",
+      "Meitei"
+    ],
+    "skills": [
+      "scriptwriting",
+      "video-editing",
+      "subtitles",
+      "color-grading",
+      "copywriting",
+      "event-video"
+    ],
+    "min_project_inr": 18000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f046-w1",
+        "title": "Fundraising film for a hill school",
+        "description": "Lamka Hill School needed money for a science room. I wrote the English script, interviewed four students and edited a five-minute film in Premiere Pro, including the colour work. A one-minute version was cut for donors who only open messages on their phones."
+      },
+      {
+        "id": "f046-w2",
+        "title": "Highlights of a two-day music festival",
+        "description": "Three camera operators gave me footage from 16 bands. I edited a four-minute highlights film and separate clips for each band, matching the colour between cameras and syncing the sound from the mixing desk. The festival had everything within eight days."
+      },
+      {
+        "id": "f046-w3",
+        "title": "Annual report for a farmers' cooperative",
+        "description": "The cooperative grows ginger and king chilli and reports to two funders. I turned its field notes and accounts into a 28-page English report with six short farmer profiles. Numbers were checked with the accountant line by line."
+      }
+    ]
+  },
+  {
+    "id": "f047",
+    "name": "Mohd Faizan Siddiqui",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Aligarh",
+    "communication_languages": [
+      "Hindi",
+      "Urdu",
+      "English"
+    ],
+    "skills": [
+      "wordpress",
+      "ecommerce",
+      "payment-integration",
+      "html-css"
+    ],
+    "min_project_inr": 10000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f047-w1",
+        "title": "WooCommerce shop for a brass hardware maker",
+        "description": "Rafiq Brass Works makes door handles and locks and wanted to sell directly to homeowners. I set up WooCommerce with 85 products, finish options such as antique and satin, and shipping rates based on weight. Payments go through PayU, and bulk buyers can ask for a quote instead of checking out."
+      },
+      {
+        "id": "f047-w2",
+        "title": "Urdu poetry magazine website",
+        "description": "Safha-e-Sukhan is a small quarterly magazine that wanted its past issues online. The WordPress theme runs right to left with a Nastaliq web font, and readers can browse by poet or by issue. I uploaded nine issues and showed the editor how to add the next one."
+      },
+      {
+        "id": "f047-w3",
+        "title": "Repairing a hacked bakery website",
+        "description": "Visitors to Crumb Lane Bakery's site were being sent to spam pages. I cleaned the infected files, replaced two abandoned plugins, reset all the logins and restored the shop from a clean backup. The site now has weekly backups and a login limit."
+      }
+    ]
+  },
+  {
+    "id": "f048",
+    "name": "Gurnoor Dhaliwal",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Ludhiana",
+    "communication_languages": [
+      "Punjabi",
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "event-video",
+      "color-grading",
+      "video-editing",
+      "sound-design"
+    ],
+    "min_project_inr": 12000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f048-w1",
+        "title": "Three-day Anand Karaj wedding film",
+        "description": "This was a 22 minute film for a family in Jagraon, cut from four cameras and a drone. I synced the gurdwara audio separately so the kirtan stayed clean, then graded everything in DaVinci Resolve to match across daylight and evening shots. The family also received a four minute highlight version."
+      },
+      {
+        "id": "f048-w2",
+        "title": "Same-day edit for a reception",
+        "description": "The couple wanted a short film of the morning ceremony shown at their reception the same night. I edited at the venue on a laptop and delivered a three and a half minute cut about 40 minutes before guests arrived."
+      },
+      {
+        "id": "f048-w3",
+        "title": "Hosiery trade fair recap",
+        "description": "Bright Loom Knits took a stall at a two-day trade fair and asked for a recap to send to dealers. I put together a 90 second video with buyer reactions, shots of the winter range and ambient hall sound mixed under music. A silent version with captions was made for their showroom screen."
+      }
+    ]
+  },
+  {
+    "id": "f049",
+    "name": "Thoiba Ningthoujam",
+    "primary_category": "content_writing",
+    "secondary_category": "video_editing",
+    "city": "Imphal",
+    "communication_languages": [
+      "Meitei"
+    ],
+    "skills": [
+      "scriptwriting",
+      "youtube",
+      "video-editing",
+      "subtitles",
+      "long-form-video"
+    ],
+    "min_project_inr": 12000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f049-w1",
+        "title": "Scripts for a channel about Manipuri food",
+        "description": "The channel, Chakhum Stories, covers one dish per episode. I researched and wrote 14 scripts in Meitei, each running eight to ten minutes, with shot suggestions in the margin. Interview questions for the home cooks were part of the job too."
+      },
+      {
+        "id": "f049-w2",
+        "title": "Editing a 22-minute film on Loktak fishers",
+        "description": "From around nine hours of footage I cut a 22-minute documentary for a local environment group. I edited it in DaVinci Resolve, cleaned up the boat engine noise and added English subtitles to the Meitei interviews. A six-minute cut was made for school screenings."
+      },
+      {
+        "id": "f049-w3",
+        "title": "Radio play on traffic safety",
+        "description": "A youth club asked for a 15-minute radio play that would not sound like a lecture. My script follows two brothers sharing one scooter and has five speaking parts. The club recorded it themselves in Meitei."
+      }
+    ]
+  },
+  {
+    "id": "f050",
+    "name": "Debolina Sarkhel",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Kolkata",
+    "communication_languages": [
+      "Bengali",
+      "English",
+      "Hindi"
+    ],
+    "skills": [
+      "illustration",
+      "poster-design",
+      "print-design"
+    ],
+    "min_project_inr": 8000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f050-w1",
+        "title": "Picture book about a tram that gets lost",
+        "description": "I illustrated a 24-page Bengali picture book for a small children's press. Every spread was painted in gouache, scanned, and cleaned in Photoshop. The writer and I planned the page turns together with pencil thumbnails before any painting began."
+      },
+      {
+        "id": "f050-w2",
+        "title": "Puja pandal poster series",
+        "description": "For a neighbourhood puja committee in Behala I made four A2 posters, one for each main day. The drawings borrow the thick outlines of Kalighat painting, with only red, black and off-white ink."
+      },
+      {
+        "id": "f050-w3",
+        "title": "Cover drawings for a poetry quarterly",
+        "description": "Three issues of a poetry magazine carried my ink drawings on the front. The editor sent me the poems and left the subject open. Each cover was drawn at actual size and printed in a single colour on textured paper."
+      }
+    ]
+  },
+  {
+    "id": "f051",
+    "name": "Ishfaq Ahmad Wagay",
+    "primary_category": "content_writing",
+    "secondary_category": "video_editing",
+    "city": "Baramulla",
+    "communication_languages": [
+      "Kashmiri",
+      "Urdu"
+    ],
+    "skills": [
+      "scriptwriting",
+      "short-form-video",
+      "video-editing",
+      "social-media-captions"
+    ],
+    "min_project_inr": 4000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f051-w1",
+        "title": "Apple orchard reels, written and edited",
+        "description": "An orchard owner near Sopore wanted to show buyers how apples are picked and graded. I wrote short Urdu voiceovers and cut 12 vertical reels of 30 to 45 seconds in CapCut. The footage came from his phone, so I spent time fixing shaky clips and wind noise."
+      },
+      {
+        "id": "f051-w2",
+        "title": "Comedy sketches in Kashmiri",
+        "description": "With two friends I write and edit sketches about family life, weddings and power cuts. There are 27 so far, most of them under 90 seconds. I do the writing and the edit, and they act."
+      },
+      {
+        "id": "f051-w3",
+        "title": "Trek descriptions for a guide service",
+        "description": "Text for seven trekking routes, in simple Urdu. Every route has the distance, height gain, water points and what to carry. The guide checked the facts and I kept the style plain."
+      }
+    ]
+  },
+  {
+    "id": "f052",
+    "name": "Mridusmita Gogoi",
+    "primary_category": "video_editing",
+    "secondary_category": "graphic_design",
+    "city": "Jorhat",
+    "communication_languages": [
+      "Assamese",
+      "English"
+    ],
+    "skills": [
+      "product-video",
+      "short-form-video",
+      "packaging-design",
+      "branding",
+      "illustration"
+    ],
+    "min_project_inr": 5000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f052-w1",
+        "title": "Pouch and label design for Xeujia Pat tea",
+        "description": "Xeujia Pat sells small-batch green and black tea from a family garden. I drew a two-leaf illustration by hand, finished it in Illustrator and designed pouches for four variants in 100 and 250 gram sizes. Print files were supplied with cut lines and a separate layer for the matte finish."
+      },
+      {
+        "id": "f052-w2",
+        "title": "Tea brewing videos for online listings",
+        "description": "After the pouches were printed, the same garden asked me for videos to place on their product pages. I shot and edited four 20 second clips showing the leaf, the pour and the colour of the cup, with English text for water temperature and time."
+      },
+      {
+        "id": "f052-w3",
+        "title": "Mekhela chador weaving reel series",
+        "description": "Five reels were made for a weaver who takes orders through Instagram. Each covers one motif, showing it on the loom first and then on a finished set. I recorded the loom sound separately because the phone audio was too harsh."
+      }
+    ]
+  },
+  {
+    "id": "f053",
+    "name": "Saurabh Kishore Verma",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Patna",
+    "communication_languages": [
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "blog-writing",
+      "seo",
+      "proofreading",
+      "technical-writing"
+    ],
+    "min_project_inr": 10000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f053-w1",
+        "title": "Personal finance explainers in Hindi",
+        "description": "I wrote 40 Hindi explainers for Bachat Path, a site for first-time savers. Subjects include fixed deposits, term insurance, filing a tax return and spotting loan app fraud. Every piece has a worked example in rupees and a list of the official sources I used."
+      },
+      {
+        "id": "f053-w2",
+        "title": "Updating old exam preparation articles",
+        "description": "Gyan Setu Prep had 110 articles with outdated syllabus details. I checked each against the official notices, merged 34 that overlapped and rewrote the rest in clear Hindi. A spreadsheet records what changed and when each page should be checked again."
+      },
+      {
+        "id": "f053-w3",
+        "title": "Farm loan application guide",
+        "description": "A 16-page Hindi booklet that takes a farmer through a crop loan form field by field. I collected real mistakes from staff at two rural bank branches and built the warnings around them. The language stays at about class 6 level."
+      }
+    ]
+  },
+  {
+    "id": "f054",
+    "name": "Tanaya Bhosekar",
+    "primary_category": "graphic_design",
+    "secondary_category": "web_development",
+    "city": "Mumbai",
+    "communication_languages": [
+      "English",
+      "Hindi",
+      "Marathi"
+    ],
+    "skills": [
+      "ui-design",
+      "shopify",
+      "ecommerce",
+      "branding",
+      "responsive-design",
+      "packaging-design"
+    ],
+    "min_project_inr": 35000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f054-w1",
+        "title": "Online store for Sutradhaar Sarees",
+        "description": "Sutradhaar had 140 handloom sarees and was selling only through exhibitions. I designed the store in Figma and set it up on Shopify, changing the theme's Liquid files to add a drape video and a weaver note on each product page. Filters by weave, colour and price were tested on phones first. The family now adds new sarees on their own."
+      },
+      {
+        "id": "f054-w2",
+        "title": "Skincare brand from name to shelf",
+        "description": "A chemist starting her own skincare line asked for everything visual. I created the logo, a type system, labels for seven bottles and the outer cartons, with batch and expiry areas planned for the filling line. The cartons use one paper stock to keep the minimum order small."
+      },
+      {
+        "id": "f054-w3",
+        "title": "Checkout redesign for a plant nursery",
+        "description": "Shoppers were leaving this nursery's site at the address step. I redrew the cart and checkout as a single page, moved delivery areas to the start, and wrote clearer error messages. The screens were handed over in Figma with notes for mobile and desktop sizes."
+      }
+    ]
+  },
+  {
+    "id": "f055",
+    "name": "Dhruvil Sorathiya",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Surat",
+    "communication_languages": [
+      "Gujarati",
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "short-form-video",
+      "video-editing",
+      "social-media-captions"
+    ],
+    "min_project_inr": 1500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f055-w1",
+        "title": "Saree reels for my uncle's shop",
+        "description": "My uncle sells printed sarees in a wholesale market and had never posted a video. I made 20 reels in CapCut from clips he took on his phone, mostly draping shots and fabric close-ups. I also wrote the Hinglish captions and hashtags for each post."
+      },
+      {
+        "id": "f055-w2",
+        "title": "Locho stall food reel",
+        "description": "I filmed and edited a 30 second reel for a locho stall near my house. It has fast cuts, trending audio and the price shown at the end."
+      },
+      {
+        "id": "f055-w3",
+        "title": "Cricket tournament clips",
+        "description": "Our society held a tennis ball cricket tournament with eight teams. I cut the best catches and sixes into 12 vertical clips and added a scoreboard strip made in CapCut."
+      }
+    ]
+  },
+  {
+    "id": "f056",
+    "name": "Himjyoti Phukan",
+    "primary_category": "video_editing",
+    "secondary_category": "graphic_design",
+    "city": "Dibrugarh",
+    "communication_languages": [
+      "Assamese",
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "motion-graphics",
+      "logo-design",
+      "branding",
+      "video-editing",
+      "illustration",
+      "youtube"
+    ],
+    "min_project_inr": 9000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f056-w1",
+        "title": "Explainer on flood safety for a local NGO",
+        "description": "Naoka Relief Forum needed a video that children and older people could both follow. I illustrated 26 flat scenes in Illustrator and animated them into a two minute explainer in After Effects. Separate voice tracks were fitted in Assamese and Hindi."
+      },
+      {
+        "id": "f056-w2",
+        "title": "Logo and identity for a homestay",
+        "description": "Dihing Bari is a four-room homestay built on stilts. My logo turns the roof and stilts into a simple mark, and I supplied it in one colour, full colour and a small version for stamps. The job also covered a signboard, key tags and a two-page style sheet."
+      },
+      {
+        "id": "f056-w3",
+        "title": "Animated intro pack for a quiz channel",
+        "description": "A general knowledge channel on YouTube was using a stock intro. I replaced it with a six second animated opening, a countdown timer, lower thirds and an end screen. Everything was handed over as Premiere Pro templates so the owner can change the text."
+      }
+    ]
+  },
+  {
+    "id": "f057",
+    "name": "Nausheen Bano Ansari",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Bhopal",
+    "communication_languages": [
+      "Urdu",
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "translation",
+      "proofreading",
+      "scriptwriting",
+      "subtitles"
+    ],
+    "min_project_inr": 6000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f057-w1",
+        "title": "Urdu to English translation of family letters",
+        "description": "A family in Bhopal had 58 handwritten Urdu letters from the 1950s that the grandchildren could not read. I typed them in Urdu, translated them into English and added short notes on old words and places. They received both versions in one Word file, arranged by date."
+      },
+      {
+        "id": "f057-w2",
+        "title": "Subtitle translation for a Hindi web series",
+        "description": "Five episodes of about 25 minutes each needed English subtitles. I translated from the audio because the script had changed during the shoot, and delivered timed SRT files made in Aegisub. Jokes and Bhopali slang took the most work."
+      },
+      {
+        "id": "f057-w3",
+        "title": "Health leaflets in Hindi and Urdu",
+        "description": "Sehat Saathi Trust had leaflets on anaemia and vaccination written in formal English. My versions in Hindi and Urdu use everyday words and short sentences, and each fits on one A5 side. A health worker tried them out with a group of mothers before printing."
+      }
+    ]
+  },
+  {
+    "id": "f058",
+    "name": "Subhashree Mohapatra Dash",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Sambalpur",
+    "communication_languages": [
+      "English",
+      "Hindi",
+      "Odia"
+    ],
+    "skills": [
+      "copywriting",
+      "blog-writing",
+      "seo",
+      "email-marketing",
+      "product-descriptions",
+      "social-media-captions",
+      "technical-writing",
+      "proofreading",
+      "translation",
+      "scriptwriting",
+      "social-media-design",
+      "poster-design",
+      "presentation-design",
+      "branding",
+      "ui-design",
+      "html-css",
+      "wordpress",
+      "landing-page",
+      "ecommerce",
+      "video-editing",
+      "youtube",
+      "motion-graphics"
+    ],
+    "min_project_inr": 15000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f058-w1",
+        "title": "Brand communication for a growing company",
+        "description": "The company was expanding and wanted its communication to feel more professional. I took care of the writing side and worked closely with the founders to understand their vision. The final material was used across several channels."
+      },
+      {
+        "id": "f058-w2",
+        "title": "Customer survey for a sari showroom",
+        "description": "A sari showroom in Sambalpur wanted to know why weekday sales had dropped. I spoke to 75 shoppers over two weeks and entered their answers in Excel. My summary for the owner showed that parking and closing time mattered more than price."
+      },
+      {
+        "id": "f058-w3",
+        "title": "Digital campaign assistance",
+        "description": "I assisted a marketing team during a festive campaign. My role included planning, coordination and content across platforms. We met every deadline and the campaign was well received."
+      }
+    ]
+  },
+  {
+    "id": "f059",
+    "name": "Ankita Priyadarshini Swain",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Cuttack",
+    "communication_languages": [
+      "Odia",
+      "English",
+      "Hindi"
+    ],
+    "skills": [
+      "blog-writing",
+      "seo",
+      "copywriting"
+    ],
+    "min_project_inr": 5000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f059-w1",
+        "title": "Dental clinic blog, 18 articles",
+        "description": "Over six months I wrote 18 English articles for Mahanadi Dental Care on root canals, braces, children's teeth and costs. Topics came from Google Search Console queries and from questions patients asked at the front desk. The dentist checked every article for accuracy before it went live."
+      },
+      {
+        "id": "f059-w2",
+        "title": "Local search pages for a packers and movers firm",
+        "description": "The firm wanted a page for each of the 12 cities it serves without repeating the same text. I called the branch managers and built every page around real routes, building rules and price ranges. Titles, meta descriptions and internal links were included."
+      },
+      {
+        "id": "f059-w3",
+        "title": "Silver filigree buying guide",
+        "description": "A 2,200-word English guide for a tarakasi jewellery shop in Cuttack. It explains purity marks, cleaning and fair prices, and ends with eight common questions. I structured the headings around the phrases shoppers search for."
+      }
+    ]
+  },
+  {
+    "id": "f060",
+    "name": "Abhinav Pothuvath",
+    "primary_category": "graphic_design",
+    "secondary_category": "web_development",
+    "city": "Kozhikode",
+    "communication_languages": [
+      "Malayalam",
+      "English"
+    ],
+    "skills": [
+      "ui-design",
+      "html-css",
+      "javascript",
+      "responsive-design",
+      "landing-page"
+    ],
+    "min_project_inr": 18000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f060-w1",
+        "title": "Clinic booking screens for Aarogya Kendram",
+        "description": "Patients at this physiotherapy clinic were booking by phone and often got the wrong slot. I designed 14 mobile screens in Figma covering therapist choice, time slots and reminders, then watched five patients try the prototype."
+      },
+      {
+        "id": "f060-w2",
+        "title": "Hand-coded page for a houseboat owner",
+        "description": "A houseboat owner in Alappuzha needed one fast page that opens well on weak mobile data. I designed it and built it myself in plain HTML, CSS and a little JavaScript for the photo gallery and date enquiry form. All the images together come to under 600 KB. The owner gets each enquiry by email."
+      },
+      {
+        "id": "f060-w3",
+        "title": "Component kit for a school fee app",
+        "description": "A two-person software team asked me to bring order to their fee payment app. I made a Figma library of 38 components with states for error, empty and loading, and wrote the matching CSS variables for their developer. Colour contrast was checked for every text style."
+      }
+    ]
+  },
+  {
+    "id": "f061",
+    "name": "Soham Dastidar",
+    "primary_category": "graphic_design",
+    "secondary_category": "web_development",
+    "city": "Siliguri",
+    "communication_languages": [
+      "Bengali",
+      "Hindi",
+      "English",
+      "Nepali"
+    ],
+    "skills": [
+      "wordpress",
+      "logo-design",
+      "social-media-design",
+      "landing-page"
+    ],
+    "min_project_inr": 9000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f061-w1",
+        "title": "Homestay website with room pages",
+        "description": "A homestay near Kalimpong was depending fully on travel agents for bookings. I set up a WordPress site with five room pages, a map and an enquiry form that reaches the owner by email. I also showed the owner's daughter how to change prices and photos without calling me."
+      },
+      {
+        "id": "f061-w2",
+        "title": "Logo and tea tin label for Pahari Patta",
+        "description": "Pahari Patta sells loose tea from two gardens. The logo joins a leaf with a ridge line and stays readable at 15 mm on the lid. Labels were made for four round tins, with the brewing steps shown as small icons."
+      },
+      {
+        "id": "f061-w3",
+        "title": "Trek group posts and route cards",
+        "description": "For a weekend trekking group I designed Instagram route cards showing distance, height gained and what to carry. There are 18 so far, all from one Photoshop file with locked positions."
+      }
+    ]
+  },
+  {
+    "id": "f062",
+    "name": "Linthoi Khumanthem",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Thoubal",
+    "communication_languages": [
+      "Meitei",
+      "English",
+      "Hindi"
+    ],
+    "skills": [
+      "blog-writing",
+      "translation",
+      "product-descriptions"
+    ],
+    "min_project_inr": 1500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f062-w1",
+        "title": "Handloom product text for a weavers' group",
+        "description": "Leirang Weavers sells phanek and scarves made by 15 women. I wrote English descriptions for 32 products and translated them into Meitei so the weavers could check what was being said about their work."
+      },
+      {
+        "id": "f062-w2",
+        "title": "Travel posts on Manipur markets",
+        "description": "Four blog posts in English about Ima Keithel and smaller evening markets. I visited each one and wrote about what is sold, when to go and how to ask before taking photos."
+      },
+      {
+        "id": "f062-w3",
+        "title": "Children's stories from Meitei to English",
+        "description": "My aunt knows many folk tales, so I recorded and translated eight of them. The English is meant for children of about seven to ten. A school library in Thoubal keeps a printed copy."
+      }
+    ]
+  },
+  {
+    "id": "f063",
+    "name": "Anurag Tripathi",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Lucknow",
+    "communication_languages": [
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "html-css",
+      "landing-page",
+      "responsive-design"
+    ],
+    "min_project_inr": 1500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f063-w1",
+        "title": "One-page site for a chikan kurta seller",
+        "description": "I made a single page for Zari Gali, a small shop in Aminabad that sells hand-embroidered kurtas. It has a photo grid of eighteen pieces, the shop timings and a button that opens a WhatsApp chat. Everything is plain HTML and CSS, hosted free on Netlify."
+      },
+      {
+        "id": "f063-w2",
+        "title": "Practice copy of a food ordering screen",
+        "description": "To learn CSS grid I rebuilt a food ordering menu screen from a design file I found in a tutorial. The layout works on phone and desktop, but the buttons do not place real orders. It was not made for a client."
+      },
+      {
+        "id": "f063-w3",
+        "title": "Tuition centre admission page",
+        "description": "Gyan Deep Classes needed a page to share before their April batch. It lists the subjects for classes 8 to 10, the fee table and a Google Form for admission enquiries. I finished it in three days and checked it on four different phones."
+      }
+    ]
+  },
+  {
+    "id": "f064",
+    "name": "Nivedya Suresh Panikkar",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Thrissur",
+    "communication_languages": [
+      "Malayalam"
+    ],
+    "skills": [
+      "poster-design",
+      "illustration",
+      "social-media-design",
+      "print-design"
+    ],
+    "min_project_inr": 4000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f064-w1",
+        "title": "Posters for a short film festival",
+        "description": "A film society runs a three-day short film festival every winter. I made the main poster and one smaller poster for each of the 11 selected films, all built from film strip shapes. The titles are in Malayalam lettering that I drew on a tablet. Prints were A3, with square versions for Instagram."
+      },
+      {
+        "id": "f064-w2",
+        "title": "Temple festival notice booklet",
+        "description": "The committee needed a 12-page booklet with the programme for ten days. I arranged the timings in tables, placed the sponsor names fairly, and drew an elephant border for the cover. The full text was in Malayalam and went through three rounds of corrections."
+      },
+      {
+        "id": "f064-w3",
+        "title": "Health awareness cards for a panchayat ward",
+        "description": "These were eight cards about dengue, clean water and vaccination. I used simple drawings of a grandmother and her grandson so that older readers would stay interested. The ward members shared them in WhatsApp groups and pinned prints at the ration shop."
+      }
+    ]
+  },
+  {
+    "id": "f065",
+    "name": "Nabajit Basumatary",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Kokrajhar",
+    "communication_languages": [
+      "Bodo",
+      "Assamese",
+      "Hindi"
+    ],
+    "skills": [
+      "event-video",
+      "long-form-video",
+      "color-grading",
+      "video-editing"
+    ],
+    "min_project_inr": 5500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f065-w1",
+        "title": "Bagurumba performance film",
+        "description": "Eighteen dancers performed Bagurumba in an open field, and I filmed it with two cameras over one afternoon. The finished film is nine minutes long and keeps the full dance without cutting away from the footwork. I corrected the colour because clouds changed the light halfway through."
+      },
+      {
+        "id": "f065-w2",
+        "title": "Football final highlights",
+        "description": "A local youth club asked for highlights of its knockout final. I reduced 95 minutes of play to a six minute video with goal replays and Bodo commentary recorded afterwards."
+      },
+      {
+        "id": "f065-w3",
+        "title": "Forest guide interviews",
+        "description": "An eco-camp near Manas wanted visitors to meet its guides before arriving. I edited four interviews of about three minutes each, mixing Bodo and Hindi speech with wildlife shots supplied by the camp. Hindi subtitles were added wherever a guide spoke Bodo."
+      }
+    ]
+  },
+  {
+    "id": "f066",
+    "name": "Nafisa Begum Shaikh",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Hubballi",
+    "communication_languages": [
+      "Kannada",
+      "Hindi",
+      "Urdu",
+      "English"
+    ],
+    "skills": [
+      "shopify",
+      "ecommerce",
+      "html-css"
+    ],
+    "min_project_inr": 6000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f066-w1",
+        "title": "Spice store on Shopify for Masala Mane",
+        "description": "Masala Mane is run by two sisters who grind spice mixes at home. I set up their Shopify store on a free theme with 22 products, three pack sizes for each and flat shipping across Karnataka. We spent one afternoon on a call so they could learn to print order labels."
+      },
+      {
+        "id": "f066-w2",
+        "title": "Festival gift box page for a dry fruit shop",
+        "description": "For Diwali, Badami Bros wanted customers to build their own gift box. I added a page where a buyer picks four, six or nine items and sees the total change before adding the box to the cart. The section was written in Liquid, so they can reuse it for Eid with new pictures."
+      },
+      {
+        "id": "f066-w3",
+        "title": "Moving a jewellery seller from Instagram to a store",
+        "description": "Jhumka Junction had 60 designs spread across Instagram posts with prices only in messages. I put them into a spreadsheet, cleaned up the names and imported everything into a new online store. UPI and card payments were switched on through the built-in payment settings."
+      }
+    ]
+  },
+  {
+    "id": "f067",
+    "name": "Anjali Menokkil",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Kochi",
+    "communication_languages": [
+      "English",
+      "Malayalam",
+      "Hindi",
+      "Tamil"
+    ],
+    "skills": [
+      "presentation-design",
+      "print-design",
+      "ui-design"
+    ],
+    "min_project_inr": 20000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f067-w1",
+        "title": "Investor deck for a cold storage startup",
+        "description": "The founders came with 41 crowded slides and a meeting eight days away. I cut the story to 16 slides, redrew the unit cost table as one simple diagram, and built everything as editable PowerPoint shapes. A longer reading version with notes went out by email after the meeting."
+      },
+      {
+        "id": "f067-w2",
+        "title": "Annual report for a fisheries trust",
+        "description": "Working from Word files and spreadsheets, I designed a 64-page annual report in InDesign. Twenty-two charts share one visual style, and the maps show each landing centre the trust supports. Photos came from the trust's own field staff, so I corrected the colour on most of them. It was delivered as a printed book and a tagged PDF for screen readers."
+      },
+      {
+        "id": "f067-w3",
+        "title": "Slide template for a training company",
+        "description": "Trainers at this company kept breaking the old template, so I started from how they really work. The new master has 28 layouts, fixed colour choices and placeholders for photos and tables. I ran a one-hour session to show the team how to use it."
+      }
+    ]
+  },
+  {
+    "id": "f068",
+    "name": "Anjali Naik Gaonkar",
+    "primary_category": "web_development",
+    "secondary_category": "content_writing",
+    "city": "Panaji",
+    "communication_languages": [
+      "Konkani",
+      "Marathi",
+      "English",
+      "Hindi"
+    ],
+    "skills": [
+      "technical-writing",
+      "javascript",
+      "backend-api",
+      "react",
+      "proofreading"
+    ],
+    "min_project_inr": 20000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f068-w1",
+        "title": "Developer documentation for a ferry ticket API",
+        "description": "Mandovi Transit Labs had a working API that partner apps could not figure out. I wrote a getting started guide, reference pages for 27 endpoints and a page explaining every error code. Each code sample was run against their test server before it went into the docs."
+      },
+      {
+        "id": "f068-w2",
+        "title": "Volunteer scheduling tool for a turtle rescue group",
+        "description": "Night patrols on two beaches were being planned in a chat group, and shifts were missed. I built a React app where volunteers claim a shift and the coordinator sees gaps for the coming week. Reminders go out by email at five in the evening through a small Node.js service."
+      },
+      {
+        "id": "f068-w3",
+        "title": "User manual for hotel billing software",
+        "description": "This 48-page manual was written for front desk staff who use Suvarn Billing every day. I sat with two receptionists, noted where they got stuck and organised the chapters around those tasks. Screenshots were retaken for the new version, and the whole text was proofread twice."
+      }
+    ]
+  },
+  {
+    "id": "f069",
+    "name": "Lavanya Shekhawat",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Bikaner",
+    "communication_languages": [
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "branding",
+      "logo-design",
+      "ui-design",
+      "social-media-design",
+      "poster-design",
+      "packaging-design",
+      "illustration",
+      "print-design",
+      "menu-design",
+      "presentation-design",
+      "motion-graphics",
+      "short-form-video",
+      "video-editing",
+      "product-video",
+      "subtitles",
+      "html-css",
+      "wordpress",
+      "shopify",
+      "ecommerce",
+      "landing-page",
+      "copywriting",
+      "social-media-captions",
+      "seo",
+      "proofreading"
+    ],
+    "min_project_inr": 6000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f069-w1",
+        "title": "Visual direction for a lifestyle label",
+        "description": "I worked with a young lifestyle label on its visual direction. We explored moods, colours and references before agreeing on a path."
+      },
+      {
+        "id": "f069-w2",
+        "title": "Interior wall colours for a guest house",
+        "description": "The owner of a guest house asked for help choosing wall colours and curtains for nine rooms. I made a board for each room with paint codes and fabric samples. The painter followed the boards, and two rooms were changed after a trial patch."
+      },
+      {
+        "id": "f069-w3",
+        "title": "Content package for a jewellery showroom",
+        "description": "A jewellery showroom needed regular content for the wedding season. I took care of the planning and the creative output during that time. The style was kept elegant and consistent throughout."
+      }
+    ]
+  },
+  {
+    "id": "f070",
+    "name": "Rituparno Mahato",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Durgapur",
+    "communication_languages": [
+      "Bengali",
+      "Hindi"
+    ],
+    "skills": [
+      "logo-design",
+      "social-media-design",
+      "menu-design"
+    ],
+    "min_project_inr": 3000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f070-w1",
+        "title": "Logo for a cycle repair shop",
+        "description": "My neighbour runs a cycle repair shop and had no logo. I made one from a wheel and a spanner, and gave it to him in black, white and one colour."
+      },
+      {
+        "id": "f070-w2",
+        "title": "Momo stall menu board",
+        "description": "The stall has only 12 items, so I made the photos big and the text short. The board is 3 feet by 2 feet with prices in yellow circles. I took the food photos myself on a phone near a window."
+      },
+      {
+        "id": "f070-w3",
+        "title": "Practice logos",
+        "description": "I am learning, so I set myself one logo a day for a month. The names were made up, such as a bakery, a gym and a bookshop. Some are only letter marks and some have a symbol. I redid the weak ones at the end."
+      }
+    ]
+  },
+  {
+    "id": "f071",
+    "name": "Krupali Mistry",
+    "primary_category": "video_editing",
+    "secondary_category": "graphic_design",
+    "city": "Vadodara",
+    "communication_languages": [
+      "Gujarati",
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "video-editing",
+      "presentation-design",
+      "motion-graphics",
+      "social-media-design",
+      "branding",
+      "product-video"
+    ],
+    "min_project_inr": 15000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f071-w1",
+        "title": "Investor deck and video for a solar dryer startup",
+        "description": "Suryakhet makes solar dryers for farmers and was preparing to meet investors. I redesigned their 18 slide deck in Figma with redrawn charts and a consistent icon set. To go with it, I edited a 100 second demo video from field footage shot near Anand."
+      },
+      {
+        "id": "f071-w2",
+        "title": "Social media kit for a dental clinic",
+        "description": "Smilekraft Dental Studio had no fixed look on Instagram. I set the colours and type, then designed 24 post layouts and eight story frames in Figma that their receptionist can edit. Four of the posts were also made as short animated versions."
+      },
+      {
+        "id": "f071-w3",
+        "title": "Training videos for a packaging plant",
+        "description": "New machine operators at a corrugated box plant were being trained only by word of mouth. I edited ten safety and operation videos of three to six minutes, using arrows, freeze frames and Gujarati voice-over. The plant plays them on a tablet beside each machine."
+      }
+    ]
+  },
+  {
+    "id": "f072",
+    "name": "Devkaran Meghwal",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Udaipur",
+    "communication_languages": [
+      "Hindi",
+      "English",
+      "Mewari"
+    ],
+    "skills": [
+      "menu-design",
+      "branding",
+      "illustration",
+      "print-design",
+      "logo-design"
+    ],
+    "min_project_inr": 6000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f072-w1",
+        "title": "Rooftop cafe menu with lake sketches",
+        "description": "Jheel Kinara is a rooftop cafe with a short menu that changes every season. I designed a clipboard menu where only the inner sheet is replaced, and drew nine pen sketches of the view for the cover. Vegetarian, spicy and nut marks are shown with small symbols and explained at the bottom."
+      },
+      {
+        "id": "f072-w2",
+        "title": "Identity for a puppet theatre",
+        "description": "A family of puppeteers wanted something they could paint on their travelling trunk. The logo is a puppet's face made of five shapes, and it can be cut as a stencil."
+      },
+      {
+        "id": "f072-w3",
+        "title": "Bar menu for a heritage hotel",
+        "description": "The hotel asked for a menu that felt old without looking dusty. I set it in one serif typeface over 16 pages, with drink stories written by their manager."
+      }
+    ]
+  },
+  {
+    "id": "f073",
+    "name": "Tejaswini Poojary",
+    "primary_category": "web_development",
+    "secondary_category": null,
+    "city": "Mangaluru",
+    "communication_languages": [
+      "Tulu",
+      "Kannada"
+    ],
+    "skills": [
+      "wordpress",
+      "html-css",
+      "responsive-design",
+      "landing-page"
+    ],
+    "min_project_inr": 4000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f073-w1",
+        "title": "Kannada website for a Yakshagana troupe",
+        "description": "Sri Durga Kala Mandali performs across the coast from November to May. The WordPress site carries the season's show dates, artist profiles and an enquiry form for temple committees, all in Kannada. I chose a font that stays readable at small sizes on older phones."
+      },
+      {
+        "id": "f073-w2",
+        "title": "Catering enquiry page for a home cook",
+        "description": "Ammana Adige cooks for functions of 30 to 200 people. On this page a customer picks a meal type, a date and a guest count, and the details arrive as a neat email. Photos of twelve dishes were taken by the cook's son and I cropped them to one size."
+      },
+      {
+        "id": "f073-w3",
+        "title": "Making an old fishing co-operative site work on phones",
+        "description": "The co-operative's site was built for wide screens, and members had to pinch and zoom to read the daily rates. I rewrote the stylesheet with flexible layouts and turned the rate table into stacked cards on small screens. The content and page addresses stayed the same."
+      }
+    ]
+  },
+  {
+    "id": "f074",
+    "name": "Prachi Waghdhare",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Nagpur",
+    "communication_languages": [
+      "Hindi",
+      "Marathi",
+      "English"
+    ],
+    "skills": [
+      "social-media-design",
+      "branding",
+      "presentation-design",
+      "logo-design"
+    ],
+    "min_project_inr": 5000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f074-w1",
+        "title": "Instagram carousels for a nutritionist",
+        "description": "Each week I turn a nutritionist's notes into two carousels of six to eight slides. I designed three base layouts in Figma, one for myths, one for recipes and one for lists. Around 50 have gone out so far, in Hindi and English."
+      },
+      {
+        "id": "f074-w2",
+        "title": "Gym launch graphics",
+        "description": "A new gym wanted noise before opening day. I did the logo, a countdown series of ten posts, a standee and the membership card."
+      },
+      {
+        "id": "f074-w3",
+        "title": "Work for an event planner",
+        "description": "I helped an event planner with her profile and proposals. It included some posts, a logo clean-up and a presentation she could send to couples. She still uses the presentation and changes the photos herself."
+      }
+    ]
+  },
+  {
+    "id": "f075",
+    "name": "Omkar Jadhavrao",
+    "primary_category": "graphic_design",
+    "secondary_category": null,
+    "city": "Kolhapur",
+    "communication_languages": [
+      "Marathi"
+    ],
+    "skills": [
+      "poster-design",
+      "print-design",
+      "social-media-design"
+    ],
+    "min_project_inr": 1000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f075-w1",
+        "title": "Kabaddi tournament poster",
+        "description": "A local mandal asked for a poster for its two-day kabaddi tournament. I used photos of their own players, cut out in Photoshop, with the team names in bold Marathi type. It was printed in A3 and also shared on WhatsApp."
+      },
+      {
+        "id": "f075-w2",
+        "title": "Birthday and festival banners",
+        "description": "People in my area come to me for birthday banners and festival greetings. The text is mostly Marathi and I usually finish them the same evening."
+      },
+      {
+        "id": "f075-w3",
+        "title": "Leaflet for a tuition class",
+        "description": "This was an A5 leaflet for a maths and science class for standards 8 to 10. One side has the batch timings and the other has the fee table and a small map. The teacher printed 1,000 copies in single colour. Later I changed the timings for a second batch."
+      }
+    ]
+  },
+  {
+    "id": "f076",
+    "name": "Devyani Rajput Solanki",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Jabalpur",
+    "communication_languages": [
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "scriptwriting",
+      "blog-writing",
+      "copywriting",
+      "seo",
+      "social-media-captions",
+      "email-marketing",
+      "translation",
+      "proofreading",
+      "youtube",
+      "short-form-video",
+      "long-form-video",
+      "video-editing",
+      "subtitles",
+      "illustration",
+      "social-media-design",
+      "presentation-design"
+    ],
+    "min_project_inr": 3500,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f076-w1",
+        "title": "Classroom activities for a summer camp",
+        "description": "I planned three weeks of activities for 30 children aged six to eleven. Mornings were for craft and clay, and afternoons for group games and a small garden. Parents came on the last day to see what the children had made."
+      },
+      {
+        "id": "f076-w2",
+        "title": "Creative writing work",
+        "description": "I enjoy writing on many subjects and adapt my style to what the reader needs. This collection has pieces done for different people over time. Each one was written with care and attention to detail."
+      },
+      {
+        "id": "f076-w3",
+        "title": "Office support for a travel agency",
+        "description": "A travel agency in Jabalpur needed help during the winter rush. I prepared tour vouchers, confirmed hotel bookings by phone and kept the payment sheet up to date. The team handled about 60 groups that month."
+      }
+    ]
+  },
+  {
+    "id": "f077",
+    "name": "Ritika Jaiswal",
+    "primary_category": "web_development",
+    "secondary_category": "content_writing",
+    "city": "Varanasi",
+    "communication_languages": [
+      "Hindi",
+      "English"
+    ],
+    "skills": [
+      "landing-page",
+      "copywriting",
+      "html-css",
+      "email-marketing"
+    ],
+    "min_project_inr": 5000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f077-w1",
+        "title": "Workshop sign-up page for a tabla teacher",
+        "description": "Pandit-ji's studio, Taal Aangan, was running a ten-day beginner workshop. I wrote the page in Hindi and English and coded it by hand, with the daily schedule, common questions and a sign-up form. All 25 seats were filled through that form."
+      },
+      {
+        "id": "f077-w2",
+        "title": "Welcome email series for a silk scarf brand",
+        "description": "Resham Ghat had an email list but had never written to it. I wrote five emails that go out over two weeks, covering how the scarves are woven, how to care for them and a first order offer. They were set up in Mailchimp using a simple template I coded."
+      },
+      {
+        "id": "f077-w3",
+        "title": "Boat tour page with rewritten copy",
+        "description": "The old page for Assi Boat Rides was one long paragraph with no prices. I split it into sunrise, evening aarti and private trips, and wrote a short description and a clear price for each. Foreign visitors were a big part of the audience, so I kept the English very simple."
+      }
+    ]
+  },
+  {
+    "id": "f078",
+    "name": "Tabassum Ara Khatoon",
+    "primary_category": "content_writing",
+    "secondary_category": null,
+    "city": "Gaya",
+    "communication_languages": [
+      "Hindi",
+      "Urdu"
+    ],
+    "skills": [
+      "proofreading",
+      "blog-writing",
+      "translation"
+    ],
+    "min_project_inr": 2000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f078-w1",
+        "title": "School magazine editing",
+        "description": "I helped put together the yearly magazine for a girls' school. Students wrote the articles and I corrected them and chose which ones to include."
+      },
+      {
+        "id": "f078-w2",
+        "title": "Articles on women's work",
+        "description": "Some articles in Hindi about women who run small businesses from home. They are based on conversations with people I know. A local newsletter printed a few of them."
+      },
+      {
+        "id": "f078-w3",
+        "title": "Translation of a tailoring course",
+        "description": "Course notes for a sewing centre, translated from English into Hindi. The notes cover measuring, cutting and basic machine care, about 25 pages in total. I asked the teacher to explain the terms I did not know."
+      }
+    ]
+  },
+  {
+    "id": "f079",
+    "name": "Meghraj Jadeja",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Jamnagar",
+    "communication_languages": [
+      "Gujarati"
+    ],
+    "skills": [
+      "video-editing",
+      "event-video",
+      "short-form-video"
+    ],
+    "min_project_inr": 1000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f079-w1",
+        "title": "Birthday and family function videos",
+        "description": "I edit birthday and engagement videos for people I know. Photos and clips are joined with songs and simple transitions. Most of them are around five minutes long."
+      },
+      {
+        "id": "f079-w2",
+        "title": "Village temple festival video",
+        "description": "Our village holds a festival every year and I put together the video for it. It was shared in the village WhatsApp groups."
+      },
+      {
+        "id": "f079-w3",
+        "title": "Bandhani shop status videos",
+        "description": "A bandhani shop owner sends me photos of new dupattas and I turn them into 30 second status videos in VN. I have done about ten so far. The text and prices are in Gujarati."
+      }
+    ]
+  },
+  {
+    "id": "f080",
+    "name": "Sudharsan Nallathambi",
+    "primary_category": "video_editing",
+    "secondary_category": null,
+    "city": "Chennai",
+    "communication_languages": [
+      "Tamil",
+      "English",
+      "Telugu"
+    ],
+    "skills": [
+      "long-form-video",
+      "sound-design",
+      "color-grading",
+      "motion-graphics",
+      "product-video",
+      "scriptwriting"
+    ],
+    "min_project_inr": 40000,
+    "origin": "synthetic",
+    "items": [
+      {
+        "id": "f080-w1",
+        "title": "Feature documentary on coastal salt workers",
+        "description": "I was the lead editor on a 74 minute documentary filmed around Thoothukudi across two seasons. The rough material was over 90 hours in Tamil, which I logged, transcribed and restructured into five chapters with the director. Final delivery included a 5.1 sound mix, a stereo version and a 52 minute broadcast cut."
+      },
+      {
+        "id": "f080-w2",
+        "title": "Television spots for a jewellery house",
+        "description": "Ponmalar Jewels ran a wedding season campaign with three 30 second spots. I handled the offline edit, final grade and end card animation, then prepared Tamil and Telugu versions. Ten second cutdowns were supplied for cinema halls."
+      },
+      {
+        "id": "f080-w3",
+        "title": "Internal film for a logistics company",
+        "description": "To mark the opening of its fifth warehouse, a logistics firm wanted a film about its drivers rather than its managers. I wrote the interview outline, edited the story of three drivers into eight minutes and designed the sound from recordings made inside the trucks."
+      }
+    ]
+  }
+]

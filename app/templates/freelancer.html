@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}{{ person.name }} - ProofMatch{% endblock %}
+{% block main %}
+<h1>{{ person.name }}</h1>
+{% if person.origin == "synthetic" %}<p class="tag">Synthetic profile</p>{% endif %}
+{% include "_notice.html" %}
+<dl>
+  <dt>Works in</dt><dd>{{ categories[person.primary_category] }}{% if person.secondary_category %}, {{ categories[person.secondary_category] }}{% endif %}</dd>
+  <dt>City</dt><dd>{{ person.city }}</dd>
+  <dt>Minimum project price</dt><dd>{{ person.min_project_inr | rupees }}</dd>
+  <dt>Languages to talk in</dt><dd>{{ person.communication_languages | join(", ") }}</dd>
+  <dt>Skill tags they list</dt><dd>{{ person.skills | join(", ") | replace("-", " ") or "None" }}</dd>
+</dl>
+<h2>Portfolio</h2>
+{% if items | map(attribute=1) | sum(start=[]) | selectattr(1) | list %}
+<p class="hint"><mark>Highlighted</mark> sentences were the closest match to a requirement in the brief.</p>
+{% endif %}
+{% for item, parts in items %}
+<section class="card">
+  <h3>{{ item.title }}</h3>
+  <p class="description">{% for text, matched in parts %}{% if matched %}<mark>{{ text }}</mark>{% else %}{{ text }}{% endif %}{% endfor %}</p>
+</section>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}ProofMatch{% endblock %}</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/htmx.min.js" defer></script>
+</head>
+<body hx-target="#main" hx-select="#main" hx-swap="outerHTML"
+      hx-on::before-request="document.getElementById('offline').hidden = true"
+      hx-on::response-error="document.getElementById('offline').hidden = false"
+      hx-on::send-error="document.getElementById('offline').hidden = false">
+  <header>
+    <a class="brand" href="/">ProofMatch</a>
+    <nav aria-label="Main">
+      {% for path, label in [("/", "New brief"), ("/results", "Results")] %}
+      <a href="{{ path }}" {% if request.url.path == path %}aria-current="page"{% endif %}>{{ label }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <p id="offline" class="error" role="alert" hidden>Something went wrong. Your text is still here. Please try again.</p>
+  <main id="main">{% block main %}{% endblock %}</main>
+  <footer>ProofMatch is an independent prototype.</footer>
+</body>
+</html>

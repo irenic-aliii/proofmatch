@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}{{ "Your brief" if brief else "Check your brief" }} - ProofMatch{% endblock %}
+{% block main %}
+<h1 tabindex="-1" {% if focus == "title" %}autofocus{% endif %}>{{ "Your brief" if brief else "Check your brief" }}</h1>
+{% if notice %}<p class="note" role="status">{{ notice }} Your text is kept below. Please fill in the form yourself.</p>{% endif %}
+{% if sample %}<p class="note" role="status">Sample: {{ sample }}. The AI read this brief earlier and we saved its answer. You can edit anything.</p>{% endif %}
+
+{% if brief %}
+<p><a class="button" href="#shortlist">Go to the shortlist</a></p>
+<dl>
+  <dt>Category</dt><dd>{{ categories[brief.category] }}</dd>
+  {% for kind, label in [("must", "Must have"), ("nice", "Nice to have")] %}
+  {% for r in brief.requirements if r.kind == kind %}
+  {% if loop.first %}<dt>{{ label }}</dt><dd><ul>{% endif %}
+    <li>{{ r.text_en }}
+      {% if warnings[brief.requirements.index(r)] %}<span class="warning">This may not be plain English. Matching works best in English.</span>{% endif %}</li>
+  {% if loop.last %}</ul></dd>{% endif %}
+  {% endfor %}
+  {% endfor %}
+  <dt>Total budget</dt><dd>{{ brief.budget_total_inr | rupees if brief.budget_total_inr else "Not stated" }}</dd>
+  <dt>Languages to talk in</dt><dd>{{ brief.communication_languages | join(", ") or "Any" }}</dd>
+  <dt>Languages of the finished work</dt><dd>{{ brief.output_languages | join(", ") or "Not stated" }}</dd>
+  <dt>Deadline</dt><dd>{% if brief.deadline_days %}{{ brief.deadline_days }} days. Confirm this deadline with the freelancer.{% else %}Not stated{% endif %}</dd>
+  <dt>Deliverables</dt><dd>{{ brief.deliverables | join(", ") or "Not stated" }}</dd>
+</dl>
+<details class="edit">
+  <summary>Edit</summary>
+  {% include "_form.html" %}
+</details>
+{% include "_shortlist.html" %}
+{% else %}
+{% include "_form.html" %}
+{% endif %}
+{% endblock %}

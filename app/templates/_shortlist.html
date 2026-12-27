@@ -1,0 +1,49 @@
+{% set statuses = {
+  "portfolio_evidence_found": ("found", "Portfolio evidence found"),
+  "possible_evidence": ("possible", "Possible evidence — confidence threshold not met"),
+  "no_evidence_found": ("none", "No evidence found"),
+} %}
+<h2 id="shortlist" tabindex="-1" {% if focus == "shortlist" %}autofocus{% endif %}>Shortlist</h2>
+{% include "_notice.html" %}
+{% if match_notice %}<p class="note strong" role="status">{{ match_notice }}</p>{% endif %}
+{% if left_out %}
+<ul class="hint">{% for line in left_out %}<li>{{ line }}</li>{% endfor %}</ul>
+{% endif %}
+
+{% if cards %}
+<h3 id="methods">Ranked by {{ methods[fields.method][0] }}</h3>
+{# form= sends the edit form above, so this works without JavaScript. #}
+<div class="methods" role="group" aria-labelledby="methods">
+  {% for value, (name, what) in methods.items() %}
+  <button form="brief-form" name="method" value="{{ value }}" formaction="/brief/check#shortlist"
+    {%- if value == fields.method %} aria-current="true"{% endif %}>
+    {{ name }}{% if value == fields.method %} <span class="tag">Showing now</span>{% endif %}
+    <span class="what">{{ what }}</span>
+  </button>
+  {% endfor %}
+</div>
+{% if not labels_evaluated %}<p class="hint">The evidence labels have not been evaluated yet, so every quote is shown as possible evidence only.</p>{% endif %}
+{% endif %}
+
+{% for card in cards %}
+{% set m = card.match %}
+<section class="card" aria-labelledby="person-{{ loop.index }}">
+  <h3 id="person-{{ loop.index }}">{{ m.freelancer.name }}</h3>
+  {% if m.freelancer.origin == "synthetic" %}<p class="tag">Synthetic profile</p>{% endif %}
+  <p class="hint">{{ m.freelancer.city }}. Minimum project price {{ m.freelancer.min_project_inr | rupees }}.</p>
+  {% set only_possible = m.possible_count and not m.evidence_count %}
+  <p class="summary">{{ "Possible" if only_possible else "Portfolio" }} evidence for {{ m.possible_count if only_possible else m.evidence_count }} of {{ m.total }} requirement{{ "s" if m.total != 1 }}</p>
+  <ul class="evidence">
+    {% for r, e, title in card.rows %}
+    {% set style, status = statuses[e.status] %}
+    <li class="{{ style }}">
+      <p><strong>{{ r.text_en }}</strong> <span class="hint">({{ "must have" if r.kind == "must" else "nice to have" }})</span></p>
+      <p class="status">{{ status }}</p>
+      {% if e.quote %}<p><q>{{ e.quote }}</q></p><p class="hint">From: {{ title }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {# A new tab, because going back to a page made from a form can lose the brief. #}
+  <a class="button" href="{{ card.link }}" target="_blank">See {{ m.freelancer.name }}'s portfolio (new tab)</a>
+</section>
+{% endfor %}

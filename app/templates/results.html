@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+{% block title %}Results - ProofMatch{% endblock %}
+{% macro percent(share) %}{{ ("%.1f" % (share * 100)).removesuffix(".0") }}%{% endmacro %}
+{% macro range(values) %}{{ values | min }}{% if values | min != values | max %} to {{ values | max }}{% endif %}{% endmacro %}
+{% macro interval(c) %}{{ c.interval_95[0] | signed }} to {{ c.interval_95[1] | signed }}{% endmacro %}
+{% block main %}
+<h1>Results</h1>
+{% if not r.methods %}
+<section class="card">
+  <h2>Not evaluated yet</h2>
+  <p>We will compare ProofMatch with three simpler methods: skill tags, keyword search (BM25) and meaning search (embeddings).</p>
+  <ul>
+    <li>All four methods rank people for the same test briefs, which were kept aside while building.</li>
+    <li>A person grades everyone the methods suggest, without seeing which method suggested them.</li>
+    <li>We measure how good each shortlist is, how often keyword-stuffed profiles reach it, and how often a quote really supports its requirement.</li>
+  </ul>
+  <p>The results will be shown here whether ProofMatch wins or loses.</p>
+</section>
+{% else %}
+{% set best = r.strongest_baseline %}
+{% set c = r.comparisons[best] %}
+{% set diff = c.difference | round(3) %}
+<p class="summary">In this small test, ProofMatch scored {{ "higher than" if diff > 0 else "lower than" if diff < 0 else "the same as" }} the strongest baseline, {{ methods[best][0] }}.</p>
+<dl>
+  <dt>Difference in nDCG@5</dt><dd>{{ c.difference | signed }}</dd>
+  <dt>95% interval</dt><dd>{{ interval(c) }}{% if c.interval_95[0] <= 0 <= c.interval_95[1] %}. It includes zero, so this test does not settle which is better.{% endif %}</dd>
+  <dt>Briefs</dt><dd>{{ c.won }} won, {{ c.lost }} lost, {{ c.tied }} tied</dd>
+</dl>
+<p>These results are exploratory. They come from {{ r.n }} test briefs{% if r.date %}, run on {{ r.date }}{% endif %}.{% if r.run_number %} Test log entry {{ r.run_number }}. The log also counts grading sessions.{% endif %}</p>
+
+<h2>All four methods</h2>
+<table>
+  <thead><tr><th scope="col">Method</th><th scope="col">nDCG@5</th><th scope="col">Precision@3</th><th scope="col">Decoys in top five</th></tr></thead>
+  <tbody>
+    {% for key, (name, _) in methods.items() %}
+    {% set v = r.methods[key] %}
+    <tr><th scope="row">{{ name }}</th><td>{{ "%.3f" % v.ndcg_at_5 }}</td><td>{{ "%.3f" % v.precision_at_3 }}</td><td>{{ "%.2f" % v.decoys_in_top_5 }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+<ul class="hint">
+  <li>nDCG@5: how close the top five is to the best possible order. Higher is better, and 1 is perfect.</li>
+  <li>Precision@3: the share of the top three people graded worth contacting. Higher is better.</li>
+  <li>Decoys: keyword-stuffed profiles in the top five, on average per brief. Lower is better; the goal for ProofMatch is 0.25 or fewer.</li>
+</ul>
+
+<h2>ProofMatch against each baseline</h2>
+<ul>
+  {% for key, other in r.comparisons.items() if key in methods %}
+  <li>{{ methods[key][0] }}: {{ other.difference | signed }} nDCG@5 (95% interval {{ interval(other) }}). Briefs: {{ other.won }} won, {{ other.lost }} lost, {{ other.tied }} tied.</li>
+  {% endfor %}
+</ul>
+
+<h2>Evidence quotes</h2>
+{% if r.precision_target_met is none or r.precision_target_met is undefined %}
+<p>Evidence precision on the development briefs: not measured yet.</p>
+{% elif r.precision_target_met %}
+<p>Evidence precision target of 80% was achieved on the development briefs. Measured: {{ percent(r.measured_precision) }} on {{ r.pairs_at_or_above_threshold }} pairs.</p>
+{% else %}
+<p><strong>Evidence precision target of 80% was not achieved. Measured: {{ percent(r.measured_precision) }} on {{ r.pairs_at_or_above_threshold }} pairs.</strong></p>
+{% endif %}
+{% if r.claims and r.claims.precision is number %}
+<p>On the test briefs, {{ percent(r.claims.precision) }} of {{ r.claims.judged }} judged quotes supported their requirement. {{ "This misses the goal of 80%." if r.claims.precision < 0.8 else "The goal was 80%." }}</p>
+{% else %}
+<p>On the test briefs: not measured yet{% if r.claims %}. {{ r.claims.judged }} of {{ r.claims.sampled }} quotes have been judged{% endif %}.</p>
+{% endif %}
+
+<h2>How the grading was done</h2>
+<ul>
+  {% if r.briefs %}
+  <li>People who passed the filters, per brief: {{ range(r.briefs | map(attribute="eligible") | list) }}.</li>
+  <li>People graded per brief: {{ range(r.briefs | map(attribute="graded_pool") | list) }}.</li>
+  {% endif %}
+  {% if r.all_zero_briefs %}<li>Briefs where nobody was suitable, so every method scored zero: {{ r.all_zero_briefs | join(", ") }}.</li>{% endif %}
+  {% if r.no_eligible_briefs %}<li>Briefs where the filters left nobody, so every method scored zero: {{ r.no_eligible_briefs | join(", ") }}.</li>{% endif %}
+  {% if r.second_grader %}
+  <li>A second person graded {{ r.second_grader.people }} of the same people on {{ r.second_grader.briefs }} briefs. They gave the same grade {{ percent(r.second_grader.same_grade) }} of the time, and were within one grade {{ percent(r.second_grader.within_one) }} of the time.</li>
+  {% else %}
+  <li>Second grader: not finished yet{% if r.second_grader_progress %}. {{ r.second_grader_progress.graded }} of {{ r.second_grader_progress.needed }} people have been graded{% endif %}.</li>
+  {% endif %}
+</ul>
+{% endif %}
+
+{% if r.reader %}
+{% set languages = r.reader.items() | selectattr(0, "in", ["english", "hinglish"]) | list %}
+<h2>How well briefs are read</h2>
+<p>The AI reader's output on test briefs, compared with fields written by hand.{% if r.reader_setup %} Model: {{ r.reader_setup.model }}, prompt version {{ r.reader_setup.prompt_version }}, test log entry {{ r.reader_setup.run_number }}.{% endif %}</p>
+<table>
+  <thead><tr><th scope="col">Correct</th>{% for name, a in languages %}<th scope="col">{{ name | capitalize }} ({{ a.briefs }} briefs)</th>{% endfor %}</tr></thead>
+  <tbody>
+    {% for key, label in [("budget", "Budget (goal 90%)"), ("deadline", "Deadline (goal 90%)"), ("category", "Category"), ("requirements_found", "Requirements found (goal 80%)")] %}
+    <tr><th scope="row">{{ label }}</th>{% for _, a in languages %}<td>{{ percent(a[key]) }}</td>{% endfor %}</tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% elif r.methods %}
+<h2>How well briefs are read</h2>
+<p>Not measured yet.</p>
+{% endif %}
+
+{% if r.methods %}
+<h2>Where ProofMatch failed</h2>
+{% for f in failures or [] %}
+<section class="card"><h3>Brief {{ f.brief_id }}</h3><p class="description">{{ f.note }}</p></section>
+{% else %}
+<p>The examples have not been chosen yet.</p>
+{% endfor %}
+
+<h2>Limits</h2>
+<ul>
+  <li>The same {{ r.synthetic_profiles }} synthetic profiles served the development and test briefs. They are not real freelancers.</li>
+  <li>There are only {{ r.n }} test briefs.</li>
+  <li>Mostly one person did the grading.</li>
+</ul>
+{% endif %}
+{% endblock %}
