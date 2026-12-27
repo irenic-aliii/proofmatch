@@ -12,6 +12,4 @@ COPY data ./data
 RUN python scripts/build_index.py
 # The model is in the image, so nothing is fetched at run time.
 ENV HF_HUB_OFFLINE=1
-# Render's proxy sits in front, so the visitor's address comes from the forwarded header.
-# shortcut: a client may be able to fake that header and dodge the visitor limit, check it on Render after deploying.
-CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-10000} --proxy-headers --forwarded-allow-ips='*'"]
+CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-10000}"]

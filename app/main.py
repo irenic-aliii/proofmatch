@@ -87,10 +87,16 @@ def bad_input(request: Request, error: RequestValidationError) -> JSONResponse:
     return JSONResponse({"detail": [{k: e[k] for k in ("type", "loc", "msg")} for e in error.errors()]}, 422)
 
 
+def visitor_address(request: Request) -> str:
+    # Cloudflare, in front of Render, sets this header and refuses requests that try to fake it.
+    # X-Forwarded-For can be faked there. Without Cloudflare, use the connection's own address.
+    return request.headers.get("cf-connecting-ip") or request.client.host
+
+
 @app.post("/api/briefs/parse")
 def parse(body: ParseRequest, request: Request) -> Brief:
     try:
-        return read_brief(body.text, request.client.host, settings)
+        return read_brief(body.text, visitor_address(request), settings)
     except ReaderUnavailable as error:
         status = 429 if error.reason in ("provider_limit", "visitor_limit") else 503
         raise HTTPException(status, UNAVAILABLE[error.reason])
@@ -310,7 +316,7 @@ def submit_brief(request: Request, form: Form) -> HTMLResponse:
     if message:
         return home_page(request, text, message)
     try:
-        brief = read_brief(text, request.client.host, settings)
+        brief = read_brief(text, visitor_address(request), settings)
     except ReaderUnavailable as error:
         # An empty form still goes through fields_from_form, so both have the same shape.
         fields = fields_from_form(FormData(original_text=text)) | {"requirements": [EMPTY_ROW]}

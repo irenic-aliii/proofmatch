@@ -187,6 +187,11 @@ def test_both_routes_pass_the_visitor_address(monkeypatch):
     visitor.post("/api/briefs/parse", json={"text": TEXT})
     visitor.post("/brief", data={"text": TEXT})
     assert seen == ["203.0.113.7"] * 2
+    seen.clear()
+    headers = {"CF-Connecting-IP": "198.51.100.9", "X-Forwarded-For": "6.6.6.6"}
+    visitor.post("/api/briefs/parse", json={"text": TEXT}, headers=headers)
+    visitor.post("/brief", data={"text": TEXT}, headers=headers)
+    assert seen == ["198.51.100.9"] * 2
 
 
 @pytest.mark.parametrize("reason", REASONS)

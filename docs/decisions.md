@@ -56,6 +56,14 @@ were spot checks, not an accuracy measurement.
 A Render-like container on Ali's Mac (0.1 CPU, 512 MB) started in 24 seconds, peaked at 213 MB and matched in 0.8 seconds
 at the 95th percentile over 24 requests. The image also builds for Render's processor type. These are not Render figures.
 
+## 27 December 2026: first checks on Render
+
+- **Café brief:** 6,000 rupees, 14 days, Hindi and English as output languages, every requirement in English.
+- **Memory and speed:** 293.5 MB peak. 40 matches of one five-requirement brief took 0.47 seconds at the 95th percentile,
+  internet time included. This is not yet the plan's benchmark, which uses the dev briefs and also tries 48 reranks.
+- **Visitor limit:** a faked `X-Forwarded-For` header got around it. The app now uses Cloudflare's `CF-Connecting-IP`,
+  which Cloudflare refused to let a client fake. If the app moves to another host, check this again.
+
 ## Open
 
 - **Render benchmark, how to run it:** Render's free plan has no shell and no one-off jobs, so `scripts/benchmark.py` cannot
@@ -64,4 +72,3 @@ at the 95th percentile over 24 requests. The image also builds for Render's proc
   logs. `/api/health` also reports peak memory.
 - **Render benchmark, which briefs:** the plan asks for dev briefs, but the Docker image leaves out `data/briefs.json` to
   keep test briefs out of it. Ali to decide between a dev-only copy and the built-in timing briefs.
-- **Visitor limit:** check on Render whether a faked `X-Forwarded-For` header gets around it.
