@@ -1,0 +1,2062 @@
+[
+  {
+    "id": "d01",
+    "split": "dev",
+    "language": "hinglish",
+    "original_text": "Mujhe apne cafe ke Instagram ke liye 8 reels chahiye, 30 sec each. Clean style, zyada flashy nahi. Captions Hindi aur English dono. Budget 6000 total, 2 weeks mein chahiye. Food ka kaam kiya ho toh best.",
+    "is_brief": true,
+    "category": "video_editing",
+    "budget_total_inr": 6000,
+    "communication_languages": [],
+    "output_languages": [
+      "Hindi",
+      "English"
+    ],
+    "deadline_days": 14,
+    "deliverables": [
+      "8 Instagram reels"
+    ],
+    "missing": [
+      "Whether the footage is already shot"
+    ],
+    "requirements": [
+      {
+        "text_en": "8 Instagram reels for a cafe",
+        "source_text": "cafe ke Instagram ke liye 8 reels",
+        "kind": "must",
+        "skill_tags": [
+          "short-form-video"
+        ]
+      },
+      {
+        "text_en": "Each reel is 30 seconds long",
+        "source_text": "30 sec each",
+        "kind": "must",
+        "skill_tags": [
+          "short-form-video"
+        ]
+      },
+      {
+        "text_en": "Clean style",
+        "source_text": "Clean style",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Not too flashy",
+        "source_text": "zyada flashy nahi",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Captions in both Hindi and English",
+        "source_text": "Captions Hindi aur English dono",
+        "kind": "must",
+        "skill_tags": [
+          "subtitles"
+        ]
+      },
+      {
+        "text_en": "Has done food work before",
+        "source_text": "Food ka kaam kiya ho toh best",
+        "kind": "nice",
+        "skill_tags": []
+      }
+    ]
+  },
+  {
+    "id": "d02",
+    "split": "dev",
+    "language": "english",
+    "original_text": "hi, we are the dance club of an engineering college. need someone to edit our annual fest aftermovie, around 3-4 min, plus 2 vertical teasers for insta. we have approx 200 gb footage from 3 cameras so pls dont apply if your laptop cant handle it lol. cuts have to be synced to the beat and colours should look same accross all 3 cameras. no cheesy transitions pls!! if you can stabilise the drone shots also that wud be a bonus. need everything in 10 days. budget we still have to ask our treasurer",
+    "is_brief": true,
+    "category": "video_editing",
+    "budget_total_inr": null,
+    "communication_languages": [],
+    "output_languages": [],
+    "deadline_days": 10,
+    "deliverables": [
+      "Annual fest aftermovie",
+      "2 vertical Instagram teasers"
+    ],
+    "missing": [
+      "Budget",
+      "Teaser length",
+      "Music choice"
+    ],
+    "requirements": [
+      {
+        "text_en": "Edit an aftermovie of a college annual fest",
+        "source_text": "edit our annual fest aftermovie",
+        "kind": "must",
+        "skill_tags": [
+          "event-video",
+          "video-editing"
+        ]
+      },
+      {
+        "text_en": "Aftermovie is around 3 to 4 minutes long",
+        "source_text": "around 3-4 min",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "2 vertical teasers for Instagram",
+        "source_text": "2 vertical teasers for insta",
+        "kind": "must",
+        "skill_tags": [
+          "short-form-video"
+        ]
+      },
+      {
+        "text_en": "Can handle about 200 GB of footage from 3 cameras",
+        "source_text": "approx 200 gb footage from 3 cameras",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Cuts synced to the beat of the music",
+        "source_text": "cuts have to be synced to the beat",
+        "kind": "must",
+        "skill_tags": [
+          "video-editing"
+        ]
+      },
+      {
+        "text_en": "Matching colours across all 3 cameras",
+        "source_text": "colours should look same accross all 3 cameras",
+        "kind": "must",
+        "skill_tags": [
+          "color-grading"
+        ]
+      },
+      {
+        "text_en": "No cheesy transitions",
+        "source_text": "no cheesy transitions",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Stabilise the drone shots",
+        "source_text": "stabilise the drone shots",
+        "kind": "nice",
+        "skill_tags": [
+          "video-editing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d03",
+    "split": "dev",
+    "language": "english",
+    "original_text": "Greetings. We are a small family unit making cold pressed oils. We require one 60 second product video for our website and a 15 second cut of the same for WhatsApp status. Voice over must be in Tamil, with English subtitles. Voice artist you have to arrange. We will send clips and photos taken on phone. Kindly do not use stock footage, our customers will make out. Simple animation showing how the oil is pressed will be nice but not compulsory. Total 18,000 including everything. Please speak to us in Tamil only, our English is so-so. Should be over within 3 weeks.",
+    "is_brief": true,
+    "category": "video_editing",
+    "budget_total_inr": 18000,
+    "communication_languages": [
+      "Tamil"
+    ],
+    "output_languages": [
+      "Tamil",
+      "English"
+    ],
+    "deadline_days": 21,
+    "deliverables": [
+      "60 second product video",
+      "15 second cut for WhatsApp status"
+    ],
+    "missing": [
+      "Who writes the voice-over script",
+      "Which oils to feature"
+    ],
+    "requirements": [
+      {
+        "text_en": "60 second product video for a cold pressed oil maker's website",
+        "source_text": "one 60 second product video for our website",
+        "kind": "must",
+        "skill_tags": [
+          "product-video"
+        ]
+      },
+      {
+        "text_en": "15 second cut of the same video for WhatsApp status",
+        "source_text": "a 15 second cut of the same for WhatsApp status",
+        "kind": "must",
+        "skill_tags": [
+          "short-form-video"
+        ]
+      },
+      {
+        "text_en": "Voice-over in Tamil",
+        "source_text": "Voice over must be in Tamil",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "English subtitles",
+        "source_text": "English subtitles",
+        "kind": "must",
+        "skill_tags": [
+          "subtitles"
+        ]
+      },
+      {
+        "text_en": "Arrange the voice artist",
+        "source_text": "Voice artist you have to arrange",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Work from clips and photos taken on a phone",
+        "source_text": "clips and photos taken on phone",
+        "kind": "must",
+        "skill_tags": [
+          "video-editing"
+        ]
+      },
+      {
+        "text_en": "No stock footage",
+        "source_text": "do not use stock footage",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Simple animation showing how the oil is pressed",
+        "source_text": "Simple animation showing how the oil is pressed",
+        "kind": "nice",
+        "skill_tags": [
+          "motion-graphics"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d04",
+    "split": "dev",
+    "language": "hinglish",
+    "original_text": "Namaste ji, hamari mithai ki dukaan hai. Mithai ke box ka naya design banwana hai, 3 size mein - 250g, 500g aur 1kg. Logo purana wala hi rahega, naya logo nahi chahiye. Rang laal aur golden rakhna, lekin box bhara bhara na lage. File print ke liye ready honi chahiye, CMYK mein. Pehle kisi food brand ki packaging ki ho toh accha rahega. Budget 12 hazaar tak hai. Baat Hindi mein hi karenge.",
+    "is_brief": true,
+    "category": "graphic_design",
+    "budget_total_inr": 12000,
+    "communication_languages": [
+      "Hindi"
+    ],
+    "output_languages": [],
+    "deadline_days": null,
+    "deliverables": [
+      "Sweet box designs in 3 sizes"
+    ],
+    "missing": [
+      "Deadline",
+      "Exact box measurements",
+      "Text to print on the box"
+    ],
+    "requirements": [
+      {
+        "text_en": "New box design for a sweet shop",
+        "source_text": "Mithai ke box ka naya design",
+        "kind": "must",
+        "skill_tags": [
+          "packaging-design"
+        ]
+      },
+      {
+        "text_en": "Design in 3 sizes: 250g, 500g and 1kg",
+        "source_text": "3 size mein - 250g, 500g aur 1kg",
+        "kind": "must",
+        "skill_tags": [
+          "packaging-design"
+        ]
+      },
+      {
+        "text_en": "Keep the existing logo, no new logo",
+        "source_text": "Logo purana wala hi rahega, naya logo nahi chahiye",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Red and golden colours",
+        "source_text": "Rang laal aur golden rakhna",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Box should not look crowded",
+        "source_text": "box bhara bhara na lage",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Print-ready file in CMYK",
+        "source_text": "File print ke liye ready honi chahiye, CMYK mein",
+        "kind": "must",
+        "skill_tags": [
+          "print-design"
+        ]
+      },
+      {
+        "text_en": "Has done packaging for a food brand before",
+        "source_text": "Pehle kisi food brand ki packaging ki ho",
+        "kind": "nice",
+        "skill_tags": [
+          "packaging-design"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d05",
+    "split": "dev",
+    "language": "english",
+    "original_text": "Need logo for my new boutique, ladies suits and sarees. Should look classy, not like those free app logos. Rs 3500",
+    "is_brief": true,
+    "category": "graphic_design",
+    "budget_total_inr": 3500,
+    "communication_languages": [],
+    "output_languages": [],
+    "deadline_days": null,
+    "deliverables": [
+      "Logo"
+    ],
+    "missing": [
+      "Deadline",
+      "Boutique name",
+      "Preferred colours"
+    ],
+    "requirements": [
+      {
+        "text_en": "Logo for a boutique selling women's suits and sarees",
+        "source_text": "logo for my new boutique, ladies suits and sarees",
+        "kind": "must",
+        "skill_tags": [
+          "logo-design"
+        ]
+      },
+      {
+        "text_en": "Classy look",
+        "source_text": "Should look classy",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Should not look like a free app logo",
+        "source_text": "not like those free app logos",
+        "kind": "must",
+        "skill_tags": []
+      }
+    ]
+  },
+  {
+    "id": "d06",
+    "split": "dev",
+    "language": "english",
+    "original_text": "Hello! We run a physics coaching centre for class 11 and 12 and want to become regular on Instagram.\n\nWhat we need:\n- 20 Instagram posts, Rs 400 per post\n- text in both English and Malayalam\n- our existing colours (dark green + yellow) and fonts to be followed\n- editable Canva files, not only PNG\n\nIf you can draw small physics illustrations yourself, that is a plus. No photos of students please, parents have complained before.\n\nEverything should be done in 30 days. Calls in Malayalam or English, both are fine.",
+    "is_brief": true,
+    "category": "graphic_design",
+    "budget_total_inr": 8000,
+    "communication_languages": [
+      "Malayalam",
+      "English"
+    ],
+    "output_languages": [
+      "English",
+      "Malayalam"
+    ],
+    "deadline_days": 30,
+    "deliverables": [
+      "20 Instagram posts",
+      "Editable Canva files"
+    ],
+    "missing": [
+      "Topics for the posts",
+      "Who writes the post text"
+    ],
+    "requirements": [
+      {
+        "text_en": "20 Instagram posts for a physics coaching centre",
+        "source_text": "20 Instagram posts",
+        "kind": "must",
+        "skill_tags": [
+          "social-media-design"
+        ]
+      },
+      {
+        "text_en": "Post text in both English and Malayalam",
+        "source_text": "text in both English and Malayalam",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Follow the existing brand colours (dark green and yellow) and fonts",
+        "source_text": "our existing colours (dark green + yellow) and fonts to be followed",
+        "kind": "must",
+        "skill_tags": [
+          "branding"
+        ]
+      },
+      {
+        "text_en": "Editable Canva files, not only PNG",
+        "source_text": "editable Canva files, not only PNG",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Can draw small physics illustrations",
+        "source_text": "draw small physics illustrations yourself",
+        "kind": "nice",
+        "skill_tags": [
+          "illustration"
+        ]
+      },
+      {
+        "text_en": "No photos of students",
+        "source_text": "No photos of students",
+        "kind": "must",
+        "skill_tags": []
+      }
+    ]
+  },
+  {
+    "id": "d07",
+    "split": "dev",
+    "language": "english",
+    "original_text": "We are a three-person startup selling refurbished cycles, currently taking all orders over the phone. We want a proper Shopify store with about 60 products uploaded, UPI and card payments through Razorpay, and a pincode check so people know if we deliver to them. Almost all our customers are on mobile, so it has to work really well there. You must have built Shopify stores before; please don't learn on ours. We do not need a blog. After launch, give us a one hour session on adding products ourselves. Experience with improving page speed would be good to have. Budget is Rs 55,000 all inclusive and we would like to go live in 6 weeks.",
+    "is_brief": true,
+    "category": "web_development",
+    "budget_total_inr": 55000,
+    "communication_languages": [],
+    "output_languages": [],
+    "deadline_days": 42,
+    "deliverables": [
+      "Shopify store",
+      "One hour training session"
+    ],
+    "missing": [
+      "Whether product photos and details are ready",
+      "Whether a domain name is already bought"
+    ],
+    "requirements": [
+      {
+        "text_en": "Shopify store for refurbished cycles",
+        "source_text": "a proper Shopify store",
+        "kind": "must",
+        "skill_tags": [
+          "shopify",
+          "ecommerce"
+        ]
+      },
+      {
+        "text_en": "About 60 products uploaded",
+        "source_text": "about 60 products uploaded",
+        "kind": "must",
+        "skill_tags": [
+          "ecommerce"
+        ]
+      },
+      {
+        "text_en": "UPI and card payments through Razorpay",
+        "source_text": "UPI and card payments through Razorpay",
+        "kind": "must",
+        "skill_tags": [
+          "payment-integration"
+        ]
+      },
+      {
+        "text_en": "Pincode check that shows whether delivery is available",
+        "source_text": "a pincode check so people know if we deliver to them",
+        "kind": "must",
+        "skill_tags": [
+          "ecommerce"
+        ]
+      },
+      {
+        "text_en": "Works really well on mobile",
+        "source_text": "it has to work really well there",
+        "kind": "must",
+        "skill_tags": [
+          "responsive-design"
+        ]
+      },
+      {
+        "text_en": "Has built Shopify stores before",
+        "source_text": "You must have built Shopify stores before",
+        "kind": "must",
+        "skill_tags": [
+          "shopify"
+        ]
+      },
+      {
+        "text_en": "No blog needed",
+        "source_text": "We do not need a blog",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "One hour session after launch on adding products",
+        "source_text": "a one hour session on adding products ourselves",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Experience with improving page speed",
+        "source_text": "Experience with improving page speed",
+        "kind": "nice",
+        "skill_tags": []
+      }
+    ]
+  },
+  {
+    "id": "d08",
+    "split": "dev",
+    "language": "hinglish",
+    "original_text": "bhai gym ki website banwani hai, simple si, ek hi page. timing, fees aur trainers ki photo dikhni chahiye, aur google map pe location. koi enquiry form bhare toh mujhe whatsapp pe msg aa jaye. online payment abhi nahi chahiye. phone pe sahi khulni chahiye, sab log phone pe hi dekhte hai. fees change hoti rehti hai toh main khud edit kar saku aisa banana. gym ya fitness ki site pehle banayi ho toh plus point. 8k se upar nahi de paunga, thoda jaldi chahiye",
+    "is_brief": true,
+    "category": "web_development",
+    "budget_total_inr": 8000,
+    "communication_languages": [],
+    "output_languages": [],
+    "deadline_days": null,
+    "deliverables": [
+      "One-page gym website"
+    ],
+    "missing": [
+      "Exact deadline",
+      "Whether a domain and hosting are already bought"
+    ],
+    "requirements": [
+      {
+        "text_en": "Simple one-page website for a gym",
+        "source_text": "gym ki website banwani hai, simple si, ek hi page",
+        "kind": "must",
+        "skill_tags": [
+          "landing-page"
+        ]
+      },
+      {
+        "text_en": "Show timings, fees and photos of the trainers",
+        "source_text": "timing, fees aur trainers ki photo dikhni chahiye",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Show the location on Google Maps",
+        "source_text": "google map pe location",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Enquiry form that sends a WhatsApp message to the owner",
+        "source_text": "koi enquiry form bhare toh mujhe whatsapp pe msg aa jaye",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "No online payment for now",
+        "source_text": "online payment abhi nahi chahiye",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Opens properly on phones",
+        "source_text": "phone pe sahi khulni chahiye",
+        "kind": "must",
+        "skill_tags": [
+          "responsive-design"
+        ]
+      },
+      {
+        "text_en": "Owner can edit the site without help, as fees change often",
+        "source_text": "main khud edit kar saku",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Has built a gym or fitness site before",
+        "source_text": "gym ya fitness ki site pehle banayi ho",
+        "kind": "nice",
+        "skill_tags": []
+      }
+    ]
+  },
+  {
+    "id": "d09",
+    "split": "dev",
+    "language": "english",
+    "original_text": "Looking for a writer for our homestay website. 6 blog articles, 1000 to 1200 words each, on treks, local food and what to pack for the hills. Please write in simple English, many of our guests are first time travellers. Articles should be written to rank on Google, we will share the keywords. Not interested in ChatGPT copy paste, we will check. Ideally you have done some trekking yourself. Paying 15,000 for all six, one month time.",
+    "is_brief": true,
+    "category": "content_writing",
+    "budget_total_inr": 15000,
+    "communication_languages": [],
+    "output_languages": [
+      "English"
+    ],
+    "deadline_days": 30,
+    "deliverables": [
+      "6 blog articles"
+    ],
+    "missing": [
+      "Whether photos are needed with the articles",
+      "Number of revisions"
+    ],
+    "requirements": [
+      {
+        "text_en": "6 blog articles for a homestay website",
+        "source_text": "6 blog articles",
+        "kind": "must",
+        "skill_tags": [
+          "blog-writing"
+        ]
+      },
+      {
+        "text_en": "Each article is 1000 to 1200 words",
+        "source_text": "1000 to 1200 words each",
+        "kind": "must",
+        "skill_tags": [
+          "blog-writing"
+        ]
+      },
+      {
+        "text_en": "Covers treks, local food and what to pack for the hills",
+        "source_text": "on treks, local food and what to pack for the hills",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Written in simple English for first-time travellers",
+        "source_text": "write in simple English",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Written to rank on Google using the client's keywords",
+        "source_text": "written to rank on Google",
+        "kind": "must",
+        "skill_tags": [
+          "seo"
+        ]
+      },
+      {
+        "text_en": "No copy-pasted ChatGPT text",
+        "source_text": "Not interested in ChatGPT copy paste",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Has personal trekking experience",
+        "source_text": "Ideally you have done some trekking yourself",
+        "kind": "nice",
+        "skill_tags": []
+      }
+    ]
+  },
+  {
+    "id": "d10",
+    "split": "dev",
+    "language": "english",
+    "original_text": "hey! starting a small candle brand with my sister and we are terrible with words. need discriptions for 12 candles, and maybe a short about us for the site if it fits. tone warm and a little funny, nothing too poetic. budget is around 2000 (sorry, just starting out). within 5 days if possible. we can talk in english or marathi",
+    "is_brief": true,
+    "category": "content_writing",
+    "budget_total_inr": 2000,
+    "communication_languages": [
+      "English",
+      "Marathi"
+    ],
+    "output_languages": [],
+    "deadline_days": 5,
+    "deliverables": [
+      "12 candle descriptions",
+      "Short About us text"
+    ],
+    "missing": [
+      "Language for the descriptions",
+      "Length of each description",
+      "Candle names and scents"
+    ],
+    "requirements": [
+      {
+        "text_en": "Product descriptions for 12 candles",
+        "source_text": "discriptions for 12 candles",
+        "kind": "must",
+        "skill_tags": [
+          "product-descriptions"
+        ]
+      },
+      {
+        "text_en": "Short About us text for the website",
+        "source_text": "a short about us for the site",
+        "kind": "nice",
+        "skill_tags": [
+          "copywriting"
+        ]
+      },
+      {
+        "text_en": "Warm and slightly funny tone",
+        "source_text": "tone warm and a little funny",
+        "kind": "must",
+        "skill_tags": [
+          "copywriting"
+        ]
+      },
+      {
+        "text_en": "Not too poetic",
+        "source_text": "nothing too poetic",
+        "kind": "must",
+        "skill_tags": []
+      }
+    ]
+  },
+  {
+    "id": "t01",
+    "split": "test",
+    "language": "english",
+    "original_text": "Hello, I run a driving school in Nagpur. We have shot clips on phone for 6 short lessons (parallel parking, hill start, roundabout etc) and need someone to edit them, around 90 seconds each. Marathi subtitles are compulsory because many learners watch on mute. Please add simple arrows and circles on screen to show where to look. No loud background music. Total budget is Rs 18,000 for all six and we want them in 3 weeks.",
+    "is_brief": true,
+    "category": "video_editing",
+    "budget_total_inr": 18000,
+    "communication_languages": [],
+    "output_languages": [
+      "Marathi"
+    ],
+    "deadline_days": 21,
+    "deliverables": [
+      "6 edited driving lesson videos of about 90 seconds each"
+    ],
+    "missing": [
+      "Video format (vertical or horizontal)",
+      "Where the videos will be posted"
+    ],
+    "requirements": [
+      {
+        "text_en": "Edit 6 short driving lesson videos of around 90 seconds each",
+        "source_text": "6 short lessons",
+        "kind": "must",
+        "skill_tags": [
+          "video-editing",
+          "short-form-video"
+        ]
+      },
+      {
+        "text_en": "Marathi subtitles on the videos",
+        "source_text": "Marathi subtitles are compulsory",
+        "kind": "must",
+        "skill_tags": [
+          "subtitles"
+        ]
+      },
+      {
+        "text_en": "Simple on-screen arrows and circles showing where to look",
+        "source_text": "add simple arrows and circles on screen",
+        "kind": "must",
+        "skill_tags": [
+          "motion-graphics"
+        ]
+      },
+      {
+        "text_en": "No loud background music",
+        "source_text": "No loud background music",
+        "kind": "must",
+        "skill_tags": [
+          "sound-design"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t02",
+    "split": "test",
+    "language": "hinglish",
+    "original_text": "Bhai hamare kabaddi club ka district tournament hua tha, uska 8-10 minute ka highlight video banwana hai. Do camera ki total 4 ghante ki footage hai. Har bade raid ka slow motion replay chahiye aur score screen pe dikhna chahiye. Copyright wale gaane mat lagana, YouTube pe daalna hai. Pehle sports video edit kiya ho to badhiya, par zaroori nahi. Budget 7 hazaar hai, 10 din mein de dena.",
+    "is_brief": true,
+    "category": "video_editing",
+    "budget_total_inr": 7000,
+    "communication_languages": [],
+    "output_languages": [],
+    "deadline_days": 10,
+    "deliverables": [
+      "8-10 minute tournament highlight video"
+    ],
+    "missing": [
+      "Which matches or raids to include",
+      "Club logo and team names"
+    ],
+    "requirements": [
+      {
+        "text_en": "8-10 minute highlight video of a kabaddi tournament",
+        "source_text": "8-10 minute ka highlight video",
+        "kind": "must",
+        "skill_tags": [
+          "event-video",
+          "long-form-video",
+          "video-editing"
+        ]
+      },
+      {
+        "text_en": "Slow motion replay of every big raid",
+        "source_text": "Har bade raid ka slow motion replay chahiye",
+        "kind": "must",
+        "skill_tags": [
+          "video-editing"
+        ]
+      },
+      {
+        "text_en": "Score shown on screen",
+        "source_text": "score screen pe dikhna chahiye",
+        "kind": "must",
+        "skill_tags": [
+          "motion-graphics"
+        ]
+      },
+      {
+        "text_en": "No copyrighted songs",
+        "source_text": "Copyright wale gaane mat lagana",
+        "kind": "must",
+        "skill_tags": [
+          "sound-design"
+        ]
+      },
+      {
+        "text_en": "Suitable for uploading to YouTube",
+        "source_text": "YouTube pe daalna hai",
+        "kind": "must",
+        "skill_tags": [
+          "youtube"
+        ]
+      },
+      {
+        "text_en": "Past experience editing sports videos",
+        "source_text": "Pehle sports video edit kiya ho to badhiya",
+        "kind": "nice",
+        "skill_tags": [
+          "video-editing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t03",
+    "split": "test",
+    "language": "english",
+    "original_text": "We are a small animal rescue trust near Kochi. Over the last year volunteers filmed our work on different phones and one old DSLR, and we would like a documentary of about 12 minutes for our donor evening. The colours don't match between clips so that needs fixing, and there is a lot of wind noise in the interviews which has to be cleaned. Please do not make it a sad, guilt-trip kind of film; we want people to leave hopeful. It would be lovely if the editor has worked with an NGO before. We can speak in Malayalam or English. Donor evening is 5 weeks away. We are not sure what this should cost, please quote.",
+    "is_brief": true,
+    "category": "video_editing",
+    "budget_total_inr": null,
+    "communication_languages": [
+      "Malayalam",
+      "English"
+    ],
+    "output_languages": [],
+    "deadline_days": 35,
+    "deliverables": [
+      "Documentary of about 12 minutes"
+    ],
+    "missing": [
+      "Budget",
+      "Total amount of footage",
+      "Language of the film"
+    ],
+    "requirements": [
+      {
+        "text_en": "Documentary of about 12 minutes about animal rescue work",
+        "source_text": "a documentary of about 12 minutes",
+        "kind": "must",
+        "skill_tags": [
+          "long-form-video",
+          "video-editing"
+        ]
+      },
+      {
+        "text_en": "Match the colours between clips from different cameras",
+        "source_text": "The colours don't match between clips so that needs fixing",
+        "kind": "must",
+        "skill_tags": [
+          "color-grading"
+        ]
+      },
+      {
+        "text_en": "Clean up wind noise in the interviews",
+        "source_text": "a lot of wind noise in the interviews which has to be cleaned",
+        "kind": "must",
+        "skill_tags": [
+          "sound-design"
+        ]
+      },
+      {
+        "text_en": "Hopeful tone, not a sad or guilt-tripping film",
+        "source_text": "do not make it a sad, guilt-trip kind of film",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Past experience working with an NGO",
+        "source_text": "has worked with an NGO before",
+        "kind": "nice",
+        "skill_tags": []
+      }
+    ]
+  },
+  {
+    "id": "t04",
+    "split": "test",
+    "language": "english",
+    "original_text": "need a video for my sofa repair and polishing work. before and after type, something people will want to share. i have photos and few clips in my phone. 3000 max",
+    "is_brief": true,
+    "category": "video_editing",
+    "budget_total_inr": 3000,
+    "communication_languages": [],
+    "output_languages": [],
+    "deadline_days": null,
+    "deliverables": [
+      "Before-and-after video for a sofa repair business"
+    ],
+    "missing": [
+      "Deadline",
+      "Video length",
+      "Where the video will be posted"
+    ],
+    "requirements": [
+      {
+        "text_en": "Video showing sofa repair and polishing work",
+        "source_text": "a video for my sofa repair and polishing work",
+        "kind": "must",
+        "skill_tags": [
+          "video-editing"
+        ]
+      },
+      {
+        "text_en": "Before-and-after style",
+        "source_text": "before and after type",
+        "kind": "must",
+        "skill_tags": [
+          "video-editing"
+        ]
+      },
+      {
+        "text_en": "Engaging enough that people want to share it",
+        "source_text": "something people will want to share",
+        "kind": "must",
+        "skill_tags": []
+      }
+    ]
+  },
+  {
+    "id": "t05",
+    "split": "test",
+    "language": "english",
+    "original_text": "Our hearing clinic wants one explainer video, 2 minutes long, on how a cochlear implant works. It must be animated (3D preferred, 2D is okay) and must have a sign language interpreter in the corner - we will record the interpreter, you place and sync it. Voiceover in English. Only apply if you have done medical animation before. If possible also give a second version with Kannada voiceover. We need both a horizontal cut for the waiting room TV and a vertical cut for phones. Budget: 45k all inclusive. Time: 1 month.",
+    "is_brief": true,
+    "category": "video_editing",
+    "budget_total_inr": 45000,
+    "communication_languages": [],
+    "output_languages": [
+      "English",
+      "Kannada"
+    ],
+    "deadline_days": 30,
+    "deliverables": [
+      "2-minute animated explainer video",
+      "Horizontal cut",
+      "Vertical cut",
+      "Kannada voiceover version (if possible)"
+    ],
+    "missing": [
+      "Whether the script is ready",
+      "Who records the voiceover"
+    ],
+    "requirements": [
+      {
+        "text_en": "Animated 2-minute explainer video on how a cochlear implant works",
+        "source_text": "one explainer video, 2 minutes long, on how a cochlear implant works",
+        "kind": "must",
+        "skill_tags": [
+          "motion-graphics"
+        ]
+      },
+      {
+        "text_en": "3D animation preferred over 2D",
+        "source_text": "3D preferred, 2D is okay",
+        "kind": "nice",
+        "skill_tags": [
+          "motion-graphics"
+        ]
+      },
+      {
+        "text_en": "Place and sync a sign language interpreter in the corner of the video",
+        "source_text": "must have a sign language interpreter in the corner",
+        "kind": "must",
+        "skill_tags": [
+          "video-editing"
+        ]
+      },
+      {
+        "text_en": "English voiceover",
+        "source_text": "Voiceover in English",
+        "kind": "must",
+        "skill_tags": [
+          "sound-design"
+        ]
+      },
+      {
+        "text_en": "Past experience in medical animation",
+        "source_text": "Only apply if you have done medical animation before",
+        "kind": "must",
+        "skill_tags": [
+          "motion-graphics"
+        ]
+      },
+      {
+        "text_en": "Second version with Kannada voiceover",
+        "source_text": "a second version with Kannada voiceover",
+        "kind": "nice",
+        "skill_tags": [
+          "sound-design"
+        ]
+      },
+      {
+        "text_en": "Horizontal cut for a waiting room TV",
+        "source_text": "a horizontal cut for the waiting room TV",
+        "kind": "must",
+        "skill_tags": [
+          "video-editing"
+        ]
+      },
+      {
+        "text_en": "Vertical cut for phones",
+        "source_text": "a vertical cut for phones",
+        "kind": "must",
+        "skill_tags": [
+          "video-editing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t06",
+    "split": "test",
+    "language": "hinglish",
+    "original_text": "Namaste, main ghar se achaar banakar bechti hu. 4 flavours hain aur har ek ke jar ka label design karwana hai, 1500 rupaye per label de sakti hu. Label pe Hindi aur English dono mein naam hona chahiye. Purane zamane wala, dadi ke ghar jaisa look chahiye, zyada chamkila nahi. File print ke liye ready honi chahiye. Agar aapne pehle khane ki cheezon ki packaging ki hai to aur accha.",
+    "is_brief": true,
+    "category": "graphic_design",
+    "budget_total_inr": 6000,
+    "communication_languages": [],
+    "output_languages": [
+      "Hindi",
+      "English"
+    ],
+    "deadline_days": null,
+    "deliverables": [
+      "4 jar label designs"
+    ],
+    "missing": [
+      "Deadline",
+      "Jar and label size",
+      "Brand name and label details"
+    ],
+    "requirements": [
+      {
+        "text_en": "Jar label designs for 4 pickle flavours",
+        "source_text": "har ek ke jar ka label design karwana hai",
+        "kind": "must",
+        "skill_tags": [
+          "packaging-design"
+        ]
+      },
+      {
+        "text_en": "Product name in both Hindi and English on the label",
+        "source_text": "Label pe Hindi aur English dono mein naam hona chahiye",
+        "kind": "must",
+        "skill_tags": [
+          "packaging-design"
+        ]
+      },
+      {
+        "text_en": "Old-time, grandmother's-house look",
+        "source_text": "Purane zamane wala, dadi ke ghar jaisa look chahiye",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Not too shiny or flashy",
+        "source_text": "zyada chamkila nahi",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Print-ready files",
+        "source_text": "File print ke liye ready honi chahiye",
+        "kind": "must",
+        "skill_tags": [
+          "print-design"
+        ]
+      },
+      {
+        "text_en": "Past experience with food packaging",
+        "source_text": "pehle khane ki cheezon ki packaging ki hai",
+        "kind": "nice",
+        "skill_tags": [
+          "packaging-design"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t07",
+    "split": "test",
+    "language": "english",
+    "original_text": "Looking for a designer to lay out our foundation's annual report. 32 pages, A4, will be printed by offset as well as emailed as PDF. Text and photographs are final. What we need from you: clean page layout, 6 to 8 infographics from our data tables, and a cover. Work has to be done in InDesign and the source files handed over to us. Prior annual report work is a must, please share samples. Budget Rs. 25,000, timeline two weeks.",
+    "is_brief": true,
+    "category": "graphic_design",
+    "budget_total_inr": 25000,
+    "communication_languages": [],
+    "output_languages": [],
+    "deadline_days": 14,
+    "deliverables": [
+      "32-page A4 annual report layout",
+      "6 to 8 infographics",
+      "Cover design",
+      "InDesign source files"
+    ],
+    "missing": [
+      "Brand colours and fonts",
+      "Number of revision rounds"
+    ],
+    "requirements": [
+      {
+        "text_en": "Clean layout of a 32-page A4 annual report",
+        "source_text": "32 pages, A4",
+        "kind": "must",
+        "skill_tags": [
+          "print-design"
+        ]
+      },
+      {
+        "text_en": "Files suitable for both offset printing and an emailed PDF",
+        "source_text": "will be printed by offset as well as emailed as PDF",
+        "kind": "must",
+        "skill_tags": [
+          "print-design"
+        ]
+      },
+      {
+        "text_en": "6 to 8 infographics made from data tables",
+        "source_text": "6 to 8 infographics from our data tables",
+        "kind": "must",
+        "skill_tags": [
+          "illustration"
+        ]
+      },
+      {
+        "text_en": "Report cover design",
+        "source_text": "a cover",
+        "kind": "must",
+        "skill_tags": [
+          "print-design"
+        ]
+      },
+      {
+        "text_en": "Work done in InDesign",
+        "source_text": "Work has to be done in InDesign",
+        "kind": "must",
+        "skill_tags": [
+          "print-design"
+        ]
+      },
+      {
+        "text_en": "Source files handed over",
+        "source_text": "source files handed over to us",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Past annual report design experience",
+        "source_text": "Prior annual report work is a must",
+        "kind": "must",
+        "skill_tags": [
+          "print-design"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t08",
+    "split": "test",
+    "language": "english",
+    "original_text": "I have written a children's book based on a Khasi folk tale and I'm looking for an illustrator. 14 full page pictures in a soft watercolour style. Hand made only please, no AI generated art at all. The clothes and houses should be true to Meghalaya, not generic 'tribal' costumes, so you should be ready to work from reference photos. Someone whose illustrations have already been published in a book would be ideal but I'm open to newcomers. I can pay 40,000 in total. No hurry on this one.",
+    "is_brief": true,
+    "category": "graphic_design",
+    "budget_total_inr": 40000,
+    "communication_languages": [],
+    "output_languages": [],
+    "deadline_days": null,
+    "deliverables": [
+      "14 full-page watercolour-style illustrations"
+    ],
+    "missing": [
+      "Page size",
+      "Character descriptions",
+      "File format for printing"
+    ],
+    "requirements": [
+      {
+        "text_en": "14 full-page illustrations for a children's folk tale book",
+        "source_text": "14 full page pictures",
+        "kind": "must",
+        "skill_tags": [
+          "illustration"
+        ]
+      },
+      {
+        "text_en": "Soft watercolour style",
+        "source_text": "soft watercolour style",
+        "kind": "must",
+        "skill_tags": [
+          "illustration"
+        ]
+      },
+      {
+        "text_en": "Hand-made art only, no AI-generated art",
+        "source_text": "Hand made only please, no AI generated art at all",
+        "kind": "must",
+        "skill_tags": [
+          "illustration"
+        ]
+      },
+      {
+        "text_en": "Clothes and houses true to Meghalaya, not generic tribal costumes",
+        "source_text": "The clothes and houses should be true to Meghalaya, not generic 'tribal' costumes",
+        "kind": "must",
+        "skill_tags": [
+          "illustration"
+        ]
+      },
+      {
+        "text_en": "Ready to work from reference photos",
+        "source_text": "ready to work from reference photos",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Illustrations already published in a book",
+        "source_text": "illustrations have already been published in a book",
+        "kind": "nice",
+        "skill_tags": [
+          "illustration"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t09",
+    "split": "test",
+    "language": "hinglish",
+    "original_text": "Urgent!! Colony mein blood donation camp hai, 2 din mein poster chahiye. Ek A3 poster print ke liye aur ek WhatsApp pe bhejne wala size. Date, jagah aur phone number bada dikhna chahiye. Khoon ki boond wali photo mat dalna, sab wahi karte hain. Budget sirf 2000 hai. Hindi mein baat kar sakte ho to best.",
+    "is_brief": true,
+    "category": "graphic_design",
+    "budget_total_inr": 2000,
+    "communication_languages": [
+      "Hindi"
+    ],
+    "output_languages": [],
+    "deadline_days": 2,
+    "deliverables": [
+      "A3 print poster",
+      "WhatsApp-size version"
+    ],
+    "missing": [
+      "Camp date, place and phone number",
+      "Language of the poster text",
+      "Organiser logos"
+    ],
+    "requirements": [
+      {
+        "text_en": "A3 poster for a blood donation camp, for print",
+        "source_text": "Ek A3 poster print ke liye",
+        "kind": "must",
+        "skill_tags": [
+          "poster-design",
+          "print-design"
+        ]
+      },
+      {
+        "text_en": "A version sized for sharing on WhatsApp",
+        "source_text": "ek WhatsApp pe bhejne wala size",
+        "kind": "must",
+        "skill_tags": [
+          "social-media-design"
+        ]
+      },
+      {
+        "text_en": "Date, place and phone number shown large",
+        "source_text": "Date, jagah aur phone number bada dikhna chahiye",
+        "kind": "must",
+        "skill_tags": [
+          "poster-design"
+        ]
+      },
+      {
+        "text_en": "No blood drop picture",
+        "source_text": "Khoon ki boond wali photo mat dalna",
+        "kind": "must",
+        "skill_tags": []
+      }
+    ]
+  },
+  {
+    "id": "t10",
+    "split": "test",
+    "language": "english",
+    "original_text": "Hi, we're an early stage startup building a medicine reminder app for senior citizens. Need UI design in Figma for 9 screens. Big text, high contrast, not more than one main action per screen. Dark mode is good to have. Our developer will need a proper handoff with components and spacing. You should have designed at least one health or elder-care app earlier. Upto 35k. Would prefer someone who can do calls in Tamil.",
+    "is_brief": true,
+    "category": "graphic_design",
+    "budget_total_inr": 35000,
+    "communication_languages": [
+      "Tamil"
+    ],
+    "output_languages": [],
+    "deadline_days": null,
+    "deliverables": [
+      "UI design for 9 app screens in Figma",
+      "Developer handoff with components and spacing"
+    ],
+    "missing": [
+      "Deadline",
+      "List of the 9 screens",
+      "Android, iPhone or both"
+    ],
+    "requirements": [
+      {
+        "text_en": "UI design for 9 screens of a medicine reminder app for senior citizens",
+        "source_text": "UI design in Figma for 9 screens",
+        "kind": "must",
+        "skill_tags": [
+          "ui-design"
+        ]
+      },
+      {
+        "text_en": "Designs made in Figma",
+        "source_text": "in Figma",
+        "kind": "must",
+        "skill_tags": [
+          "ui-design"
+        ]
+      },
+      {
+        "text_en": "Big text",
+        "source_text": "Big text",
+        "kind": "must",
+        "skill_tags": [
+          "ui-design"
+        ]
+      },
+      {
+        "text_en": "High contrast",
+        "source_text": "high contrast",
+        "kind": "must",
+        "skill_tags": [
+          "ui-design"
+        ]
+      },
+      {
+        "text_en": "No more than one main action per screen",
+        "source_text": "not more than one main action per screen",
+        "kind": "must",
+        "skill_tags": [
+          "ui-design"
+        ]
+      },
+      {
+        "text_en": "Dark mode version",
+        "source_text": "Dark mode is good to have",
+        "kind": "nice",
+        "skill_tags": [
+          "ui-design"
+        ]
+      },
+      {
+        "text_en": "Developer handoff with components and spacing",
+        "source_text": "a proper handoff with components and spacing",
+        "kind": "must",
+        "skill_tags": [
+          "ui-design"
+        ]
+      },
+      {
+        "text_en": "Has designed at least one health or elder-care app",
+        "source_text": "You should have designed at least one health or elder-care app earlier",
+        "kind": "must",
+        "skill_tags": [
+          "ui-design"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t11",
+    "split": "test",
+    "language": "english",
+    "original_text": "We are wholesale dealers of taps, pipes and bathroom fittings in Rajkot. Want a WordPress website showing our full catalogue, about 600 items, which we have in an Excel sheet and should be imported in bulk. We do NOT want online payment or cart. Instead each item should have a button that opens WhatsApp with the item code already typed. Search by item code is a must. After handover my staff should be able to change prices themselves. Rs 22000, 20 days.",
+    "is_brief": true,
+    "category": "web_development",
+    "budget_total_inr": 22000,
+    "communication_languages": [],
+    "output_languages": [],
+    "deadline_days": 20,
+    "deliverables": [
+      "WordPress catalogue website with about 600 items"
+    ],
+    "missing": [
+      "Whether product photos are ready",
+      "Domain and hosting"
+    ],
+    "requirements": [
+      {
+        "text_en": "WordPress website showing the full product catalogue",
+        "source_text": "a WordPress website showing our full catalogue",
+        "kind": "must",
+        "skill_tags": [
+          "wordpress"
+        ]
+      },
+      {
+        "text_en": "Bulk import of about 600 items from an Excel sheet",
+        "source_text": "about 600 items, which we have in an Excel sheet and should be imported in bulk",
+        "kind": "must",
+        "skill_tags": [
+          "wordpress"
+        ]
+      },
+      {
+        "text_en": "No online payment or cart",
+        "source_text": "We do NOT want online payment or cart",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Button on each item that opens WhatsApp with the item code typed in",
+        "source_text": "each item should have a button that opens WhatsApp with the item code already typed",
+        "kind": "must",
+        "skill_tags": [
+          "javascript"
+        ]
+      },
+      {
+        "text_en": "Search by item code",
+        "source_text": "Search by item code is a must",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Staff can change prices themselves after handover",
+        "source_text": "my staff should be able to change prices themselves",
+        "kind": "must",
+        "skill_tags": [
+          "wordpress"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t12",
+    "split": "test",
+    "language": "hinglish",
+    "original_text": "Meri tuition classes ke liye website banwani hai. Students ka login hona chahiye aur parents apne bachche ke test marks dekh sake. Fees online UPI se bhar sake. Mobile app nahi chahiye, sirf website, par phone pe sahi se khulni chahiye. Teachers ka attendance system bhi ho jaye to accha rahega, warna baad mein dekh lenge. Budget 35 hazaar, ek mahine mein chahiye. Baat Hindi mein karenge.",
+    "is_brief": true,
+    "category": "web_development",
+    "budget_total_inr": 35000,
+    "communication_languages": [
+      "Hindi"
+    ],
+    "output_languages": [],
+    "deadline_days": 30,
+    "deliverables": [
+      "Tuition classes website with student login, test marks and online fee payment"
+    ],
+    "missing": [
+      "Number of students",
+      "Domain and hosting",
+      "Who will enter the marks"
+    ],
+    "requirements": [
+      {
+        "text_en": "Website for tuition classes",
+        "source_text": "Meri tuition classes ke liye website banwani hai",
+        "kind": "must",
+        "skill_tags": [
+          "html-css"
+        ]
+      },
+      {
+        "text_en": "Student login",
+        "source_text": "Students ka login hona chahiye",
+        "kind": "must",
+        "skill_tags": [
+          "backend-api"
+        ]
+      },
+      {
+        "text_en": "Parents can see their child's test marks",
+        "source_text": "parents apne bachche ke test marks dekh sake",
+        "kind": "must",
+        "skill_tags": [
+          "backend-api"
+        ]
+      },
+      {
+        "text_en": "Online fee payment through UPI",
+        "source_text": "Fees online UPI se bhar sake",
+        "kind": "must",
+        "skill_tags": [
+          "payment-integration"
+        ]
+      },
+      {
+        "text_en": "Website only, no mobile app",
+        "source_text": "Mobile app nahi chahiye, sirf website",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Website works properly on phones",
+        "source_text": "phone pe sahi se khulni chahiye",
+        "kind": "must",
+        "skill_tags": [
+          "responsive-design"
+        ]
+      },
+      {
+        "text_en": "Attendance system for teachers",
+        "source_text": "Teachers ka attendance system bhi ho jaye to accha rahega",
+        "kind": "nice",
+        "skill_tags": [
+          "backend-api"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t13",
+    "split": "test",
+    "language": "english",
+    "original_text": "our homestay website (wordpress) got hacked last month, it is redirecting to some gambling page somtimes. also very slow and on mobile the booking form gets cut off. pls clean it, make it fast and fix the mobile problem. dont rebuild from scratch, we like the design. should also setup backup so this doesnt happen agian. can pay 8000. need in 5 days as season is starting",
+    "is_brief": true,
+    "category": "web_development",
+    "budget_total_inr": 8000,
+    "communication_languages": [],
+    "output_languages": [],
+    "deadline_days": 5,
+    "deliverables": [
+      "Cleaned and repaired WordPress website",
+      "Backup setup"
+    ],
+    "missing": [
+      "Website address",
+      "Hosting and admin access"
+    ],
+    "requirements": [
+      {
+        "text_en": "Clean a hacked WordPress website that redirects to a gambling page",
+        "source_text": "pls clean it",
+        "kind": "must",
+        "skill_tags": [
+          "wordpress"
+        ]
+      },
+      {
+        "text_en": "Make the website load fast",
+        "source_text": "make it fast",
+        "kind": "must",
+        "skill_tags": [
+          "wordpress"
+        ]
+      },
+      {
+        "text_en": "Fix the booking form being cut off on mobile",
+        "source_text": "fix the mobile problem",
+        "kind": "must",
+        "skill_tags": [
+          "responsive-design",
+          "html-css"
+        ]
+      },
+      {
+        "text_en": "Keep the existing design, no rebuild from scratch",
+        "source_text": "dont rebuild from scratch, we like the design",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Set up backups",
+        "source_text": "setup backup",
+        "kind": "must",
+        "skill_tags": [
+          "wordpress"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t14",
+    "split": "test",
+    "language": "english",
+    "original_text": "We make temperature sensors for cold storage units and need a web dashboard for our customers. Frontend in React, with live charts for each cold room. You will also build the REST API that receives readings from our devices. When temperature crosses the limit, an SMS alert has to go out. Real IoT or sensor data experience is non-negotiable. TypeScript would be a bonus. Please don't use a bought admin template. API documentation must be included. Budget is 60,000 and we have 6 weeks.",
+    "is_brief": true,
+    "category": "web_development",
+    "budget_total_inr": 60000,
+    "communication_languages": [],
+    "output_languages": [],
+    "deadline_days": 42,
+    "deliverables": [
+      "React web dashboard with live charts",
+      "REST API for device readings",
+      "SMS alerts",
+      "API documentation"
+    ],
+    "missing": [
+      "Number of devices and customers",
+      "Hosting",
+      "SMS provider"
+    ],
+    "requirements": [
+      {
+        "text_en": "Web dashboard with a React frontend",
+        "source_text": "Frontend in React",
+        "kind": "must",
+        "skill_tags": [
+          "react"
+        ]
+      },
+      {
+        "text_en": "Live charts for each cold room",
+        "source_text": "live charts for each cold room",
+        "kind": "must",
+        "skill_tags": [
+          "react",
+          "javascript"
+        ]
+      },
+      {
+        "text_en": "REST API that receives readings from devices",
+        "source_text": "build the REST API that receives readings from our devices",
+        "kind": "must",
+        "skill_tags": [
+          "backend-api"
+        ]
+      },
+      {
+        "text_en": "SMS alert when the temperature crosses the limit",
+        "source_text": "When temperature crosses the limit, an SMS alert has to go out",
+        "kind": "must",
+        "skill_tags": [
+          "backend-api"
+        ]
+      },
+      {
+        "text_en": "Real IoT or sensor data experience",
+        "source_text": "Real IoT or sensor data experience is non-negotiable",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "TypeScript",
+        "source_text": "TypeScript would be a bonus",
+        "kind": "nice",
+        "skill_tags": [
+          "javascript"
+        ]
+      },
+      {
+        "text_en": "No bought admin template",
+        "source_text": "don't use a bought admin template",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "API documentation",
+        "source_text": "API documentation must be included",
+        "kind": "must",
+        "skill_tags": [
+          "technical-writing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t15",
+    "split": "test",
+    "language": "english",
+    "original_text": "Can someone make a website for our cricket academy? Photos and text are ready. There should be a form where parents can register kids for trials, and we should get an email for every entry. Prefer to talk in Gujarati.",
+    "is_brief": true,
+    "category": "web_development",
+    "budget_total_inr": null,
+    "communication_languages": [
+      "Gujarati"
+    ],
+    "output_languages": [],
+    "deadline_days": null,
+    "deliverables": [
+      "Cricket academy website with a trial registration form"
+    ],
+    "missing": [
+      "Budget",
+      "Deadline",
+      "Number of pages"
+    ],
+    "requirements": [
+      {
+        "text_en": "Website for a cricket academy",
+        "source_text": "a website for our cricket academy",
+        "kind": "must",
+        "skill_tags": [
+          "html-css"
+        ]
+      },
+      {
+        "text_en": "Form where parents can register kids for trials",
+        "source_text": "a form where parents can register kids for trials",
+        "kind": "must",
+        "skill_tags": [
+          "html-css"
+        ]
+      },
+      {
+        "text_en": "Email notification for every form entry",
+        "source_text": "we should get an email for every entry",
+        "kind": "must",
+        "skill_tags": [
+          "backend-api"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t16",
+    "split": "test",
+    "language": "english",
+    "original_text": "We manufacture submersible water pumps in Coimbatore and need an installation and maintenance manual written, approx 40 pages. It has to be in English and Hindi, both. The writer should be from an engineering background or should have written manuals for machinery before. Language must be simple enough for a village electrician. Our engineer will explain everything on call and give the drawings. We'd like a one page quick start sheet as well, if it fits the budget. Rs 28,000. 25 days.",
+    "is_brief": true,
+    "category": "content_writing",
+    "budget_total_inr": 28000,
+    "communication_languages": [],
+    "output_languages": [
+      "English",
+      "Hindi"
+    ],
+    "deadline_days": 25,
+    "deliverables": [
+      "Installation and maintenance manual of about 40 pages in English and Hindi",
+      "One-page quick start sheet (if it fits the budget)"
+    ],
+    "missing": [
+      "Number of pump models covered",
+      "Who does the page layout"
+    ],
+    "requirements": [
+      {
+        "text_en": "Installation and maintenance manual for submersible water pumps, about 40 pages",
+        "source_text": "an installation and maintenance manual written, approx 40 pages",
+        "kind": "must",
+        "skill_tags": [
+          "technical-writing"
+        ]
+      },
+      {
+        "text_en": "Manual in both English and Hindi",
+        "source_text": "It has to be in English and Hindi, both",
+        "kind": "must",
+        "skill_tags": [
+          "translation"
+        ]
+      },
+      {
+        "text_en": "Engineering background or past experience writing machinery manuals",
+        "source_text": "from an engineering background or should have written manuals for machinery before",
+        "kind": "must",
+        "skill_tags": [
+          "technical-writing"
+        ]
+      },
+      {
+        "text_en": "Language simple enough for a village electrician",
+        "source_text": "Language must be simple enough for a village electrician",
+        "kind": "must",
+        "skill_tags": [
+          "technical-writing"
+        ]
+      },
+      {
+        "text_en": "One-page quick start sheet",
+        "source_text": "a one page quick start sheet",
+        "kind": "nice",
+        "skill_tags": [
+          "technical-writing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t17",
+    "split": "test",
+    "language": "hinglish",
+    "original_text": "Hello ji, imitation jewellery ka online store hai mera. 50 products ke description likhwane hain English mein, har ek 60-80 words ka. 100 rupaye per product dungi. ChatGPT se copy paste nahi chahiye, main check karungi. Google search mein aane wale keywords bhi daalne hain. Wedding jewellery ki samajh ho to plus point. Ek hafte ka time hai.",
+    "is_brief": true,
+    "category": "content_writing",
+    "budget_total_inr": 5000,
+    "communication_languages": [],
+    "output_languages": [
+      "English"
+    ],
+    "deadline_days": 7,
+    "deliverables": [
+      "50 product descriptions of 60-80 words each"
+    ],
+    "missing": [
+      "Product list and photos",
+      "Preferred tone"
+    ],
+    "requirements": [
+      {
+        "text_en": "50 jewellery product descriptions in English",
+        "source_text": "50 products ke description likhwane hain English mein",
+        "kind": "must",
+        "skill_tags": [
+          "product-descriptions"
+        ]
+      },
+      {
+        "text_en": "Each description 60-80 words long",
+        "source_text": "har ek 60-80 words ka",
+        "kind": "must",
+        "skill_tags": [
+          "product-descriptions"
+        ]
+      },
+      {
+        "text_en": "No copy-pasted ChatGPT text",
+        "source_text": "ChatGPT se copy paste nahi chahiye",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Include keywords that help in Google search",
+        "source_text": "Google search mein aane wale keywords bhi daalne hain",
+        "kind": "must",
+        "skill_tags": [
+          "seo"
+        ]
+      },
+      {
+        "text_en": "Understanding of wedding jewellery",
+        "source_text": "Wedding jewellery ki samajh ho to plus point",
+        "kind": "nice",
+        "skill_tags": []
+      }
+    ]
+  },
+  {
+    "id": "t18",
+    "split": "test",
+    "language": "english",
+    "original_text": "Our group conducts heritage walks in north Kolkata and we are making an audio guide. Need scripts for 8 stops, roughly 2 minutes of speaking each, written in Bengali. They should sound like an old neighbour telling stories and not like a textbook full of dates. Facts must be checked, and please list your sources. A background in history would be nice. We can offer 16,000 for the whole set. Discussions in Bengali or English, whichever suits you.",
+    "is_brief": true,
+    "category": "content_writing",
+    "budget_total_inr": 16000,
+    "communication_languages": [
+      "Bengali",
+      "English"
+    ],
+    "output_languages": [
+      "Bengali"
+    ],
+    "deadline_days": null,
+    "deliverables": [
+      "8 audio guide scripts of about 2 minutes each",
+      "List of sources"
+    ],
+    "missing": [
+      "Deadline",
+      "List of the 8 stops"
+    ],
+    "requirements": [
+      {
+        "text_en": "Audio guide scripts for 8 heritage walk stops, about 2 minutes each",
+        "source_text": "scripts for 8 stops, roughly 2 minutes of speaking each",
+        "kind": "must",
+        "skill_tags": [
+          "scriptwriting"
+        ]
+      },
+      {
+        "text_en": "Scripts written in Bengali",
+        "source_text": "written in Bengali",
+        "kind": "must",
+        "skill_tags": [
+          "scriptwriting"
+        ]
+      },
+      {
+        "text_en": "Sounds like an old neighbour telling stories, not a textbook full of dates",
+        "source_text": "sound like an old neighbour telling stories and not like a textbook full of dates",
+        "kind": "must",
+        "skill_tags": [
+          "scriptwriting"
+        ]
+      },
+      {
+        "text_en": "Facts must be checked",
+        "source_text": "Facts must be checked",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "List of sources",
+        "source_text": "please list your sources",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Background in history",
+        "source_text": "A background in history would be nice",
+        "kind": "nice",
+        "skill_tags": []
+      }
+    ]
+  },
+  {
+    "id": "t19",
+    "split": "test",
+    "language": "english",
+    "original_text": "I run a private lending library in Pune and about 300 members have stopped renewing. Want a series of 5 emails to win them back. Funny, bookish, a bit cheeky. Not pushy and no fake 'last chance' offers. Subject lines also needed, two options for each mail. Budget six thousand, and I'd like it within 4 days.",
+    "is_brief": true,
+    "category": "content_writing",
+    "budget_total_inr": 6000,
+    "communication_languages": [],
+    "output_languages": [],
+    "deadline_days": 4,
+    "deliverables": [
+      "5 win-back emails",
+      "Two subject line options for each email"
+    ],
+    "missing": [
+      "Renewal price or offer",
+      "Which email tool is used"
+    ],
+    "requirements": [
+      {
+        "text_en": "Series of 5 emails to win back lapsed library members",
+        "source_text": "a series of 5 emails to win them back",
+        "kind": "must",
+        "skill_tags": [
+          "email-marketing",
+          "copywriting"
+        ]
+      },
+      {
+        "text_en": "Funny, bookish and slightly cheeky tone",
+        "source_text": "Funny, bookish, a bit cheeky",
+        "kind": "must",
+        "skill_tags": [
+          "copywriting"
+        ]
+      },
+      {
+        "text_en": "Not pushy",
+        "source_text": "Not pushy",
+        "kind": "must",
+        "skill_tags": [
+          "copywriting"
+        ]
+      },
+      {
+        "text_en": "No fake last-chance offers",
+        "source_text": "no fake 'last chance' offers",
+        "kind": "must",
+        "skill_tags": [
+          "copywriting"
+        ]
+      },
+      {
+        "text_en": "Two subject line options for each email",
+        "source_text": "Subject lines also needed, two options for each mail",
+        "kind": "must",
+        "skill_tags": [
+          "email-marketing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t20",
+    "split": "test",
+    "language": "english",
+    "original_text": "Writer needed for a farmer producer company's blog. 12 articles of about 1000 words on organic certification, soil testing and getting better mandi prices. Articles will be published in English, but you must be able to interview our farmers over phone in Telugu, they don't speak anything else. Every article needs at least one real farmer quote. Should be SEO friendly. Knowledge of agriculture is required, general lifestyle writers please excuse. If you can also take care of putting them up on our WordPress site, great. We pay 2,500 per article and want all 12 done in 60 days.",
+    "is_brief": true,
+    "category": "content_writing",
+    "budget_total_inr": 30000,
+    "communication_languages": [],
+    "output_languages": [
+      "English"
+    ],
+    "deadline_days": 60,
+    "deliverables": [
+      "12 blog articles of about 1000 words each"
+    ],
+    "missing": [
+      "Target keywords",
+      "Number of farmers available for interviews"
+    ],
+    "requirements": [
+      {
+        "text_en": "12 blog articles of about 1000 words each on organic certification, soil testing and mandi prices",
+        "source_text": "12 articles of about 1000 words on organic certification, soil testing and getting better mandi prices",
+        "kind": "must",
+        "skill_tags": [
+          "blog-writing"
+        ]
+      },
+      {
+        "text_en": "Articles written in English",
+        "source_text": "Articles will be published in English",
+        "kind": "must",
+        "skill_tags": [
+          "blog-writing"
+        ]
+      },
+      {
+        "text_en": "Able to interview farmers over the phone in Telugu",
+        "source_text": "you must be able to interview our farmers over phone in Telugu",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "At least one real farmer quote in every article",
+        "source_text": "Every article needs at least one real farmer quote",
+        "kind": "must",
+        "skill_tags": [
+          "blog-writing"
+        ]
+      },
+      {
+        "text_en": "SEO-friendly articles",
+        "source_text": "Should be SEO friendly",
+        "kind": "must",
+        "skill_tags": [
+          "seo"
+        ]
+      },
+      {
+        "text_en": "Knowledge of agriculture",
+        "source_text": "Knowledge of agriculture is required",
+        "kind": "must",
+        "skill_tags": []
+      },
+      {
+        "text_en": "Upload the articles to a WordPress site",
+        "source_text": "putting them up on our WordPress site",
+        "kind": "nice",
+        "skill_tags": [
+          "wordpress"
+        ]
+      }
+    ]
+  }
+]

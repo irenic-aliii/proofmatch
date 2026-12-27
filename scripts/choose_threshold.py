@@ -22,8 +22,10 @@ def choose(pairs: list[tuple[float, int]]) -> tuple[float, float, int, bool] | N
     for option in options:
         if option[1] >= TARGET:
             return *option, True
-    # max keeps the first of equals, which is the lowest threshold and so the most pairs.
-    return *max(options, key=lambda o: o[1]), False
+    # Quotes are then only "possible evidence", so losing a good one costs more than showing a weak one: take the best
+    # F2 score (recall counts more than precision). max keeps the first of equals, the lowest threshold.
+    good = sum(label for _, label in pairs)
+    return *max(options, key=lambda o: 5 * o[1] * o[2] / (4 * good + o[2])), False
 
 
 def leave_one_out(pairs: dict[str, list[tuple[float, int]]]) -> tuple[int, int]:

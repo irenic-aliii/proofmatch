@@ -1,10 +1,10 @@
 {
-  "k": 60,
-  "threshold": null,
+  "k": 10,
+  "threshold": 0.581585,
   "gate_affects_ranking": false,
   "use_reranker": false,
-  "precision_target_met": null,
-  "measured_precision": null,
-  "pairs_at_or_above_threshold": null,
+  "precision_target_met": false,
+  "measured_precision": 0.22033898305084745,
+  "pairs_at_or_above_threshold": 59,
   "frozen": false
 }

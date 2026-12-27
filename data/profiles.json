@@ -36,7 +36,7 @@
       {
         "id": "f001-w1",
         "title": "Content support for a lifestyle page",
-        "description": "I supported a lifestyle page with its regular content for a few months. The work involved coordinating with the owner, understanding the audience and making sure everything went out on time. The owner was happy with the overall direction."
+        "description": "The person behind a lifestyle page asked me to help keep it regular. We talked about the audience, and I kept track of dates and made sure posts went out on time."
       },
       {
         "id": "f001-w2",
@@ -45,8 +45,8 @@
       },
       {
         "id": "f001-w3",
-        "title": "Creative work for a boutique",
-        "description": "A boutique owner wanted a fresh and modern feel for the festive season. I shared ideas, collected references and helped give the brand a more premium presence across its platforms."
+        "title": "Festive season ideas for a boutique",
+        "description": "A boutique owner wanted something new for the festive season. I collected references, shared ideas over a few meetings and helped settle on a direction for the shop's pages."
       }
     ]
   },
@@ -114,8 +114,7 @@
       "ecommerce",
       "payment-integration",
       "shopify",
-      "react",
-      "responsive-design"
+      "react"
     ],
     "min_project_inr": 35000,
     "origin": "synthetic",
@@ -150,9 +149,7 @@
     "skills": [
       "wordpress",
       "seo",
-      "blog-writing",
-      "html-css",
-      "responsive-design"
+      "blog-writing"
     ],
     "min_project_inr": 8000,
     "origin": "synthetic",
@@ -187,7 +184,6 @@
     ],
     "skills": [
       "wordpress",
-      "responsive-design",
       "html-css",
       "ui-design"
     ],
@@ -298,18 +294,18 @@
     "items": [
       {
         "id": "f007-w1",
-        "title": "Digital presence for a growing business",
-        "description": "I worked with a local business that wanted to improve its presence online. We discussed the goals, planned the structure and delivered a modern solution that matched the brand. The client continues to use it today."
+        "title": "Online work for a local business",
+        "description": "A local business wanted to do more online than it was doing. I went over the goals with the owner, planned the structure and delivered the work in parts. It is still in use."
       },
       {
         "id": "f007-w2",
-        "title": "End-to-end web project for a services firm",
-        "description": "This project involved understanding the client's needs and turning them into a complete web experience. I handled the work from the first meeting to the final handover. Special attention was given to quality, speed and ease of use."
+        "title": "Web project for a services firm",
+        "description": "I joined this project at the first meeting and stayed until handover. We agreed on the needs early, which kept later changes small. Speed and ease of use got most of my attention."
       },
       {
         "id": "f007-w3",
         "title": "Ongoing work with a retail client",
-        "description": "A retail client comes to me for different kinds of digital work through the year. Tasks vary from month to month, depending on the season and what the team needs. I make sure that everything is delivered on time and looks professional."
+        "description": "A retail client comes to me for different kinds of digital work through the year. Tasks vary from month to month, depending on the season and what the team needs. Most of them are finished within the week."
       }
     ]
   },
@@ -667,7 +663,6 @@
     "skills": [
       "illustration",
       "packaging-design",
-      "branding",
       "social-media-design"
     ],
     "min_project_inr": 15000,
@@ -737,7 +732,7 @@
       {
         "id": "f018-w3",
         "title": "Website support for a pharmacy",
-        "description": "I helped a neighbourhood pharmacy with its website for a few months. My work was mostly updating the content and making sure everything was running properly. The owner was happy to have someone to call when there was an issue."
+        "description": "I helped a neighbourhood pharmacy with its website for a few months. My work was mostly updating the content and making sure everything was running properly. If a page stopped loading, I was the one they called."
       }
     ]
   },
@@ -769,8 +764,8 @@
       },
       {
         "id": "f019-w2",
-        "title": "Renaming and rebrand of a dental chain",
-        "description": "Four clinics with separate names came together under one, and I led the visual side of that change. Work included the logo, a calm green and sand palette, appointment cards, uniforms and door signs for each branch. The rollout was planned over ten weeks so that no clinic had to close. I visited each branch to measure the sign boards myself."
+        "title": "Renaming and rebrand of an eye clinic chain",
+        "description": "Four eye clinics with separate names came together under one, and I led the visual side of that change. Work included the logo, a calm green and sand palette, appointment cards, uniforms and door signs for each branch. The rollout was planned over ten weeks so that no clinic had to close. I visited each branch to measure the sign boards myself."
       },
       {
         "id": "f019-w3",
@@ -809,7 +804,7 @@
       {
         "id": "f020-w3",
         "title": "Hoarding and pamphlet lines for a sweet shop",
-        "description": "Badi Haveli Mishthan was opening its second branch and wanted lines people would repeat. I gave them 25 Hindi options, and they used two on hoardings and one on the sweet box. The pamphlet text, about 120 words, was mine as well."
+        "description": "Badi Haveli Mishthan was opening its second branch and wanted lines people would repeat. I gave them 25 Hindi options, and they used two on hoardings and one on the sweet box. The pamphlet text, about 120 words, and the Facebook captions for opening week were mine as well."
       }
     ]
   },
@@ -838,8 +833,8 @@
       },
       {
         "id": "f021-w2",
-        "title": "Reels for a millet snack seller",
-        "description": "Thinai Koodai sells millet laddus and murukku from home. I scripted and edited seven Tamil reels, including a taste test with neighbours and one that shows how the laddus are packed."
+        "title": "Reels for a home snack seller",
+        "description": "Paatti Koodai sells murukku and thattai from home. I scripted and edited seven Tamil reels, including a taste test with neighbours and one that shows how the murukku is packed."
       },
       {
         "id": "f021-w3",
@@ -862,7 +857,6 @@
     "skills": [
       "wordpress",
       "translation",
-      "html-css",
       "blog-writing",
       "ecommerce",
       "product-descriptions"
@@ -900,8 +894,7 @@
     "skills": [
       "print-design",
       "poster-design",
-      "menu-design",
-      "logo-design"
+      "menu-design"
     ],
     "min_project_inr": 1500,
     "origin": "synthetic",
@@ -936,9 +929,8 @@
     ],
     "skills": [
       "technical-writing",
-      "proofreading",
-      "blog-writing",
-      "seo"
+      "translation",
+      "proofreading"
     ],
     "min_project_inr": 25000,
     "origin": "synthetic",
@@ -951,7 +943,7 @@
       {
         "id": "f024-w2",
         "title": "API reference for a parcel tracking service",
-        "description": "This was a full rewrite of developer documentation covering 23 endpoints. Every endpoint got a plain description, a sample request, a sample response and a list of error codes, written in Markdown and kept in the client's Git repository. I tested each sample in Postman before handing it over."
+        "description": "This was a full rewrite of developer documentation covering 23 endpoints. Every endpoint got a plain description, a sample request, a sample response and a list of error codes, written in Markdown and kept in the client's Git repository. I tested each sample in Postman and proofread the full set before handing it over."
       },
       {
         "id": "f024-w3",
@@ -1046,8 +1038,7 @@
     "skills": [
       "ui-design",
       "react",
-      "html-css",
-      "presentation-design"
+      "html-css"
     ],
     "min_project_inr": 25000,
     "origin": "synthetic",
@@ -1143,8 +1134,8 @@
     "items": [
       {
         "id": "f029-w1",
-        "title": "End-to-end media project for a retail group",
-        "description": "I took ownership of a media project for a regional retail group from the first discussion to final delivery. The focus was on quality, clear communication and a strong visual story. Several rounds of feedback were handled smoothly."
+        "title": "Media work for a retail group",
+        "description": "A retail group with shops in several towns needed help with its media. I came in at the planning stage and stayed until the files were handed over. There were a few rounds of feedback along the way."
       },
       {
         "id": "f029-w2",
@@ -1154,7 +1145,7 @@
       {
         "id": "f029-w3",
         "title": "Creative direction for a wellness brand",
-        "description": "A wellness brand was looking for someone who could bring energy and new thinking to its campaigns. I guided the mood, tone and overall approach. The result was a more confident and connected brand experience."
+        "description": "The brand wanted new thinking for its campaigns. I gave direction on mood and tone and joined the review calls. My part ended when the in-house team took over."
       }
     ]
   },
@@ -1173,7 +1164,6 @@
       "landing-page",
       "email-marketing",
       "branding",
-      "seo",
       "product-descriptions"
     ],
     "min_project_inr": 40000,
@@ -1186,8 +1176,8 @@
       },
       {
         "id": "f030-w2",
-        "title": "Voice and tagline for a millet snack brand",
-        "description": "Mota Anaaj Co was moving from exhibitions to supermarket shelves. I wrote the brand voice guide, a tagline, the story on the back of the pack and short text for eight flavours. The guide is 14 pages and shows what to say and what to avoid with real examples."
+        "title": "Voice and tagline for a roasted chana brand",
+        "description": "Bhuna Basta was moving from exhibitions to supermarket shelves. I wrote the brand voice guide, a tagline, the story on the back of the pack and short text for eight flavours. The guide is 14 pages and shows what to say and what to avoid with real examples."
       },
       {
         "id": "f030-w3",
@@ -1231,8 +1221,8 @@
     "items": [
       {
         "id": "f031-w1",
-        "title": "Content support for a silk business",
-        "description": "I worked with a silk business on its content needs over several months. The work covered different formats depending on what was required at the time. The client was happy with the tone and the speed of delivery."
+        "title": "Writing for a silk business",
+        "description": "A silk business near Bhagalpur passed me its writing as it came up. Some pieces were short and some ran longer, and the format changed with each request. We worked together through one selling season."
       },
       {
         "id": "f031-w2",
@@ -1282,8 +1272,8 @@
     "items": [
       {
         "id": "f032-w1",
-        "title": "Brand support for a trading firm",
-        "description": "I supported a trading firm with its brand needs over a few months. The work covered different materials as and when they were required. The client was happy with the clean and modern feel."
+        "title": "Brand material for a trading firm",
+        "description": "This trading firm sends me its brand material whenever something needs changing. Most requests are small and come at short notice. I keep the style the same from one job to the next."
       },
       {
         "id": "f032-w2",
@@ -1292,8 +1282,8 @@
       },
       {
         "id": "f032-w3",
-        "title": "Creative work for a coaching centre",
-        "description": "The coaching centre wanted to look more professional to parents. I handled the creative side and shared options until they were satisfied. Files were given in all the common formats."
+        "title": "New look for a coaching centre",
+        "description": "The coaching centre wanted to look more serious to parents. I handled the creative side and shared options until one was accepted. Files were given in all the common formats."
       }
     ]
   },
@@ -1382,8 +1372,8 @@
       },
       {
         "id": "f034-w3",
-        "title": "Digital refresh for a travel desk",
-        "description": "This project was about giving a travel desk a fresh digital presence. We discussed their goals and then improved the overall look and experience. The result feels simpler and more in line with their values."
+        "title": "Refresh for a travel desk",
+        "description": "The people at this travel desk felt that their online side had become dated. We talked through what they wanted and then worked on the overall look. It is simpler now than it was before."
       }
     ]
   },
@@ -1400,8 +1390,7 @@
       "backend-api",
       "javascript",
       "html-css",
-      "payment-integration",
-      "react"
+      "payment-integration"
     ],
     "min_project_inr": 12000,
     "origin": "synthetic",
@@ -1414,7 +1403,7 @@
       {
         "id": "f035-w2",
         "title": "Online fee payment for a coaching institute",
-        "description": "Parents of Lakshya Point students can now enter a roll number, see the balance and pay through Razorpay. The server checks the payment signature before marking a fee as paid, and a receipt number is created straight away. Refunds are still done by hand from the Razorpay dashboard."
+        "description": "Parents of Naya Sopan students can now enter a roll number, see the balance and pay through Razorpay. The server checks the payment signature before marking a fee as paid, and a receipt number is created straight away. Refunds are still done by hand from the Razorpay dashboard."
       },
       {
         "id": "f035-w3",
@@ -1602,7 +1591,6 @@
       "javascript",
       "html-css",
       "landing-page",
-      "responsive-design",
       "ui-design"
     ],
     "min_project_inr": 40000,
@@ -1672,7 +1660,7 @@
       {
         "id": "f041-w3",
         "title": "Website content project",
-        "description": "This project involved preparing content for a website in the travel sector. I followed the instructions provided and made revisions after feedback. The pages were clear, engaging and suited to the audience."
+        "description": "A website in the travel sector was being prepared, and I helped with its content. Instructions came from the project lead. I made revisions after each round of feedback."
       }
     ]
   },
@@ -1824,13 +1812,13 @@
     "items": [
       {
         "id": "f045-w1",
-        "title": "Guest coordination for a business meet",
-        "description": "I managed guest coordination for a one-day business meet with about 120 people. My job was to confirm attendance by phone, prepare name badges and guide speakers to the stage on time."
+        "title": "Registration desk at a business meet",
+        "description": "About 120 people came to this one-day business meet. I confirmed attendance by phone, ran the registration desk and guided speakers to the stage on time."
       },
       {
         "id": "f045-w2",
-        "title": "Digital growth project for an immigration consultant",
-        "description": "The client wanted to improve their digital presence and reach more families. I worked closely with the team on planning and execution across channels. The project covered several areas and was completed in stages."
+        "title": "Growth project for an immigration consultant",
+        "description": "The consultant wanted more families to hear about the office. I worked with the team on planning and follow-up across channels. The project covered several areas and was completed in stages."
       },
       {
         "id": "f045-w3",
@@ -1853,7 +1841,6 @@
     "skills": [
       "scriptwriting",
       "video-editing",
-      "subtitles",
       "color-grading",
       "copywriting",
       "event-video"
@@ -2037,8 +2024,7 @@
     "skills": [
       "scriptwriting",
       "short-form-video",
-      "video-editing",
-      "social-media-captions"
+      "video-editing"
     ],
     "min_project_inr": 4000,
     "origin": "synthetic",
@@ -2051,7 +2037,7 @@
       {
         "id": "f051-w2",
         "title": "Comedy sketches in Kashmiri",
-        "description": "With two friends I write and edit sketches about family life, weddings and power cuts. There are 27 so far, most of them under 90 seconds. I do the writing and the edit, and they act."
+        "description": "Family life, weddings and power cuts are the usual subjects. My cousins act, while the writing and the edit are mine. Eighteen sketches are finished, and most run a little over a minute."
       },
       {
         "id": "f051-w3",
@@ -2074,7 +2060,6 @@
       "product-video",
       "short-form-video",
       "packaging-design",
-      "branding",
       "illustration"
     ],
     "min_project_inr": 5000,
@@ -2109,7 +2094,6 @@
     ],
     "skills": [
       "blog-writing",
-      "seo",
       "proofreading",
       "technical-writing"
     ],
@@ -2124,7 +2108,7 @@
       {
         "id": "f053-w2",
         "title": "Updating old exam preparation articles",
-        "description": "Gyan Setu Prep had 110 articles with outdated syllabus details. I checked each against the official notices, merged 34 that overlapped and rewrote the rest in clear Hindi. A spreadsheet records what changed and when each page should be checked again."
+        "description": "Pariksha Patri had 110 articles with outdated syllabus details. I checked each against the official notices, merged 34 that overlapped and rewrote the rest in clear Hindi. A spreadsheet records what changed and when each page should be checked again."
       },
       {
         "id": "f053-w3",
@@ -2158,7 +2142,7 @@
       {
         "id": "f054-w1",
         "title": "Online store for Sutradhaar Sarees",
-        "description": "Sutradhaar had 140 handloom sarees and was selling only through exhibitions. I designed the store in Figma and set it up on Shopify, changing the theme's Liquid files to add a drape video and a weaver note on each product page. Filters by weave, colour and price were tested on phones first. The family now adds new sarees on their own."
+        "description": "Sutradhaar had around 95 handloom sarees and was selling only through exhibitions. I designed the store in Figma and set it up on Shopify, changing the theme's Liquid files to add a drape video and a weaver note on each product page. Shoppers can narrow the list by weave or colour, and I tested this on phones first."
       },
       {
         "id": "f054-w2",
@@ -2261,7 +2245,6 @@
     "skills": [
       "translation",
       "proofreading",
-      "scriptwriting",
       "subtitles"
     ],
     "min_project_inr": 6000,
@@ -2325,17 +2308,17 @@
       {
         "id": "f058-w1",
         "title": "Brand communication for a growing company",
-        "description": "The company was expanding and wanted its communication to feel more professional. I took care of the writing side and worked closely with the founders to understand their vision. The final material was used across several channels."
+        "description": "The company was taking on more people and felt its communication had not kept up. I looked after the writing side and met the founders regularly. The material was used across several channels."
       },
       {
         "id": "f058-w2",
-        "title": "Customer survey for a sari showroom",
-        "description": "A sari showroom in Sambalpur wanted to know why weekday sales had dropped. I spoke to 75 shoppers over two weeks and entered their answers in Excel. My summary for the owner showed that parking and closing time mattered more than price."
+        "title": "Travel arrangements for a dance troupe",
+        "description": "Twenty-six dancers from Sambalpur were going to Puri for a festival. I booked the bus and the hostel rooms, collected ID copies and kept the expense sheet. The trip stayed within the amount the group had set aside."
       },
       {
         "id": "f058-w3",
         "title": "Digital campaign assistance",
-        "description": "I assisted a marketing team during a festive campaign. My role included planning, coordination and content across platforms. We met every deadline and the campaign was well received."
+        "description": "I assisted a marketing team during a festive campaign. My days were split between planning, coordination and content. The team leader set the priorities each morning."
       }
     ]
   },
@@ -2427,8 +2410,7 @@
     "skills": [
       "wordpress",
       "logo-design",
-      "social-media-design",
-      "landing-page"
+      "social-media-design"
     ],
     "min_project_inr": 9000,
     "origin": "synthetic",
@@ -2436,7 +2418,7 @@
       {
         "id": "f061-w1",
         "title": "Homestay website with room pages",
-        "description": "A homestay near Kalimpong was depending fully on travel agents for bookings. I set up a WordPress site with five room pages, a map and an enquiry form that reaches the owner by email. I also showed the owner's daughter how to change prices and photos without calling me."
+        "description": "A homestay near Kalimpong was depending fully on travel agents for bookings. I set up a WordPress site with five room pages, a map and an enquiry form. The owner's daughter learned to update prices and photos in one sitting."
       },
       {
         "id": "f061-w2",
@@ -2488,7 +2470,7 @@
   },
   {
     "id": "f063",
-    "name": "Anurag Tripathi",
+    "name": "Alok Nandan Tripathi",
     "primary_category": "web_development",
     "secondary_category": null,
     "city": "Lucknow",
@@ -2645,7 +2627,7 @@
     "skills": [
       "presentation-design",
       "print-design",
-      "ui-design"
+      "branding"
     ],
     "min_project_inr": 20000,
     "origin": "synthetic",
@@ -2663,7 +2645,7 @@
       {
         "id": "f067-w3",
         "title": "Slide template for a training company",
-        "description": "Trainers at this company kept breaking the old template, so I started from how they really work. The new master has 28 layouts, fixed colour choices and placeholders for photos and tables. I ran a one-hour session to show the team how to use it."
+        "description": "Trainers at this company kept breaking the old template, so I started from how they really work. The new master has 28 layouts, the company's brand colours locked in and placeholders for photos and tables. I ran a one-hour session to show the team how to use it."
       }
     ]
   },
@@ -2692,7 +2674,7 @@
       {
         "id": "f068-w1",
         "title": "Developer documentation for a ferry ticket API",
-        "description": "Mandovi Transit Labs had a working API that partner apps could not figure out. I wrote a getting started guide, reference pages for 27 endpoints and a page explaining every error code. Each code sample was run against their test server before it went into the docs."
+        "description": "Mandovi Transit Labs had a working API that partner apps could not figure out. I wrote a getting started guide, reference pages for 27 endpoints and a page explaining every error code. Two partner teams followed the draft to build their first connection, and I rewrote the steps they misread."
       },
       {
         "id": "f068-w2",
@@ -2701,8 +2683,8 @@
       },
       {
         "id": "f068-w3",
-        "title": "User manual for hotel billing software",
-        "description": "This 48-page manual was written for front desk staff who use Suvarn Billing every day. I sat with two receptionists, noted where they got stuck and organised the chapters around those tasks. Screenshots were retaken for the new version, and the whole text was proofread twice."
+        "title": "User manual for a hotel kitchen ordering app",
+        "description": "Waiters and cooks at three hotels use Suvarn Orders to pass dishes from table to kitchen. For this 48-page manual I watched two dinner shifts and arranged the chapters in the order the work happens. Screenshots were retaken for the new version, and the whole text was proofread twice."
       }
     ]
   },
@@ -2774,8 +2756,8 @@
     ],
     "skills": [
       "logo-design",
-      "social-media-design",
-      "menu-design"
+      "menu-design",
+      "print-design"
     ],
     "min_project_inr": 3000,
     "origin": "synthetic",
@@ -2826,8 +2808,8 @@
       },
       {
         "id": "f071-w2",
-        "title": "Social media kit for a dental clinic",
-        "description": "Smilekraft Dental Studio had no fixed look on Instagram. I set the colours and type, then designed 24 post layouts and eight story frames in Figma that their receptionist can edit. Four of the posts were also made as short animated versions."
+        "title": "Social media kit for a pet clinic",
+        "description": "Pawsari Pet Clinic had no fixed look on Instagram. I set the colours and type, then designed 24 post layouts and eight story frames in Figma that their receptionist can edit. Four of the posts were also made as short animated versions."
       },
       {
         "id": "f071-w3",
@@ -3051,12 +3033,12 @@
       {
         "id": "f077-w1",
         "title": "Workshop sign-up page for a tabla teacher",
-        "description": "Pandit-ji's studio, Taal Aangan, was running a ten-day beginner workshop. I wrote the page in Hindi and English and coded it by hand, with the daily schedule, common questions and a sign-up form. All 25 seats were filled through that form."
+        "description": "Taal Aangan, a small tabla studio, was running a ten-day beginner workshop. I wrote the page in Hindi and English and coded it by hand, with the daily schedule, common questions and a sign-up form. All 25 seats were filled through that form."
       },
       {
         "id": "f077-w2",
-        "title": "Welcome email series for a silk scarf brand",
-        "description": "Resham Ghat had an email list but had never written to it. I wrote five emails that go out over two weeks, covering how the scarves are woven, how to care for them and a first order offer. They were set up in Mailchimp using a simple template I coded."
+        "title": "Monthly newsletter for a silk scarf brand",
+        "description": "Resham Ghat had collected 600 email addresses and never written to them. I now write one short newsletter a month, usually about a weaver, a new colour or how to wash silk. It goes out through Mailchimp on a simple template I coded."
       },
       {
         "id": "f077-w3",

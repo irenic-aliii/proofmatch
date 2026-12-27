@@ -16,6 +16,8 @@ from common import BASELINES, CLAIMS, METHODS, SEED, stop
 
 RESAMPLES = 10_000
 WORDING = "in this small test"
+# Shown with every result. Change it only if people redo the briefs and labels.
+LABELLED_BY = "an LLM judge (Claude)"
 EPSILON = 1e-9
 READER = ["brief_id", "requirement_id", "expected", "reader_output", "label"]
 
@@ -99,6 +101,7 @@ def run(split: str) -> dict:
     scores = {m: mean_ndcg(briefs, tops[m], pools, grades) for m in METHODS}
     result = {
         "split": split, "date": datetime.date.today().isoformat(), "n": len(briefs), "wording": WORDING,
+        "labelled_by": LABELLED_BY,
         "synthetic_profiles": sum(f.origin == "synthetic" for f in index.freelancers.values()),
         "settings": tuning.model_dump(),
         "precision_target_met": tuning.precision_target_met,

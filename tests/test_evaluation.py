@@ -16,6 +16,7 @@ import check_hinglish  # noqa: E402
 import choose_threshold  # noqa: E402
 import common  # noqa: E402
 import evaluate  # noqa: E402
+import judge  # noqa: E402
 import label  # noqa: E402
 from app import search  # noqa: E402
 from app.schemas import Freelancer  # noqa: E402
@@ -227,6 +228,13 @@ def test_threshold_ignores_a_precise_top_with_too_few_pairs():
     # The first 19 are all right, but a threshold needs 20 pairs; every larger set is below 80%.
     pairs = [(0.9, 1)] * 15 + spaced([0] * 25, top=0.5)
     assert choose_threshold.choose(pairs) == (0.46, 0.75, 20, False)
+
+
+def test_missed_target_prefers_finding_good_quotes_over_precision():
+    # Top 20: 10 of 16 good ones, F2 = 50/84. Top 26: all 16, F2 = 80/90, although the precision is only a little higher.
+    pairs = spaced([1, 0] * 10 + [1] * 6 + [0] * 4 + [0] * 40)
+    threshold, precision, count, met = choose_threshold.choose(pairs)
+    assert (threshold, precision, count, met) == (0.65, pytest.approx(16 / 26), 26, False)
 
 
 def test_threshold_counts_equal_similarities_together():
@@ -828,3 +836,41 @@ def test_benchmark_has_48_reranks_and_never_calls_a_local_run_render(monkeypatch
     monkeypatch.setenv("RENDER", "true")
     benchmark.main()
     assert "Ran on Render" in capsys.readouterr().out
+
+
+# --- judge.py ---
+
+def judged(data, *command, answer=lambda n: str(n % 4)):
+    asked, answers = data / "questions.json", data / "answers.json"
+    judge.main(["export", str(asked), *command])
+    questions = json.loads(asked.read_text())
+    write(answers, {str(q["number"]): answer(q["number"]) for q in questions})
+    return questions, lambda: judge.main(["import", str(asked), str(answers), *command])
+
+
+def test_judged_answers_are_saved_as_if_typed(data):
+    questions, save = judged(data, "grades", "--split", "dev")
+    assert not (data / "labels" / "grades.csv").exists()  # exporting answers nothing
+    save()
+    people = label.pick_people(common.load_briefs("dev"), common.load_index(), common.load_tuning())
+    saved = {(r["brief_id"], r["freelancer_id"]): r["grade"]
+             for r in csv.DictReader((data / "labels" / "grades.csv").open())}
+    assert saved == {(p["brief_id"], p["freelancer_id"]): str(n % 4) for n, p in enumerate(people, 1)}
+    assert "fake0" not in json.dumps(questions) and "decoy" not in json.dumps(questions).lower()
+    evaluate.run("dev")
+
+
+def test_judge_refuses_changed_questions_and_bad_answers(data, monkeypatch):
+    _, save = judged(data, "pairs", answer=lambda n: "2")
+    with pytest.raises(SystemExit, match="exactly one of 0, 1"):
+        save()
+    questions, save = judged(data, "pairs", answer=lambda n: "1")
+    write(data / "answers.json", {"1": "1"})
+    with pytest.raises(SystemExit, match="exactly one of 0, 1"):
+        save()
+    write(data / "answers.json", {str(q["number"]): "1" for q in questions})
+    questions[0]["question"] += "!"
+    write(data / "questions.json", questions)
+    with pytest.raises(SystemExit, match="changed since the export"):
+        save()
+    assert not (data / "labels" / "pairs.csv").exists()

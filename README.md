@@ -2,18 +2,20 @@
 
 ProofMatch shortlists freelancers for a client's brief using what their portfolios say, with no ratings needed.
 
-**Live demo:** not deployed yet. **Video:** not recorded yet.
+**Live demo:** https://proofmatch-2pwe.onrender.com (free hosting, so the first visit can take about a minute)
+
+A project by Ali ([irenic-aliii](https://github.com/irenic-aliii)).
 
 ## The problem
 
 New marketplaces and new freelancers have no ratings to rank on. Matching on skill tags rewards whoever lists the most
-keywords. ProofMatch looks for a line in the portfolio for each thing the client asked for. Once its evidence threshold has
-been set from hand-labelled examples, it also says when there is none.
+keywords. ProofMatch looks for a line in the portfolio for each thing the client asked for. When nothing
+comes close, it says so.
 
 ## Results
 
-**Not evaluated yet.** The test compares four methods on 20 held-out briefs, graded by hand without showing which method
-picked whom: skill tags, BM25, embeddings and ProofMatch. The results go here whether or not ProofMatch wins.
+**Not evaluated yet.** The test compares four methods on 20 held-out briefs, graded blind by an LLM judge that is not shown
+which method picked whom: skill tags, BM25, embeddings and ProofMatch. The results go here whether or not ProofMatch wins.
 
 ## How it works
 
@@ -36,10 +38,13 @@ lists and little matching work, to test whether keyword stuffing pays off. See t
 
 ## Known limits
 
-- **Quotes can be weak.** Until 150 example pairs are labelled by hand there is no evidence threshold, so every quote is
-  shown as "possible evidence". Some are clearly wrong: a line about Urdu text can appear for a Hindi requirement.
+- **Quotes can be weak.** Similarity finds text on the same topic better than text that supports a requirement: on 150
+  labelled development pairs, the cut-off in use finds 13 of the 14 good quotes, but only 22% of what it lets through is
+  good, against a goal of 80%. So quotes are only ever shown as "possible evidence", and anything below the cut-off as "no
+  evidence found".
 - **Portfolio text is self-reported.** ProofMatch has not checked anybody's skills.
-- **The test will be small:** 20 briefs, one synthetic set of people and mostly one grader.
+- **The test is small:** 20 synthetic briefs, one synthetic set of people and LLM-judged grades. It compares methods with
+  each other and does not show what real clients would choose. See the [data card](docs/data-card.md).
 - **Not measured yet:** reader accuracy, and memory and speed on the hosting service. The reader has only been tried live
   on a handful of briefs, which it was partly tuned on.
 - **Free AI limits:** at about 2,500 tokens per brief, Groq's free limits allow roughly three new briefs a minute. Past

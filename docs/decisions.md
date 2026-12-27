@@ -64,6 +64,30 @@ at the 95th percentile over 24 requests. The image also builds for Render's proc
 - **Visitor limit:** a faked `X-Forwarded-For` header got around it. The app now uses Cloudflare's `CF-Connecting-IP`,
   which Cloudflare refused to let a client fake. If the app moves to another host, check this again.
 
+## 27 December 2026: AI writes and labels the evaluation data (decided by Ali)
+
+This replaces the rule in the plan and `CLAUDE.md` that Ali writes every brief and label by hand. Ali asked Claude to do it.
+
+- **What this costs:** Claude also drafted the profiles, so the same kind of model wrote the data and judges it. The results
+  are weaker evidence than human grading, and the README and results page say so.
+- **What still holds:** separate agents wrote the profiles, dev briefs, test briefs and Hinglish examples, without seeing each
+  other's files. Graders see only what `label.py` shows: no method, rank, score, similarity or decoy status. The test lock
+  and every other rule are unchanged.
+- **Reader check:** the reader is a different model, `openai/gpt-oss-20b`, so Claude never marks Claude's reading.
+
+## 27 December 2026: dev results and settings
+
+- **Evidence threshold:** no cut-off came near the 80% precision target on 150 labelled dev pairs. The best reached 35% on
+  20 pairs. So quotes are "possible evidence", weaker ones are hidden, and the gate stays out of the ranking.
+- **Fallback rule changed, before any test run:** the plan took the most precise cut-off, 0.69. On the café brief it hid
+  every quote, good ones included. The fallback is now the cut-off with the best F2 score on the same dev pairs, which finds
+  most of the good quotes at the cost of more weak ones. It chose 0.58, with 22%
+  precision on 59 pairs. The label still says "possible evidence".
+- **k = 10**, by the plan's rule: ProofMatch's dev nDCG@5 was 0.913 with 10 and 0.825 with 60. BM25 scored 0.842. The setting
+  was chosen on these same 10 briefs, so the dev figure is optimistic.
+- **Reader fix:** Groq rejected one Hinglish reply because the model invented a skill tag. The prompt now lists the tags, and a
+  retry after bad output uses temperature 0.5 instead of repeating the same answer.
+
 ## Open
 
 - **Render benchmark, how to run it:** Render's free plan has no shell and no one-off jobs, so `scripts/benchmark.py` cannot

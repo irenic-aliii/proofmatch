@@ -447,7 +447,7 @@ def scores(ndcg, precision, decoys):
 
 
 FAKE_RESULTS = {
-    "split": "test", "date": "1999-01-02", "n": 13, "synthetic_profiles": 77, "settings": {},
+    "split": "test", "date": "1999-01-02", "n": 13, "labelled_by": "FAKE labellers", "synthetic_profiles": 77, "settings": {},
     "precision_target_met": False, "measured_precision": 0.613, "pairs_at_or_above_threshold": 31,
     "methods": {"skill_tags": scores(.111, .222, 1.25), "bm25": scores(.567, .333, .75),
                 "embeddings": scores(.444, .555, .5), "proofmatch": scores(.432, .654, .15)},
@@ -495,10 +495,10 @@ def test_results_come_from_the_file(data):
         "per brief: 14 to 23.", "graded per brief: 9 to 12.", "nobody was suitable, so every method scored zero: fake-t9.",
         "filters left nobody, so every method scored zero: fake-t8.", "Test log entry 58.",
         "Model: fake/model, prompt version v-fake, test log entry 59.",
-        "graded 41 of the same people on 5 briefs", "same grade 63% of the time", "within one grade 92%",
+        "checked 41 of the same people on 5 briefs", "same grade 63% of the time", "within one grade 92%",
         "English (9 briefs)", "Budget (goal 90%) 89%", "Deadline (goal 90%) 78%", "Requirements found (goal 80%) 81.4%",
         "same 77 synthetic profiles served the development and test briefs", "only 13 test briefs",
-        "Mostly one person", "examples have not been chosen yet",
+        "grading was done by FAKE labellers", "examples have not been chosen yet",
     ):
         assert part in text, part
     assert not re.search("significant|proven|verified", text, re.I)

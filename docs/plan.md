@@ -165,7 +165,7 @@ RRF always puts something first, even if nothing fits. A separate absolute check
 
 **If no value meets both conditions, the target was not achieved:**
 
-- `t` becomes the most precise value that still has at least 20 pairs at or above it.
+- `t` becomes the value with the best F2 score (recall counts more than precision) that still has at least 20 pairs at or above it. (Changed on 27 December 2026, before any test run; see `decisions.md`.)
 - Matches at or above `t` get the status `possible_evidence`. `portfolio_evidence_found` is not used anywhere.
 - The gate affects only the display, not the ranking, because we don't trust it enough.
 - `settings.json` records `precision_target_met: false`, the measured precision and the number of pairs. The results page and README state: "Evidence precision target of 80% was not achieved. Measured: X% on N pairs."

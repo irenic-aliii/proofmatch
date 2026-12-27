@@ -1,0 +1,151 @@
+brief_id,requirement_id,item_id,quote,similarity,label
+d03,r6,f021-w3,I made a 50 second trailer from rehearsal footage and voice lines recorded on a phone.,0.689958,1
+d08,r6,f066-w2,"I added a page where a buyer picks four, six or nine items and sees the total change before adding the box to the cart.",0.468804,0
+d05,r1,f008-w1,Forty shirts were made in two sizes.,0.581672,0
+d06,r3,f064-w1,The titles are in Malayalam lettering that I drew on a tablet.,0.615988,0
+d07,r8,f026-w3,"I removed six unused apps, converted the images to WebP and loaded the review widget only when a visitor scrolls to it.",0.660962,0
+d05,r1,f023-w1,Prices sit in their own column so they can be covered with stickers later.,0.520038,0
+d07,r9,f073-w3,I rewrote the stylesheet with flexible layouts and turned the rate table into stacked cards on small screens.,0.633087,0
+d06,r5,f050-w1,I illustrated a 24-page Bengali picture book for a small children's press.,0.658589,0
+d01,r2,f079-w1,Most of them are around five minutes long.,0.716713,0
+d07,r6,f035-w3,I wrote the backend in Python and kept the front end as simple HTML.,0.547226,0
+d01,r3,f079-w2,It was shared in the village WhatsApp groups.,0.401887,0
+d05,r2,f008-w2,The jobs vary in size and I adjust to what each owner likes.,0.532937,0
+d03,r8,f021-w1,"We have finished 25 so far, each between 40 and 60 seconds.",0.4958,0
+d02,r4,f046-w2,Three camera operators gave me footage from 16 bands.,0.708534,1
+d02,r3,f033-w1,Each episode also gave three short clips for Instagram.,0.670958,1
+d07,r6,f026-w1,"I set up a Shopify store with 140 products, filters for fabric and price, and a size and care guide on each product page.",0.725806,1
+d04,r6,f008-w2,Several businesses in the city have come to me for design work.,0.472255,0
+d02,r5,f001-w2,The staff now update it at closing time.,0.526535,0
+d01,r3,f001-w1,The person behind a lifestyle page asked me to help keep it regular.,0.603761,0
+d06,r2,f064-w1,The titles are in Malayalam lettering that I drew on a tablet.,0.740598,0
+d08,r5,f038-w1,"I replied to enquiries, kept the room calendar up to date and arranged airport pickups.",0.415874,0
+d10,r3,f062-w2,Four blog posts in English about Ima Keithel and smaller evening markets.,0.486972,0
+d01,r1,f012-w2,"I edited 15 talks of about four minutes, burned in Tamil subtitles and checked every medicine name with the clinic before export.",0.377967,0
+d08,r8,f036-w3,I have done different small jobs for local shops.,0.578988,0
+d07,r4,f038-w3,Several small businesses around Mapusa have asked me for help with their online work.,0.519699,0
+d09,r3,f062-w3,A school library in Thoubal keeps a printed copy.,0.453356,0
+d08,r6,f073-w1,I chose a font that stays readable at small sizes on older phones.,0.656645,1
+d07,r1,f066-w2,"I added a page where a buyer picks four, six or nine items and sees the total change before adding the box to the cart.",0.576274,0
+d10,r1,f062-w1,I wrote English descriptions for 32 products and translated them into Meitei so the weavers could check what was being said about their work.,0.563556,1
+d06,r1,f008-w1,Forty shirts were made in two sizes.,0.515136,0
+d10,r3,f062-w1,I wrote English descriptions for 32 products and translated them into Meitei so the weavers could check what was being said about their work.,0.399138,0
+d04,r2,f072-w2,"The logo is a puppet's face made of five shapes, and it can be cut as a stencil.",0.516466,0
+d05,r1,f070-w3,Some are only letter marks and some have a symbol.,0.601667,1
+d07,r6,f007-w2,Speed and ease of use got most of my attention.,0.462405,0
+d03,r7,f012-w3,I corrected the files for 42 old videos and gave the owner a spelling list to use for new uploads.,0.517409,0
+d06,r1,f008-w3,The institute needed a clean two-page application form.,0.490754,0
+d09,r7,f041-w2,The wholesaler had paper bills going back three years.,0.425464,0
+d07,r6,f054-w1,"I designed the store in Figma and set it up on Shopify, changing the theme's Liquid files to add a drape video and a weaver note on each product page.",0.74674,1
+d06,r2,f025-w1,The captions on the images were in Malayalam and the prices in English.,0.714912,1
+d10,r1,f062-w3,The English is meant for children of about seven to ten.,0.479969,0
+d01,r4,f006-w3,"Each had pitha, a gamosa and a handwritten card, tied with jute string.",0.445741,0
+d01,r2,f079-w3,A bandhani shop owner sends me photos of new dupattas and I turn them into 30 second status videos in VN.,0.581585,1
+d09,r1,f004-w1,This is a seven-page WordPress site for a four-room homestay near Srirangapatna.,0.700949,0
+d01,r1,f065-w1,"Eighteen dancers performed Bagurumba in an open field, and I filmed it with two cameras over one afternoon.",0.490802,0
+d03,r3,f021-w1,"I write the script first, then cut in VN and add Tamil captions because many people watch without sound.",0.699468,0
+d01,r5,f065-w3,Hindi subtitles were added wherever a guide spoke Bodo.,0.688228,0
+d09,r1,f078-w2,Some articles in Hindi about women who run small businesses from home.,0.652091,0
+d03,r3,f012-w1,"I timed 310 subtitle lines in Subtitle Edit, translated the Madurai slang into natural English and also prepared a Tamil file for viewers with hearing loss.",0.652118,0
+d03,r8,f012-w3,I corrected the files for 42 old videos and gave the owner a spelling list to use for new uploads.,0.474485,0
+d05,r2,f070-w2,I took the food photos myself on a phone near a window.,0.504226,0
+d08,r2,f036-w2,"The page has a countdown written in JavaScript, the two venue maps and a photo slideshow.",0.634375,0
+d06,r3,f025-w1,The captions on the images were in Malayalam and the prices in English.,0.53967,0
+d06,r4,f069-w3,A jewellery showroom needed regular content for the wedding season.,0.464971,0
+d08,r5,f022-w2,"Sakhi Arogya, a small non-profit, had 24 pages of health advice only in English.",0.358473,0
+d09,r2,f022-w3,The posts run to about 700 words and are published by me in WordPress with photos and internal links.,0.765655,0
+d02,r1,f080-w3,"I wrote the interview outline, edited the story of three drivers into eight minutes and designed the sound from recordings made inside the trucks.",0.470649,0
+d04,r5,f039-w3,A grape grower wanted buyers at the market to recognise the crates from a distance.,0.53924,0
+d02,r4,f048-w1,"This was a 22 minute film for a family in Jagraon, cut from four cameras and a drone.",0.610926,1
+d01,r4,f055-w2,"It has fast cuts, trending audio and the price shown at the end.",0.558611,0
+d06,r6,f064-w3,The ward members shared them in WhatsApp groups and pinned prints at the ration shop.,0.439549,0
+d09,r1,f020-w2,"There are seven characters and two songs, and the whole thing needs only a bucket and a rope as props.",0.368437,0
+d05,r1,f008-w2,Several businesses in the city have come to me for design work.,0.628923,0
+d03,r8,f021-w3,I made a 50 second trailer from rehearsal footage and voice lines recorded on a phone.,0.561597,0
+d06,r6,f072-w2,A family of puppeteers wanted something they could paint on their travelling trunk.,0.389635,0
+d09,r4,f020-w1,I wrote four radio spots of 30 seconds each for Chambal Krishi Tractors before the sowing season.,0.482183,0
+d03,r5,f012-w2,Nalam Clinic records its doctors answering common questions about diabetes and blood pressure.,0.439895,0
+d04,r6,f074-w2,"I did the logo, a countdown series of ten posts, a standee and the membership card.",0.400546,0
+d10,r4,f062-w3,The English is meant for children of about seven to ten.,0.5933,0
+d02,r1,f006-w3,"Each had pitha, a gamosa and a handwritten card, tied with jute string.",0.416028,0
+d01,r5,f079-w3,The text and prices are in Gujarati.,0.668262,0
+d05,r2,f075-w2,People in my area come to me for birthday banners and festival greetings.,0.610994,0
+d10,r2,f062-w2,Four blog posts in English about Ima Keithel and smaller evening markets.,0.579488,0
+d05,r2,f070-w3,Some are only letter marks and some have a symbol.,0.567153,0
+d09,r1,f043-w1,"I translated it into Hindi first and then into Maithili, keeping the local words farmers use for pond depth and seed grades.",0.397972,0
+d07,r5,f068-w3,"Screenshots were retaken for the new version, and the whole text was proofread twice.",0.402073,0
+d04,r7,f069-w3,A jewellery showroom needed regular content for the wedding season.,0.5605,0
+d09,r4,f062-w2,"I visited each one and wrote about what is sold, when to go and how to ask before taking photos.",0.595043,0
+d01,r4,f065-w1,I corrected the colour because clouds changed the light halfway through.,0.536099,0
+d06,r1,f032-w3,The coaching centre wanted to look more serious to parents.,0.590181,0
+d03,r5,f021-w2,"I scripted and edited seven Tamil reels, including a taste test with neighbours and one that shows how the murukku is packed.",0.453927,0
+d02,r2,f055-w1,"I made 20 reels in CapCut from clips he took on his phone, mostly draping shots and fabric close-ups.",0.498617,0
+d07,r7,f060-w1,"I designed 14 mobile screens in Figma covering therapist choice, time slots and reminders, then watched five patients try the prototype.",0.348864,0
+d03,r1,f012-w2,Nalam Clinic records its doctors answering common questions about diabetes and blood pressure.,0.407266,0
+d04,r3,f070-w3,Some are only letter marks and some have a symbol.,0.627156,0
+d08,r1,f036-w1,I made a small WordPress website for Sri Venkata Tractor Spares.,0.695998,0
+d02,r7,f051-w1,I wrote short Urdu voiceovers and cut 12 vertical reels of 30 to 45 seconds in CapCut.,0.442255,0
+d04,r3,f050-w2,"For a neighbourhood puja committee in Behala I made four A2 posters, one for each main day.",0.382647,0
+d04,r6,f072-w3,The hotel asked for a menu that felt old without looking dusty.,0.450384,0
+d03,r7,f012-w2,"I edited 15 talks of about four minutes, burned in Tamil subtitles and checked every medicine name with the clinic before export.",0.361124,0
+d09,r2,f041-w1,"Most messages were about dates, airport pickup and food.",0.566847,0
+d01,r2,f006-w1,I typed 28 handwritten pieces in Unicode and returned them to the editor in separate files.,0.513471,0
+d02,r2,f080-w2,"I handled the offline edit, final grade and end card animation, then prepared Tamil and Telugu versions.",0.555171,0
+d10,r4,f062-w1,I wrote English descriptions for 32 products and translated them into Meitei so the weavers could check what was being said about their work.,0.41248,0
+d05,r3,f023-w2,"I have made boards for a tyre shop, a tailor and a mobile repair counter in my area.",0.430187,0
+d01,r3,f065-w2,A local youth club asked for highlights of its knockout final.,0.467344,0
+d08,r6,f066-w1,"I set up their Shopify store on a free theme with 22 products, three pack sizes for each and flat shipping across Karnataka.",0.441367,0
+d09,r4,f051-w3,"Text for seven trekking routes, in simple Urdu.",0.727613,0
+d01,r4,f079-w1,Photos and clips are joined with songs and simple transitions.,0.626633,1
+d09,r2,f059-w2,"Titles, meta descriptions and internal links were included.",0.677515,0
+d03,r5,f012-w1,A 24 minute independent short film needed subtitles before festival submission.,0.583503,0
+d10,r2,f062-w1,I wrote English descriptions for 32 products and translated them into Meitei so the weavers could check what was being said about their work.,0.477432,0
+d05,r3,f070-w3,Some are only letter marks and some have a symbol.,0.639948,0
+d08,r6,f063-w2,"The layout works on phone and desktop, but the buttons do not place real orders.",0.690034,1
+d06,r3,f008-w1,"I placed the club's existing crest on the front and the player names on the back, and prepared the files for screen printing.",0.637706,0
+d07,r5,f077-w3,"Foreign visitors were a big part of the audience, so I kept the English very simple.",0.434123,0
+d02,r3,f071-w2,Four of the posts were also made as short animated versions.,0.63935,0
+d09,r3,f043-w1,"I translated it into Hindi first and then into Maithili, keeping the local words farmers use for pond depth and seed grades.",0.510164,0
+d03,r6,f021-w1,"I write the script first, then cut in VN and add Tamil captions because many people watch without sound.",0.543637,0
+d09,r1,f077-w1,"I wrote the page in Hindi and English and coded it by hand, with the daily schedule, common questions and a sign-up form.",0.538629,0
+d10,r2,f062-w3,The English is meant for children of about seven to ten.,0.580217,0
+d08,r4,f018-w3,I helped a neighbourhood pharmacy with its website for a few months.,0.524532,0
+d08,r1,f002-w3,I made a basic web page for a mobile shop that wanted to be online.,0.744859,1
+d04,r4,f072-w2,A family of puppeteers wanted something they could paint on their travelling trunk.,0.494188,0
+d08,r6,f038-w3,Several small businesses around Mapusa have asked me for help with their online work.,0.496616,0
+d10,r4,f062-w2,Four blog posts in English about Ima Keithel and smaller evening markets.,0.528494,0
+d03,r8,f012-w2,Nalam Clinic records its doctors answering common questions about diabetes and blood pressure.,0.41843,0
+d08,r5,f022-w3,The posts run to about 700 words and are published by me in WordPress with photos and internal links.,0.380245,0
+d10,r3,f062-w3,The English is meant for children of about seven to ten.,0.573796,0
+d06,r2,f064-w2,The full text was in Malayalam and went through three rounds of corrections.,0.692025,0
+d01,r3,f013-w1,"My work covered removing dead time, adding simple maps of the spots and writing English subtitles for the Assamese commentary.",0.42089,0
+d05,r2,f023-w2,"I have made boards for a tyre shop, a tailor and a mobile repair counter in my area.",0.490117,0
+d03,r5,f021-w3,I made a 50 second trailer from rehearsal footage and voice lines recorded on a phone.,0.635049,0
+d09,r2,f022-w2,Readers can switch between the two versions from any page.,0.623318,0
+d04,r1,f069-w2,I made a board for each room with paint codes and fabric samples.,0.668368,0
+d01,r6,f079-w3,I have done about ten so far.,0.648466,0
+d05,r3,f023-w1,Prices sit in their own column so they can be covered with stickers later.,0.474161,0
+d04,r2,f023-w3,About 500 sets were printed.,0.694387,0
+d02,r7,f029-w2,Velli Kolusu Works wanted to know why repeat orders were falling.,0.357797,0
+d03,r5,f021-w1,"I write the script first, then cut in VN and add Tamil captions because many people watch without sound.",0.612491,0
+d08,r7,f009-w3,"This small app lets you add an expense, choose who shared it and see the final balances.",0.605833,0
+d08,r2,f077-w3,"I split it into sunrise, evening aarti and private trips, and wrote a short description and a clear price for each.",0.551641,0
+d06,r5,f052-w3,"Each covers one motif, showing it on the loom first and then on a finished set.",0.566565,0
+d10,r1,f062-w2,Four blog posts in English about Ima Keithel and smaller evening markets.,0.515452,0
+d04,r6,f014-w1,Gujarati text on screen gave the price range and the shop timings.,0.425451,0
+d05,r2,f008-w3,It prints correctly on their office printer.,0.47588,0
+d02,r2,f012-w1,A 24 minute independent short film needed subtitles before festival submission.,0.69082,0
+d07,r5,f038-w3,Several small businesses around Mapusa have asked me for help with their online work.,0.49091,0
+d04,r1,f070-w3,"The names were made up, such as a bakery, a gym and a bookshop.",0.606629,0
+d07,r8,f035-w3,I wrote the backend in Python and kept the front end as simple HTML.,0.604619,0
+d06,r6,f050-w2,"For a neighbourhood puja committee in Behala I made four A2 posters, one for each main day.",0.416212,0
+d04,r2,f061-w3,"For a weekend trekking group I designed Instagram route cards showing distance, height gained and what to carry.",0.650889,0
+d02,r8,f037-w1,I edit gameplay videos for a friend who streams mobile games.,0.583221,0
+d05,r3,f025-w3,"They send phone photos, and I fix the light, cut out the background and place them in a fixed grid.",0.441673,0
+d07,r2,f022-w1,"I built the WooCommerce shop and wrote the text for all 16 products, including curcumin level, harvest month and how to store each one.",0.691112,0
+d05,r2,f008-w1,Forty shirts were made in two sizes.,0.549753,0
+d04,r5,f023-w3,About 500 sets were printed.,0.583641,0
+d02,r5,f037-w3,"These include trimming, joining clips and adding music.",0.753607,0
+d07,r5,f038-w2,On the night itself I handled check-in at the gate.,0.378684,0
+d02,r7,f046-w1,Lamka Hill School needed money for a science room.,0.388295,0
+d02,r2,f037-w1,Videos usually come out at 8 to 10 minutes.,0.780599,0

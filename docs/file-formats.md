@@ -1,4 +1,6 @@
-# Files Ali writes by hand
+# Evaluation file formats
+
+Where the current files came from is in the [data card](data-card.md).
 
 Every example here is fake and only shows the shape. Do not use them as data.
 

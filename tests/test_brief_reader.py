@@ -3,6 +3,7 @@
 import json
 import sqlite3
 from types import SimpleNamespace
+from typing import get_args
 
 import httpx
 import pytest
@@ -10,6 +11,7 @@ import pytest
 from app import brief_reader
 from app.brief_reader import ReaderUnavailable, read_brief
 from app.config import Settings
+from app.schemas import SkillTag
 
 TEXT = "Need a logo for my bakery, budget 15k, in 3 weeks"
 KEY = "test-key-not-real"
@@ -106,6 +108,20 @@ def test_invalid_then_valid(groq, settings, bad):
     groq.replies = [bad, reply()]
     assert read_brief(TEXT, "v", settings).is_brief
     assert len(groq.payloads) == 2
+
+
+def test_retry_after_bad_output_varies_and_the_prompt_lists_every_tag(groq, settings):
+    sent = []
+    groq.replies = [reply(status=400), reply()]
+    real = brief_reader._post
+    brief_reader._post = lambda payload, s: sent.append(payload["temperature"]) or real(payload, s)
+    try:
+        read_brief(TEXT, "v", settings)
+    finally:
+        brief_reader._post = real
+    assert sent == [0, 0.5]
+    prompt = groq.payloads[0]["messages"][0]["content"]
+    assert all(tag in prompt for tag in get_args(SkillTag))
 
 
 def test_invalid_twice(groq, settings):

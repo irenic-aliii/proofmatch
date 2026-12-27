@@ -5,7 +5,7 @@
 - **Origin:** 80 synthetic profiles with 240 work items, drafted by Claude on 27 December 2026. No real person's profile
   or portfolio was used. Names and small businesses are invented and were not searched, so one could match a real name
   by chance. Real tools and platforms, such as Figma and Instagram, are mentioned.
-- **Human review:** not done yet. Ali still has to edit them.
+- **Review:** a second LLM pass, without access to any brief. No human review yet.
 - **Categories:** video editing, graphic design, web development and content writing. Each is the primary category of 20
   people: 16 normal and 4 decoys. 16 normal people also have a secondary category, so each category has 24 people before
   the budget and language filters.
@@ -17,15 +17,21 @@
 
 ## Briefs and labels
 
-None exist yet. Ali writes all of them by hand; Claude does not write or change them.
+These are synthetic: LLM-written briefs and LLM-judged labels (Claude), made by separate agents. The brief reader is a
+different model, so no model marks its own reading.
 
 | File | Contents | Status |
 | --- | --- | --- |
-| `data/briefs.json` | 10 dev and 20 test briefs with correct fields | Not written |
-| `data/hinglish_validation.json` | 20 or more Hinglish requirements with expected results | Not written |
-| `data/labels/` | Grades, evidence pairs, judged quotes, second grader | Not started |
+| `data/briefs.json` | 10 dev and 20 test briefs with correct fields | Written; the café brief is a dev brief |
+| `data/hinglish_validation.json` | 25 Hinglish requirements with expected results | Written |
+| `data/labels/` | Grades, evidence pairs, judged quotes, second grader | Dev done, test not started |
+
+How the judge was instructed: [judge instructions](judge-instructions.md).
 
 ## Limits
+
+- After the profiles were edited to remove unsupported skills, the `seo` tag is on two normal profiles and many decoys. That
+  makes the skill-tag baseline look worse than it might on real data. Compare ProofMatch with BM25 and embeddings first.
 
 - Synthetic portfolios are tidier than real ones, so results say nothing certain about a real marketplace.
 - The same 80 people serve the dev and test briefs.

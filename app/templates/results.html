@@ -11,7 +11,7 @@
   <p>We will compare ProofMatch with three simpler methods: skill tags, keyword search (BM25) and meaning search (embeddings).</p>
   <ul>
     <li>All four methods rank people for the same test briefs, which were kept aside while building.</li>
-    <li>A person grades everyone the methods suggest, without seeing which method suggested them.</li>
+    <li>An LLM judge grades everyone the methods suggest, without being shown which method suggested them.</li>
     <li>We measure how good each shortlist is, how often keyword-stuffed profiles reach it, and how often a quote really supports its requirement.</li>
   </ul>
   <p>The results will be shown here whether ProofMatch wins or loses.</p>
@@ -74,7 +74,7 @@
   {% if r.all_zero_briefs %}<li>Briefs where nobody was suitable, so every method scored zero: {{ r.all_zero_briefs | join(", ") }}.</li>{% endif %}
   {% if r.no_eligible_briefs %}<li>Briefs where the filters left nobody, so every method scored zero: {{ r.no_eligible_briefs | join(", ") }}.</li>{% endif %}
   {% if r.second_grader %}
-  <li>A second person graded {{ r.second_grader.people }} of the same people on {{ r.second_grader.briefs }} briefs. They gave the same grade {{ percent(r.second_grader.same_grade) }} of the time, and were within one grade {{ percent(r.second_grader.within_one) }} of the time.</li>
+  <li>A second grader checked {{ r.second_grader.people }} of the same people on {{ r.second_grader.briefs }} briefs. They gave the same grade {{ percent(r.second_grader.same_grade) }} of the time, and were within one grade {{ percent(r.second_grader.within_one) }} of the time.</li>
   {% else %}
   <li>Second grader: not finished yet{% if r.second_grader_progress %}. {{ r.second_grader_progress.graded }} of {{ r.second_grader_progress.needed }} people have been graded{% endif %}.</li>
   {% endif %}
@@ -84,7 +84,7 @@
 {% if r.reader %}
 {% set languages = r.reader.items() | selectattr(0, "in", ["english", "hinglish"]) | list %}
 <h2>How well briefs are read</h2>
-<p>The AI reader's output on test briefs, compared with fields written by hand.{% if r.reader_setup %} Model: {{ r.reader_setup.model }}, prompt version {{ r.reader_setup.prompt_version }}, test log entry {{ r.reader_setup.run_number }}.{% endif %}</p>
+<p>The AI reader's output on test briefs, compared with the correct fields prepared for each brief.{% if r.reader_setup %} Model: {{ r.reader_setup.model }}, prompt version {{ r.reader_setup.prompt_version }}, test log entry {{ r.reader_setup.run_number }}.{% endif %}</p>
 <table>
   <thead><tr><th scope="col">Correct</th>{% for name, a in languages %}<th scope="col">{{ name | capitalize }} ({{ a.briefs }} briefs)</th>{% endfor %}</tr></thead>
   <tbody>
@@ -110,7 +110,7 @@
 <ul>
   <li>The same {{ r.synthetic_profiles }} synthetic profiles served the development and test briefs. They are not real freelancers.</li>
   <li>There are only {{ r.n }} test briefs.</li>
-  <li>Mostly one person did the grading.</li>
+  <li>The briefs are synthetic, and grading was done by {{ r.labelled_by }}. This does not show what real clients would choose.</li>
 </ul>
 {% endif %}
 {% endblock %}
