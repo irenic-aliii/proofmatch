@@ -1,0 +1,190 @@
+[
+  {
+    "label": "Video editing, in Hinglish",
+    "text": "Mujhe apne cafe ke Instagram ke liye 8 reels chahiye, 30 sec each. Clean style, zyada flashy nahi. Captions Hindi aur English dono. Budget 6000 total, 2 weeks mein chahiye. Food ka kaam kiya ho toh best.",
+    "parsed": {
+      "is_brief": true,
+      "category": "video_editing",
+      "budget_total_inr": 6000,
+      "communication_languages": [],
+      "output_languages": [
+        "Hindi",
+        "English"
+      ],
+      "deadline_days": 14,
+      "deliverables": [
+        "8 Instagram reels"
+      ],
+      "missing": [
+        "Exact content or script for each reel",
+        "Preferred music or audio track",
+        "Resolution and format specifications"
+      ],
+      "requirements": [
+        {
+          "text_en": "8 Instagram reels for a cafe",
+          "source_text": "8 reels",
+          "kind": "must",
+          "skill_tags": [
+            "short-form-video",
+            "video-editing"
+          ]
+        },
+        {
+          "text_en": "Each reel should be 30 seconds long",
+          "source_text": "30 sec each",
+          "kind": "must",
+          "skill_tags": [
+            "short-form-video"
+          ]
+        },
+        {
+          "text_en": "Clean style, not too flashy",
+          "source_text": "Clean style, zyada flashy nahi",
+          "kind": "must",
+          "skill_tags": []
+        },
+        {
+          "text_en": "Captions in Hindi and English",
+          "source_text": "Captions Hindi aur English dono",
+          "kind": "must",
+          "skill_tags": [
+            "subtitles"
+          ]
+        },
+        {
+          "text_en": "Experience with food-related projects is preferred",
+          "source_text": "Food ka kaam kiya ho toh best",
+          "kind": "nice",
+          "skill_tags": []
+        }
+      ]
+    }
+  },
+  {
+    "label": "Graphic design, in English",
+    "text": "Need logo for my new boutique, ladies suits and sarees. Should look classy, not like those free app logos. Rs 3500",
+    "parsed": {
+      "is_brief": true,
+      "category": "graphic_design",
+      "budget_total_inr": 3500,
+      "communication_languages": [],
+      "output_languages": [],
+      "deadline_days": null,
+      "deliverables": [
+        "logo"
+      ],
+      "missing": [
+        "Preferred color scheme",
+        "Required file formats (e.g., AI, PNG, SVG)",
+        "Any specific dimensions or usage guidelines"
+      ],
+      "requirements": [
+        {
+          "text_en": "Logo for a new boutique that sells ladies suits and sarees",
+          "source_text": "Need logo for my new boutique, ladies suits and sarees.",
+          "kind": "must",
+          "skill_tags": [
+            "logo-design",
+            "branding"
+          ]
+        },
+        {
+          "text_en": "Logo should look classy and not resemble free app logos",
+          "source_text": "Should look classy, not like those free app logos.",
+          "kind": "must",
+          "skill_tags": [
+            "logo-design"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "label": "Web development, in Hinglish",
+    "text": "bhai gym ki website banwani hai, simple si, ek hi page. timing, fees aur trainers ki photo dikhni chahiye, aur google map pe location. koi enquiry form bhare toh mujhe whatsapp pe msg aa jaye. online payment abhi nahi chahiye. phone pe sahi khulni chahiye, sab log phone pe hi dekhte hai. fees change hoti rehti hai toh main khud edit kar saku aisa banana. gym ya fitness ki site pehle banayi ho toh plus point. 8k se upar nahi de paunga, thoda jaldi chahiye",
+    "parsed": {
+      "is_brief": true,
+      "category": "web_development",
+      "budget_total_inr": 8000,
+      "communication_languages": [],
+      "output_languages": [],
+      "deadline_days": null,
+      "deliverables": [
+        "single-page website",
+        "WhatsApp-enabled enquiry form",
+        "responsive design"
+      ],
+      "missing": [
+        "Desired color scheme or branding guidelines",
+        "Hosting and domain information",
+        "Preferred technology stack or platform (e.g., WordPress, static HTML)"
+      ],
+      "requirements": [
+        {
+          "text_en": "Create a simple single-page website for a gym.",
+          "source_text": "simple si, ek hi page",
+          "kind": "must",
+          "skill_tags": [
+            "html-css",
+            "javascript",
+            "responsive-design"
+          ]
+        },
+        {
+          "text_en": "Display gym timings, fees, and trainer photos on the page.",
+          "source_text": "timing, fees aur trainers ki photo dikhni chahiye",
+          "kind": "must",
+          "skill_tags": [
+            "ui-design"
+          ]
+        },
+        {
+          "text_en": "Include a Google Map showing the gym location.",
+          "source_text": "google map pe location",
+          "kind": "must",
+          "skill_tags": [
+            "html-css",
+            "javascript"
+          ]
+        },
+        {
+          "text_en": "Add an enquiry form that sends the submitted information to WhatsApp as a message.",
+          "source_text": "koi enquiry form bhare toh mujhe whatsapp pe msg aa jaye",
+          "kind": "must",
+          "skill_tags": [
+            "javascript"
+          ]
+        },
+        {
+          "text_en": "Do not implement online payment functionality.",
+          "source_text": "online payment abhi nahi chahiye",
+          "kind": "must",
+          "skill_tags": []
+        },
+        {
+          "text_en": "Ensure the website displays correctly on mobile phones.",
+          "source_text": "phone pe sahi khulni chahiye",
+          "kind": "must",
+          "skill_tags": [
+            "responsive-design"
+          ]
+        },
+        {
+          "text_en": "Provide a way for the owner to edit fees themselves.",
+          "source_text": "fees change hoti rehti hai toh main khud edit kar saku aisa banana",
+          "kind": "must",
+          "skill_tags": [
+            "javascript"
+          ]
+        },
+        {
+          "text_en": "Prior experience building gym or fitness websites is a plus.",
+          "source_text": "gym ya fitness ki site pehle banayi ho toh plus point",
+          "kind": "nice",
+          "skill_tags": []
+        }
+      ]
+    }
+  }
+]
